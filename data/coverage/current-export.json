@@ -1,0 +1,1071 @@
+{
+  "edition": "2026 S-97",
+  "exports": [
+    {
+      "bytes": 445044,
+      "collection": "sf_elections",
+      "collectionsInSource": [
+        "sf_elections"
+      ],
+      "printedIdentifierCount": 87,
+      "rows": [
+        {
+          "anchor": "rid-0-0-0-17",
+          "htmlColumn": 94,
+          "htmlLine": 13,
+          "identifierEvidence": "printed_heading",
+          "position": 1,
+          "printedSection": "100",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-17"
+        },
+        {
+          "anchor": "rid-0-0-0-20",
+          "htmlColumn": 94,
+          "htmlLine": 15,
+          "identifierEvidence": "printed_heading",
+          "position": 2,
+          "printedSection": "110",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-20"
+        },
+        {
+          "anchor": "rid-0-0-0-26",
+          "htmlColumn": 94,
+          "htmlLine": 17,
+          "identifierEvidence": "printed_heading",
+          "position": 3,
+          "printedSection": "120",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-26"
+        },
+        {
+          "anchor": "rid-0-0-0-33",
+          "htmlColumn": 94,
+          "htmlLine": 19,
+          "identifierEvidence": "printed_heading",
+          "position": 4,
+          "printedSection": "200",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-33"
+        },
+        {
+          "anchor": "rid-0-0-0-47013",
+          "htmlColumn": 97,
+          "htmlLine": 22,
+          "identifierEvidence": "printed_heading",
+          "position": 5,
+          "printedSection": "201",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47013"
+        },
+        {
+          "anchor": "rid-0-0-0-491",
+          "htmlColumn": 95,
+          "htmlLine": 23,
+          "identifierEvidence": "printed_heading",
+          "position": 6,
+          "printedSection": "205",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-491"
+        },
+        {
+          "anchor": "rid-0-0-0-36",
+          "htmlColumn": 94,
+          "htmlLine": 26,
+          "identifierEvidence": "printed_heading",
+          "position": 7,
+          "printedSection": "210",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-36"
+        },
+        {
+          "anchor": "rid-0-0-0-41",
+          "htmlColumn": 94,
+          "htmlLine": 27,
+          "identifierEvidence": "printed_heading",
+          "position": 8,
+          "printedSection": "220",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-41"
+        },
+        {
+          "anchor": "rid-0-0-0-48",
+          "htmlColumn": 94,
+          "htmlLine": 29,
+          "identifierEvidence": "printed_heading",
+          "position": 9,
+          "printedSection": "225",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-48"
+        },
+        {
+          "anchor": "rid-0-0-0-51",
+          "htmlColumn": 94,
+          "htmlLine": 30,
+          "identifierEvidence": "printed_heading",
+          "position": 10,
+          "printedSection": "230",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-51"
+        },
+        {
+          "anchor": "rid-0-0-0-56",
+          "htmlColumn": 94,
+          "htmlLine": 32,
+          "identifierEvidence": "printed_heading",
+          "position": 11,
+          "printedSection": "240",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-56"
+        },
+        {
+          "anchor": "rid-0-0-0-59",
+          "htmlColumn": 94,
+          "htmlLine": 33,
+          "identifierEvidence": "printed_heading",
+          "position": 12,
+          "printedSection": "250",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-59"
+        },
+        {
+          "anchor": "rid-0-0-0-63",
+          "htmlColumn": 94,
+          "htmlLine": 34,
+          "identifierEvidence": "printed_heading",
+          "position": 13,
+          "printedSection": "260",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-63"
+        },
+        {
+          "anchor": "rid-0-0-0-66",
+          "htmlColumn": 94,
+          "htmlLine": 36,
+          "identifierEvidence": "printed_heading",
+          "position": 14,
+          "printedSection": "270",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-66"
+        },
+        {
+          "anchor": "rid-0-0-0-71",
+          "htmlColumn": 94,
+          "htmlLine": 38,
+          "identifierEvidence": "printed_heading",
+          "position": 15,
+          "printedSection": "300",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-71"
+        },
+        {
+          "anchor": "rid-0-0-0-80",
+          "htmlColumn": 94,
+          "htmlLine": 40,
+          "identifierEvidence": "printed_heading",
+          "position": 16,
+          "printedSection": "305",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-80"
+        },
+        {
+          "anchor": "rid-0-0-0-88",
+          "htmlColumn": 94,
+          "htmlLine": 41,
+          "identifierEvidence": "printed_heading",
+          "position": 17,
+          "printedSection": "310",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-88"
+        },
+        {
+          "anchor": "rid-0-0-0-91",
+          "htmlColumn": 94,
+          "htmlLine": 42,
+          "identifierEvidence": "printed_heading",
+          "position": 18,
+          "printedSection": "320",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-91"
+        },
+        {
+          "anchor": "rid-0-0-0-97",
+          "htmlColumn": 94,
+          "htmlLine": 43,
+          "identifierEvidence": "printed_heading",
+          "position": 19,
+          "printedSection": "330",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-97"
+        },
+        {
+          "anchor": "rid-0-0-0-102",
+          "htmlColumn": 95,
+          "htmlLine": 44,
+          "identifierEvidence": "printed_heading",
+          "position": 20,
+          "printedSection": "335",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-102"
+        },
+        {
+          "anchor": "rid-0-0-0-108",
+          "htmlColumn": 95,
+          "htmlLine": 46,
+          "identifierEvidence": "printed_heading",
+          "position": 21,
+          "printedSection": "340",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-108"
+        },
+        {
+          "anchor": "rid-0-0-0-111",
+          "htmlColumn": 95,
+          "htmlLine": 47,
+          "identifierEvidence": "printed_heading",
+          "position": 22,
+          "printedSection": "350",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-111"
+        },
+        {
+          "anchor": "rid-0-0-0-114",
+          "htmlColumn": 95,
+          "htmlLine": 48,
+          "identifierEvidence": "printed_heading",
+          "position": 23,
+          "printedSection": "360",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-114"
+        },
+        {
+          "anchor": "rid-0-0-0-119",
+          "htmlColumn": 95,
+          "htmlLine": 49,
+          "identifierEvidence": "printed_heading",
+          "position": 24,
+          "printedSection": "370",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-119"
+        },
+        {
+          "anchor": "rid-0-0-0-126",
+          "htmlColumn": 95,
+          "htmlLine": 50,
+          "identifierEvidence": "printed_heading",
+          "position": 25,
+          "printedSection": "380",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-126"
+        },
+        {
+          "anchor": "rid-0-0-0-130",
+          "htmlColumn": 95,
+          "htmlLine": 51,
+          "identifierEvidence": "printed_heading",
+          "position": 26,
+          "printedSection": "390",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-130"
+        },
+        {
+          "anchor": "rid-0-0-0-135",
+          "htmlColumn": 95,
+          "htmlLine": 53,
+          "identifierEvidence": "printed_heading",
+          "position": 27,
+          "printedSection": "400",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-135"
+        },
+        {
+          "anchor": "rid-0-0-0-138",
+          "htmlColumn": 95,
+          "htmlLine": 54,
+          "identifierEvidence": "printed_heading",
+          "position": 28,
+          "printedSection": "401",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-138"
+        },
+        {
+          "anchor": "rid-0-0-0-145",
+          "htmlColumn": 95,
+          "htmlLine": 55,
+          "identifierEvidence": "printed_heading",
+          "position": 29,
+          "printedSection": "410",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-145"
+        },
+        {
+          "anchor": "rid-0-0-0-150",
+          "htmlColumn": 95,
+          "htmlLine": 57,
+          "identifierEvidence": "printed_heading",
+          "position": 30,
+          "printedSection": "500",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-150"
+        },
+        {
+          "anchor": "rid-0-0-0-183",
+          "htmlColumn": 95,
+          "htmlLine": 60,
+          "identifierEvidence": "printed_heading",
+          "position": 31,
+          "printedSection": "501",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-183"
+        },
+        {
+          "anchor": "rid-0-0-0-440",
+          "htmlColumn": 95,
+          "htmlLine": 61,
+          "identifierEvidence": "printed_heading",
+          "position": 32,
+          "printedSection": "502",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-440"
+        },
+        {
+          "anchor": "rid-0-0-0-187",
+          "htmlColumn": 95,
+          "htmlLine": 62,
+          "identifierEvidence": "printed_heading",
+          "position": 33,
+          "printedSection": "505",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-187"
+        },
+        {
+          "anchor": "rid-0-0-0-197",
+          "htmlColumn": 95,
+          "htmlLine": 63,
+          "identifierEvidence": "printed_heading",
+          "position": 34,
+          "printedSection": "510",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-197"
+        },
+        {
+          "anchor": "rid-0-0-0-202",
+          "htmlColumn": 95,
+          "htmlLine": 65,
+          "identifierEvidence": "printed_heading",
+          "position": 35,
+          "printedSection": "515",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-202"
+        },
+        {
+          "anchor": "rid-0-0-0-208",
+          "htmlColumn": 95,
+          "htmlLine": 66,
+          "identifierEvidence": "printed_heading",
+          "position": 36,
+          "printedSection": "520",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-208"
+        },
+        {
+          "anchor": "rid-0-0-0-214",
+          "htmlColumn": 95,
+          "htmlLine": 67,
+          "identifierEvidence": "printed_heading",
+          "position": 37,
+          "printedSection": "521",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-214"
+        },
+        {
+          "anchor": "rid-0-0-0-218",
+          "htmlColumn": 95,
+          "htmlLine": 68,
+          "identifierEvidence": "printed_heading",
+          "position": 38,
+          "printedSection": "525",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-218"
+        },
+        {
+          "anchor": "rid-0-0-0-222",
+          "htmlColumn": 95,
+          "htmlLine": 69,
+          "identifierEvidence": "printed_heading",
+          "position": 39,
+          "printedSection": "530",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-222"
+        },
+        {
+          "anchor": "rid-0-0-0-229",
+          "htmlColumn": 95,
+          "htmlLine": 71,
+          "identifierEvidence": "printed_heading",
+          "position": 40,
+          "printedSection": "535",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-229"
+        },
+        {
+          "anchor": "rid-0-0-0-236",
+          "htmlColumn": 95,
+          "htmlLine": 73,
+          "identifierEvidence": "printed_heading",
+          "position": 41,
+          "printedSection": "540",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-236"
+        },
+        {
+          "anchor": "rid-0-0-0-239",
+          "htmlColumn": 95,
+          "htmlLine": 74,
+          "identifierEvidence": "printed_heading",
+          "position": 42,
+          "printedSection": "545",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-239"
+        },
+        {
+          "anchor": "rid-0-0-0-253",
+          "htmlColumn": 95,
+          "htmlLine": 76,
+          "identifierEvidence": "printed_heading",
+          "position": 43,
+          "printedSection": "550",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-253"
+        },
+        {
+          "anchor": "rid-0-0-0-259",
+          "htmlColumn": 95,
+          "htmlLine": 77,
+          "identifierEvidence": "printed_heading",
+          "position": 44,
+          "printedSection": "555",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-259"
+        },
+        {
+          "anchor": "rid-0-0-0-262",
+          "htmlColumn": 95,
+          "htmlLine": 78,
+          "identifierEvidence": "printed_heading",
+          "position": 45,
+          "printedSection": "560",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-262"
+        },
+        {
+          "anchor": "rid-0-0-0-266",
+          "htmlColumn": 95,
+          "htmlLine": 79,
+          "identifierEvidence": "printed_heading",
+          "position": 46,
+          "printedSection": "565",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-266"
+        },
+        {
+          "anchor": "rid-0-0-0-272",
+          "htmlColumn": 95,
+          "htmlLine": 80,
+          "identifierEvidence": "printed_heading",
+          "position": 47,
+          "printedSection": "570",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-272"
+        },
+        {
+          "anchor": "rid-0-0-0-279",
+          "htmlColumn": 95,
+          "htmlLine": 81,
+          "identifierEvidence": "printed_heading",
+          "position": 48,
+          "printedSection": "575",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-279"
+        },
+        {
+          "anchor": "rid-0-0-0-282",
+          "htmlColumn": 95,
+          "htmlLine": 82,
+          "identifierEvidence": "printed_heading",
+          "position": 49,
+          "printedSection": "580",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-282"
+        },
+        {
+          "anchor": "rid-0-0-0-285",
+          "htmlColumn": 95,
+          "htmlLine": 83,
+          "identifierEvidence": "printed_heading",
+          "position": 50,
+          "printedSection": "585",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-285"
+        },
+        {
+          "anchor": "rid-0-0-0-288",
+          "htmlColumn": 95,
+          "htmlLine": 84,
+          "identifierEvidence": "printed_heading",
+          "position": 51,
+          "printedSection": "586",
+          "status": "deleted_as_marked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-288"
+        },
+        {
+          "anchor": "rid-0-0-0-290",
+          "htmlColumn": 95,
+          "htmlLine": 85,
+          "identifierEvidence": "printed_heading",
+          "position": 52,
+          "printedSection": "590",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-290"
+        },
+        {
+          "anchor": "rid-0-0-0-304",
+          "htmlColumn": 95,
+          "htmlLine": 88,
+          "identifierEvidence": "printed_heading",
+          "position": 53,
+          "printedSection": "595",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-304"
+        },
+        {
+          "anchor": "rid-0-0-0-327",
+          "htmlColumn": 95,
+          "htmlLine": 90,
+          "identifierEvidence": "printed_heading",
+          "position": 54,
+          "printedSection": "700",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-327"
+        },
+        {
+          "anchor": "rid-0-0-0-46787",
+          "htmlColumn": 97,
+          "htmlLine": 91,
+          "identifierEvidence": "printed_heading",
+          "position": 55,
+          "printedSection": "701",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46787"
+        },
+        {
+          "anchor": "rid-0-0-0-46790",
+          "htmlColumn": 97,
+          "htmlLine": 92,
+          "identifierEvidence": "printed_heading",
+          "position": 56,
+          "printedSection": "702",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46790"
+        },
+        {
+          "anchor": "rid-0-0-0-329",
+          "htmlColumn": 95,
+          "htmlLine": 93,
+          "identifierEvidence": "printed_heading",
+          "position": 57,
+          "printedSection": "710",
+          "status": "deleted_as_marked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-329"
+        },
+        {
+          "anchor": "rid-0-0-0-331",
+          "htmlColumn": 95,
+          "htmlLine": 94,
+          "identifierEvidence": "printed_heading",
+          "position": 58,
+          "printedSection": "720",
+          "status": "deleted_as_marked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-331"
+        },
+        {
+          "anchor": "rid-0-0-0-333",
+          "htmlColumn": 95,
+          "htmlLine": 95,
+          "identifierEvidence": "printed_heading",
+          "position": 59,
+          "printedSection": "730",
+          "status": "deleted_as_marked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-333"
+        },
+        {
+          "anchor": "rid-0-0-0-335",
+          "htmlColumn": 95,
+          "htmlLine": 96,
+          "identifierEvidence": "printed_heading",
+          "position": 60,
+          "printedSection": "740",
+          "status": "deleted_as_marked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-335"
+        },
+        {
+          "anchor": "rid-0-0-0-337",
+          "htmlColumn": 95,
+          "htmlLine": 97,
+          "identifierEvidence": "printed_heading",
+          "position": 61,
+          "printedSection": "750",
+          "status": "deleted_as_marked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-337"
+        },
+        {
+          "anchor": "rid-0-0-0-339",
+          "htmlColumn": 95,
+          "htmlLine": 98,
+          "identifierEvidence": "printed_heading",
+          "position": 62,
+          "printedSection": "760",
+          "status": "deleted_as_marked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-339"
+        },
+        {
+          "anchor": "rid-0-0-0-343",
+          "htmlColumn": 95,
+          "htmlLine": 100,
+          "identifierEvidence": "printed_heading",
+          "position": 63,
+          "printedSection": "800",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-343"
+        },
+        {
+          "anchor": "rid-0-0-0-346",
+          "htmlColumn": 95,
+          "htmlLine": 101,
+          "identifierEvidence": "printed_heading",
+          "position": 64,
+          "printedSection": "810",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-346"
+        },
+        {
+          "anchor": "rid-0-0-0-349",
+          "htmlColumn": 95,
+          "htmlLine": 103,
+          "identifierEvidence": "printed_heading",
+          "position": 65,
+          "printedSection": "815",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-349"
+        },
+        {
+          "anchor": "rid-0-0-0-352",
+          "htmlColumn": 95,
+          "htmlLine": 104,
+          "identifierEvidence": "printed_heading",
+          "position": 66,
+          "printedSection": "820",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-352"
+        },
+        {
+          "anchor": "rid-0-0-0-355",
+          "htmlColumn": 95,
+          "htmlLine": 105,
+          "identifierEvidence": "printed_heading",
+          "position": 67,
+          "printedSection": "830",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-355"
+        },
+        {
+          "anchor": "rid-0-0-0-358",
+          "htmlColumn": 95,
+          "htmlLine": 106,
+          "identifierEvidence": "printed_heading",
+          "position": 68,
+          "printedSection": "840",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-358"
+        },
+        {
+          "anchor": "rid-0-0-0-363",
+          "htmlColumn": 95,
+          "htmlLine": 108,
+          "identifierEvidence": "printed_heading",
+          "position": 69,
+          "printedSection": "910",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-363"
+        },
+        {
+          "anchor": "rid-0-0-0-366",
+          "htmlColumn": 95,
+          "htmlLine": 109,
+          "identifierEvidence": "printed_heading",
+          "position": 70,
+          "printedSection": "920",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-366"
+        },
+        {
+          "anchor": "rid-0-0-0-371",
+          "htmlColumn": 95,
+          "htmlLine": 110,
+          "identifierEvidence": "printed_heading",
+          "position": 71,
+          "printedSection": "940",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-371"
+        },
+        {
+          "anchor": "rid-0-0-0-374",
+          "htmlColumn": 95,
+          "htmlLine": 111,
+          "identifierEvidence": "printed_heading",
+          "position": 72,
+          "printedSection": "950",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-374"
+        },
+        {
+          "anchor": "rid-0-0-0-377",
+          "htmlColumn": 95,
+          "htmlLine": 112,
+          "identifierEvidence": "printed_heading",
+          "position": 73,
+          "printedSection": "960",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-377"
+        },
+        {
+          "anchor": "rid-0-0-0-380",
+          "htmlColumn": 95,
+          "htmlLine": 113,
+          "identifierEvidence": "printed_heading",
+          "position": 74,
+          "printedSection": "970",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-380"
+        },
+        {
+          "anchor": "rid-0-0-0-410",
+          "htmlColumn": 95,
+          "htmlLine": 114,
+          "identifierEvidence": "printed_heading",
+          "position": 75,
+          "printedSection": "980",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-410"
+        },
+        {
+          "anchor": "rid-0-0-0-47080",
+          "htmlColumn": 97,
+          "htmlLine": 116,
+          "identifierEvidence": "printed_heading",
+          "position": 76,
+          "printedSection": "1000",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47080"
+        },
+        {
+          "anchor": "rid-0-0-0-47083",
+          "htmlColumn": 97,
+          "htmlLine": 117,
+          "identifierEvidence": "printed_heading",
+          "position": 77,
+          "printedSection": "1000.1",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47083"
+        },
+        {
+          "anchor": "rid-0-0-0-46932",
+          "htmlColumn": 97,
+          "htmlLine": 118,
+          "identifierEvidence": "printed_heading",
+          "position": 78,
+          "printedSection": "1001",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46932"
+        },
+        {
+          "anchor": "rid-0-0-0-46997",
+          "htmlColumn": 97,
+          "htmlLine": 119,
+          "identifierEvidence": "printed_heading",
+          "position": 79,
+          "printedSection": "1002",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46997"
+        },
+        {
+          "anchor": "rid-0-0-0-46996",
+          "htmlColumn": 97,
+          "htmlLine": 122,
+          "identifierEvidence": "printed_heading",
+          "position": 80,
+          "printedSection": "1003",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46996"
+        },
+        {
+          "anchor": "rid-0-0-0-46995",
+          "htmlColumn": 97,
+          "htmlLine": 123,
+          "identifierEvidence": "printed_heading",
+          "position": 81,
+          "printedSection": "1004",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46995"
+        },
+        {
+          "anchor": "rid-0-0-0-46994",
+          "htmlColumn": 97,
+          "htmlLine": 124,
+          "identifierEvidence": "printed_heading",
+          "position": 82,
+          "printedSection": "1005",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46994"
+        },
+        {
+          "anchor": "rid-0-0-0-47049",
+          "htmlColumn": 97,
+          "htmlLine": 130,
+          "identifierEvidence": "printed_heading",
+          "position": 83,
+          "printedSection": "1101",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47049"
+        },
+        {
+          "anchor": "rid-0-0-0-47051",
+          "htmlColumn": 97,
+          "htmlLine": 131,
+          "identifierEvidence": "printed_heading",
+          "position": 84,
+          "printedSection": "1102",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47051"
+        },
+        {
+          "anchor": "rid-0-0-0-47108",
+          "htmlColumn": 97,
+          "htmlLine": 133,
+          "identifierEvidence": "printed_heading",
+          "position": 85,
+          "printedSection": "1200",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47108"
+        },
+        {
+          "anchor": "rid-0-0-0-47095",
+          "htmlColumn": 97,
+          "htmlLine": 134,
+          "identifierEvidence": "printed_heading",
+          "position": 86,
+          "printedSection": "1201",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47095"
+        },
+        {
+          "anchor": "rid-0-0-0-47096",
+          "htmlColumn": 97,
+          "htmlLine": 135,
+          "identifierEvidence": "printed_heading",
+          "position": 87,
+          "printedSection": "1202",
+          "status": "unmarked",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47096"
+        },
+        {
+          "anchor": "rid-0-0-0-565",
+          "htmlColumn": 95,
+          "htmlLine": 138,
+          "identifierEvidence": "none",
+          "position": 88,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-565"
+        },
+        {
+          "anchor": "rid-0-0-0-558",
+          "htmlColumn": 95,
+          "htmlLine": 139,
+          "identifierEvidence": "none",
+          "position": 89,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-558"
+        },
+        {
+          "anchor": "rid-0-0-0-560",
+          "htmlColumn": 95,
+          "htmlLine": 140,
+          "identifierEvidence": "none",
+          "position": 90,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-560"
+        },
+        {
+          "anchor": "rid-0-0-0-46812",
+          "htmlColumn": 97,
+          "htmlLine": 141,
+          "identifierEvidence": "none",
+          "position": 91,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46812"
+        },
+        {
+          "anchor": "rid-0-0-0-46919",
+          "htmlColumn": 97,
+          "htmlLine": 142,
+          "identifierEvidence": "none",
+          "position": 92,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46919"
+        },
+        {
+          "anchor": "rid-0-0-0-46923",
+          "htmlColumn": 97,
+          "htmlLine": 143,
+          "identifierEvidence": "none",
+          "position": 93,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46923"
+        },
+        {
+          "anchor": "rid-0-0-0-46917",
+          "htmlColumn": 97,
+          "htmlLine": 144,
+          "identifierEvidence": "none",
+          "position": 94,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46917"
+        },
+        {
+          "anchor": "rid-0-0-0-46962",
+          "htmlColumn": 97,
+          "htmlLine": 145,
+          "identifierEvidence": "none",
+          "position": 95,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46962"
+        },
+        {
+          "anchor": "rid-0-0-0-46999",
+          "htmlColumn": 97,
+          "htmlLine": 146,
+          "identifierEvidence": "none",
+          "position": 96,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-46999"
+        },
+        {
+          "anchor": "rid-0-0-0-47033",
+          "htmlColumn": 97,
+          "htmlLine": 147,
+          "identifierEvidence": "none",
+          "position": 97,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47033"
+        },
+        {
+          "anchor": "rid-0-0-0-47001",
+          "htmlColumn": 97,
+          "htmlLine": 148,
+          "identifierEvidence": "none",
+          "position": 98,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47001"
+        },
+        {
+          "anchor": "rid-0-0-0-47103",
+          "htmlColumn": 97,
+          "htmlLine": 149,
+          "identifierEvidence": "none",
+          "position": 99,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47103"
+        },
+        {
+          "anchor": "rid-0-0-0-47135",
+          "htmlColumn": 97,
+          "htmlLine": 150,
+          "identifierEvidence": "none",
+          "position": 100,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47135"
+        },
+        {
+          "anchor": "rid-0-0-0-47137",
+          "htmlColumn": 97,
+          "htmlLine": 151,
+          "identifierEvidence": "none",
+          "position": 101,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47137"
+        },
+        {
+          "anchor": "rid-0-0-0-47182",
+          "htmlColumn": 97,
+          "htmlLine": 152,
+          "identifierEvidence": "none",
+          "position": 102,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47182"
+        },
+        {
+          "anchor": "rid-0-0-0-47180",
+          "htmlColumn": 97,
+          "htmlLine": 153,
+          "identifierEvidence": "none",
+          "position": 103,
+          "printedSection": null,
+          "status": "ordinance_list",
+          "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-47180"
+        }
+      ],
+      "sectionMarkerCount": 103,
+      "selection": "entire_collection",
+      "sha256": "e1ef7de58618a5b84f57dd169e7115f60b2ca8fc2c3a41f1ae12f04b1cd8a5b9",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-2"
+    }
+  ],
+  "missingCollections": [
+    "sf_admin",
+    "sf_building",
+    "sf_business",
+    "sf_campaign",
+    "sf_charter",
+    "sf_environment",
+    "sf_fire",
+    "sf_health",
+    "sf_laboremployment",
+    "sf_ordtable",
+    "sf_park",
+    "sf_planning",
+    "sf_police",
+    "sf_port",
+    "sf_publicworks",
+    "sf_subdivision",
+    "sf_transportation",
+    "sf_zoningmaps"
+  ],
+  "observedAt": "2026-12-09",
+  "schemaVersion": 1
+}

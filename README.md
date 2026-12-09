@@ -28,7 +28,8 @@ The first command returns ordinance `0232-25` for file `250975`. The second poin
 | [City's historical code export](docs/PROVISIONS.md) | 13,645 heading candidates from all 18 files in the pinned 2014 export. The index classifies 22,144 citation candidates. |
 | [Board ordinance registers](SOURCES.md#historical-board-archives) | 7,823 records from 1999 through 2026. The audit checks identifier pairs against all 251 signed PDFs in the archived 2026 register. |
 | [Signed 2025 enactments](docs/CURRENT-SOURCES.md) | 152 printed heading locators from Housing and Family Zoning amendments, plus six Building Inspection code adoption records that point to outside attachments. |
-| [Publisher's 2026 S-97 catalogue](docs/EDITIONS.md) | 657 navigation records across 19 collections and 30 edition notices across 26 title pages. This is not an index of every section. |
+| [Publisher's 2026 S-97 catalogue](docs/EDITIONS.md) | 657 navigation records across 19 collections and 30 edition notices across 26 title pages. |
+| [Current publisher export](docs/CURRENT-EXPORT.md) | 103 section destinations from the Municipal Elections Code (one of 19 collections), captured with the official Download control. |
 
 For an older version of a rule, look up its group and section number. To see what pointed to that rule in the 2014 export, use `where-used`:
 
@@ -37,6 +38,7 @@ python3 tools/provisions.py lookup sf_transportation 1124
 python3 tools/provisions.py where-used sf_charter 16.108
 python3 tools/history.py lookup 0170-10
 python3 tools/recent.py lookup sf_planning 206.10
+python3 tools/current_export.py lookup sf_elections 515
 ```
 
 The historical Charter prints section 16.108 twice, with different operative windows. The index keeps both source lines. A match to a base section doesn't prove that a particular subsection appears in the source. A missing result means the index didn't find a record within its stated scope.
@@ -49,7 +51,7 @@ Lean checks those statements about the data. It doesn't check that a parser foun
 
 ## What the repository doesn't contain
 
-The publisher's index and the signed acts don't add up to the full, consolidated code. The City links to [American Legal Publishing's official edition](https://codelibrary.amlegal.com/codes/san_francisco/latest/overview). The direct endpoint denied automated access. [Current sources and remaining gaps](docs/CURRENT-SOURCES.md) lists the official routes, what each one supplies, and what the index leaves out.
+The City links to [American Legal Publishing's official edition](https://codelibrary.amlegal.com/codes/san_francisco/latest/overview). The repository keeps structural data from the publisher's Download control, not the exported legal text. The Charter, code volumes, amendment tables, and maps play different roles. Use [current sources and remaining gaps](docs/CURRENT-SOURCES.md) to find the right one.
 
 Use the repository to find the record and check its dates. For an official or legal purpose, verify the text and the correct edition against the original source. See [provenance and rights](NOTICE.md).
 

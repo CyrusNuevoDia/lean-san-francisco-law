@@ -9,12 +9,15 @@ python3 tools/signed.py check
 python3 tools/recent.py check
 python3 tools/coverage_cases.py check
 python3 tools/historical_lean.py check
+python3 tools/current_export.py check
+python3 tools/current_export_lean.py check
 python3 -m unittest discover -s tests
 lake build
 trust=$(lake env lean tests/ProofTrust.lean)
 historical_trust=$(lake env lean tests/HistoricalTrust.lean)
-printf '%s\n' "$trust" "$historical_trust"
-printf '%s\n' "$trust" "$historical_trust" | python3 tools/check_proof_trust.py
+current_trust=$(lake env lean tests/CurrentExportTrust.lean)
+printf '%s\n' "$trust" "$historical_trust" "$current_trust"
+printf '%s\n' "$trust" "$historical_trust" "$current_trust" | python3 tools/check_proof_trust.py
 audit=$(.lake/build/bin/sf-law audit)
 printf '%s\n' "$audit"
 printf '%s\n' "$audit" | grep -F 'Structural keys and selected citation targets: PASS.' >/dev/null
@@ -30,6 +33,8 @@ test "$(.lake/build/bin/sf-law case bag 24)" = 'fails modeled condition'
 test "$(.lake/build/bin/sf-law case cat 72 no-box)" = 'meets modeled condition'
 test "$(.lake/build/bin/sf-law case cat 73 no-box)" = 'fails modeled condition'
 test "$(.lake/build/bin/sf-law case cat absent box)" = 'meets modeled condition'
+python3 tools/current_export.py lookup sf_elections 515 | grep -F '/sf_elections/0-0-0-202' >/dev/null
+if python3 tools/current_export.py lookup sf_elections 999999; then exit 1; else test "$?" -eq 2; fi
 python3 tools/recent.py lookup sf_planning 206.10 | grep -F '#page=11' >/dev/null
 python3 tools/recent.py lookup sf_business 8 | grep -F '#page=463' >/dev/null
 if python3 tools/recent.py lookup sf_building 101A; then exit 1; else test "$?" -eq 2; fi

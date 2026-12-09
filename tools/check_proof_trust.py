@@ -6,7 +6,8 @@ import sys
 
 allowed = {"propext", "Classical.choice", "Quot.sound"}
 root = Path(__file__).resolve().parents[1] / "SanFranciscoLaw"
-files = [root / f for f in ("Proofs.lean", "CoverageProofs.lean", "HistoricalModel.lean", "HistoricalIndex.lean")]
+files = [root / f for f in ("Proofs.lean", "CoverageProofs.lean", "HistoricalModel.lean", "HistoricalIndex.lean",
+    "CurrentExportModel.lean", "CurrentExportFacts.lean")]
 files += sorted((root / "Historical").glob("Block*.lean"))
 source = "\n".join(path.read_text() for path in files)
 expected = set(re.findall(r"^theorem (\w+)", source, flags=re.M))
