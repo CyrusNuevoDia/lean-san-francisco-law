@@ -39,3 +39,14 @@ open SanFranciscoLaw
 #print axioms digestExceptionNeverExcusesLateness
 #print axioms digestUnknownDoesNotBecomePermission
 #print axioms digestOutsideScopeNotJudged
+
+#print axioms housingSignedRevisionSwitch
+#print axioms housingCeilingNewPassExactly
+#print axioms housingLawfulExceptionIsNotNumericPass
+#print axioms housingSleepingFloorMonotone
+#print axioms housingResolvedUnknownAreaAgreesWithBoth
+#print axioms housingFamilyExclusionChangesTrigger
+#print axioms housingOccupancyGroundIndependentOfCeiling
+#print axioms housingRemainingAreaNotProvenDoesNotBecomePermission
+#print axioms housingStaleAnswerSeparatingWitness
+#print axioms housingOutsideModeledClassNotJudged

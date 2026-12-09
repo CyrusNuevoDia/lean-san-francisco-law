@@ -5,3 +5,5 @@ import SanFranciscoLaw.CurrentExportFacts
 
 import SanFranciscoLaw.LawBody
 import SanFranciscoLaw.DigestRule
+
+import SanFranciscoLaw.HousingRule

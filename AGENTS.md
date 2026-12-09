@@ -33,3 +33,13 @@ Keep the repository a reproducible, source-linked audit. Do not treat a data row
 - Prefer kernel-checkable proofs. Do not use `sorry`, `admit`, `native_decide`, a custom axiom, or an external check as a stand-in for a proof. For a new theorem, add its axiom readback and wire it into `tools/check_proof_trust.py`. Python parse checks, mathematical proofs, and legal interpretation address different questions.
 - Store only factual identifiers, dates, positions, links, observations, and independent descriptions or models. Leave downloaded PDFs/HTML/XML, OCR text, publisher editorial material, State/model code text, browser sessions, credentials, and build output out of Git. A public download does not establish reuse rights. Review all committed paths and history before distributing the repo; preserve applicable source notices.
 - Use ordinary official access routes. Don't bypass access controls, infer authorization from a public index, buy access, or email a source holder without authorization. If a final exhibit or consolidated edition is unavailable, document the path you tried and leave the boundary visible in both data and docs.
+
+## Semantic audit release bar
+
+Follow [the proof contract](docs/SEMANTIC-AUDIT.md). Record the source and
+the translation separately. For a claim of incompatible modeled rules,
+require a common applicable case, a kernel-checked no-solution claim, and
+tests that reject a nearby wrong result. A plausible reading, a present
+citation, or an evidence string cannot stand in for any of these. Keep
+counterexamples, legal uncertainty, structural defects, and coverage gaps
+in separate categories.

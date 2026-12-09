@@ -1,6 +1,6 @@
 # San Francisco code audit
 
-Edition **2026 S-97**, observed **2026-12-09**. This is a finding log about the sources we checked, not a ruling about the law. A confirmed source disagreement, a possible citation issue, and a parser gap are different findings.
+Edition **2026 S-97**, observed **2026-12-09**. This is a finding log about the sources we checked, not a ruling about the law. A confirmed source disagreement, a possible citation issue, and a parser gap are different findings. None of the rows below claim a contradiction in the law. See the [proof contract and adversarial checks](docs/SEMANTIC-AUDIT.md).
 
 ## Confirmed source disagreements
 

@@ -10,7 +10,11 @@ def usage : String :=
   "sf-law case agenda <accessible-physical-hours|absent> <website-hours|absent>\n" ++
   "sf-law case bag <cents-per-bag>\n" ++
   "sf-law case cat <leash-inches|absent> <box|no-box>\n" ++
-  "sf-law case digest <body-words> <days-ahead|unknown> <required|not-required|unknown>"
+  "sf-law case digest <body-words> <days-ahead|unknown> <required|not-required|unknown>\n" ++
+  "sf-law case housing <YYYYMMDD> <existing-sleep-only|outside|unknown> <ceiling-inch|unknown> <lawful|not-lawful|unknown> " ++
+  "<sleep-ft2|unknown> <age-six-and-up|unknown> <under-six|unknown> <family|not-family|unknown> " ++
+  "<covered-occupancy-refusal|not-covered|unknown> <other-area-ok|not-established|unknown>\n" ++
+  "sf-law witness housing"
 
 def conditionText : Condition → String
   | .meets => "meets modeled condition"
@@ -101,6 +105,84 @@ def examples : IO Unit := do
   IO.println s!"Covered park cat, 73-inch leash without box: {conditionText (parkCatRestraint true (some 73) false)}"
   IO.println "Fictional facts, discrete slice of each cited rule, not legal advice."
 
+def housingDimensionText : HousingDimension → String
+  | .meets => "meets"
+  | .fails => "fails"
+  | .exceptionApplies => "lawful-construction exception"
+  | .unresolved => "unresolved"
+  | .outsideScope => "outside scope"
+
+def housingGroundText : OccupancyGround → String
+  | .modeledTrigger => "modeled prohibition triggered"
+  | .triggerNotShown => "trigger not shown (not permission)"
+  | .unresolved => "unresolved"
+  | .outsideScope => "outside scope"
+
+def housingEditionText : Option CeilingEdition → String
+  | some .immediatelyBefore234 => "pre-234-26 (90 in)"
+  | some .asAmendedBy234 => "234-26 (84 in)"
+  | none => "none within modeled date and room scope"
+
+def printHousing (r : HousingResult) : IO Unit := do
+  IO.println s!"Ceiling: {housingDimensionText r.ceiling}; sleeping area: {housingDimensionText r.sleepingArea}; occupancy-only refusal: {housingGroundText r.occupancyGround}."
+  IO.println s!"Ceiling version: {housingEditionText r.edition}."
+
+def housingDomainArg : String → Option HousingDomain
+  | "existing-sleep-only" => some .existingSleepingOnly
+  | "outside" => some .outsideScope
+  | "unknown" => some .unknown
+  | _ => none
+
+def housingFactArg (on off s : String) : Option (Option Bool) :=
+  if s == on then some (some true)
+  else if s == off then some (some false)
+  else if s == "unknown" then some none else none
+
+def housingCountArg (s : String) : Option (Option Nat) :=
+  if s == "unknown" then some none else s.toNat?.map some
+
+/-- Thousandths, exact to the last supplied decimal; do not round across a floor. -/
+def housingMeasureArg (s : String) : Option (Option Nat) :=
+  if s == "unknown" then some none else
+  match s.splitOn "." with
+  | [whole] => whole.toNat?.map (fun n => some (1000 * n))
+  | [whole, decimal] =>
+    if decimal.isEmpty || decimal.length > 3 then none else do
+      let n ← whole.toNat?
+      let fraction ← decimal.toNat?
+      pure (some (1000 * n + (10 ^ (3 - decimal.length)) * fraction))
+  | _ => none
+
+def housingFactsArgs (day domain ceiling lawful area sixPlus underSix family refusal other : String) :
+    Option HousingFacts := do
+  let d ← day.toNat?
+  let room ← housingDomainArg domain
+  let h ← housingMeasureArg ceiling
+  let l ← housingFactArg "lawful" "not-lawful" lawful
+  let a ← housingMeasureArg area
+  let adults ← housingCountArg sixPlus
+  let children ← housingCountArg underSix
+  let f ← housingFactArg "family" "not-family" family
+  let r ← housingFactArg "covered-occupancy-refusal" "not-covered" refusal
+  let other ← housingFactArg "other-area-ok" "not-established" other
+  let count := do
+    let n ← adults
+    let m ← children
+    pure (⟨n, m⟩ : SleepingOccupants)
+  pure ⟨d, room, h, l, a, count, f, r, other⟩
+
+def printHousingWitness : IO Unit := do
+  IO.println "Same modeled sleeping room: 84 in, 70 ft², two sleepers age six or older and one under six."
+  IO.println "Confirmed family with minor children, no lawful-construction exception, covered occupancy-only refusal, other relevant area conditions established."
+  IO.println "December 4, 2026:"
+  printHousing (housingAt (housingStaleAnswerFacts 20261204))
+  IO.println "December 5, 2026:"
+  let after := housingStaleAnswerFacts 20261205
+  printHousing (housingAt after)
+  let stale := housingCeilingAt .immediatelyBefore234 after.ceilingMilliInches after.legallyConstructedAsSuch
+  IO.println s!"December 5 with stale ceiling text: {housingDimensionText stale}."
+  IO.println "Source: signed Ordinance 234-26, p. 2, and Housing Code §503(b), (d). These are modeled predicates, not a legality finding."
+
 def printCase (result : Condition) : IO UInt32 := do
   IO.println (conditionText result)
   return 0
@@ -142,5 +224,10 @@ def main : List String → IO UInt32
         IO.println s!"Length: {digestText r.length}; transmission: {digestText r.transmission}."
         return 0
       | _, _, _ => badInput
+  | ["case", "housing", day, room, ceiling, lawful, area, sixPlus, underSix, family, refusal, other] =>
+      match housingFactsArgs day room ceiling lawful area sixPlus underSix family refusal other with
+      | some facts => do printHousing (housingAt facts); return 0
+      | none => badInput
+  | ["witness", "housing"] => do printHousingWitness; return 0
   | [] | ["--help"] => do IO.println usage; return 0
   | _ => badInput

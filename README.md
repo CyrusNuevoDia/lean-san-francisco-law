@@ -14,7 +14,19 @@ Take Board file `250975`. The publisher's overview calls it Ordinance `235-25`. 
 
 There's a second distinction. The Board lists December 22, 2025, as the effective date for `232-25`. The signed ordinance says its changes become operative on January 1, 2026. You can't use one date in place of the other. [See the source trail](SOURCES.md#housing-overview-mismatch) and [read the signed date clause](https://sfbos.archive.sf.gov/sites/default/files/o0232-25.pdf#page=18).
 
-The audit records links and dates, then uses Lean 4 to check that selected claims follow from the recorded evidence. The body compiler and executable examples use the same source locations without treating them as legal advice.
+The audit records source links and dates. Lean independently checks selected structural claims against those pinned records. The body compiler and executable examples use the same source locations without treating them as legal advice.
+
+## What is actually proved?
+
+**Text is data.** The body compiler preserves text and clause structure in
+Lean values. A successful build does not certify meaning, extraction
+completeness, or currency. **A source discrepancy is not a legal
+contradiction.** The audit compares pinned records, and citation candidates
+still require review. **A semantic proof is conditional.** The kernel checks
+a stated result over an explicit interpretation and facts, not whether the
+interpretation is authoritative.
+
+[Read the proof contract and run the adversarial checks](docs/SEMANTIC-AUDIT.md).
 
 ## Try the example
 

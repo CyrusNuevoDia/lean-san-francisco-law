@@ -183,7 +183,7 @@ def render(report):
     full, bounded = coverage["full"], coverage["bounded"]
     return f"""# San Francisco code audit
 
-Edition **{report["edition"]}**, observed **{report["observedAt"]}**. This is a finding log about the sources we checked, not a ruling about the law. A confirmed source disagreement, a possible citation issue, and a parser gap are different findings.
+Edition **{report["edition"]}**, observed **{report["observedAt"]}**. This is a finding log about the sources we checked, not a ruling about the law. A confirmed source disagreement, a possible citation issue, and a parser gap are different findings. None of the rows below claim a contradiction in the law. See the [proof contract and adversarial checks](docs/SEMANTIC-AUDIT.md).
 
 ## Confirmed source disagreements
 

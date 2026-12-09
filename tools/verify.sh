@@ -15,11 +15,14 @@ python3 tools/zoning_map.py check
 python3 tools/audit_findings.py check
 python3 -m unittest discover -s tests
 lake build
+./tools/check-constraint-audit.sh
 trust=$(lake env lean tests/ProofTrust.lean)
 historical_trust=$(lake env lean tests/HistoricalTrust.lean)
 current_trust=$(lake env lean tests/CurrentExportTrust.lean)
 printf '%s\n' "$trust" "$historical_trust" "$current_trust"
 printf '%s\n' "$trust" "$historical_trust" "$current_trust" | python3 tools/check_proof_trust.py
+./tools/test-housing.sh
+python3 tools/test_housing_mutants.py
 audit=$(.lake/build/bin/sf-law audit)
 printf '%s\n' "$audit"
 printf '%s\n' "$audit" | grep -F 'Structural keys and selected citation targets: PASS.' >/dev/null
