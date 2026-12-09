@@ -11,21 +11,49 @@ python3 tools/current_export.py lookup sf_elections 515
 
 The lookup points to [Municipal Elections Code section 515](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-202). It uses the section's published destination and keeps the position where that destination appears in the exported file. A search can also take a destination identifier such as `rid-0-0-0-202`.
 
-The committed snapshot covers five of the publisher's 19 root collections. It records 960 section destinations and 884 numbered heading identifiers.
+The committed snapshot covers 12 of the publisher's 19 root collections. It records 6,676 section destinations and 6,492 numbered heading identifiers. A number comes from the displayed heading or the publisher's numeric anchor, which the index records separately.
 
 | Collection | Section destinations | Numbered headings |
 | --- | ---: | ---: |
+| Business and Tax Regulations | 729 | 713 |
 | Campaign and Governmental Conduct | 281 | 258 |
+| Charter | 414 | 410 |
 | Municipal Elections | 103 | 87 |
 | Environment | 303 | 287 |
+| Health | 1,201 | 1,177 |
+| Labor and Employment | 336 | 335 |
 | Park | 180 | 164 |
+| Police | 1,678 | 1,647 |
 | Port | 93 | 88 |
+| Public Works | 1,034 | 1,018 |
+| Subdivision | 324 | 308 |
 
-The Elections export contains 103 section destinations: 80 numbered headings without a deletion marker, seven numbered headings with a deletion marker, and 16 annual amendment tables. These are different kinds of evidence. A numbered heading by itself doesn't establish that a rule applies, and an amendment table isn't a numbered provision. A missing lookup doesn't prove an item is absent from the law.
+The seven roots without full captured HTML are Administrative, Building Inspection Commission, Fire, Comprehensive Ordinance List, Planning, Transportation, and Zoning Maps. Zoning Maps is an official pointer with a [separate spatial inventory](ZONING-MAP.md), not a code-text export.
+
+Five numbered headings disagree with their anchor labels in the raw export. For example, the Police Code [destination 4427](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_police/0-0-0-4427) prints `1047.17`; the numeric heading anchor and [article index](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_police/0-0-0-4326) say `1074.17`. Looking up either label points to the same record and shows the difference. The repository doesn't pick a replacement number. Health's numbered `level-Section` elements are included; its distinct `level-SubSection` elements aren't part of this denominator.
+
+The Elections export contains 103 section destinations: 80 numbered headings without a deletion marker, seven numbered headings with a deletion marker, and 16 annual amendment tables. These are different kinds of evidence. A numbered heading by itself doesn't establish that a rule applies, and an amendment table isn't a numbered provision. A missing lookup doesn't prove an item is absent from the law. The Charter capture doesn't determine when November 2026 amendments took effect; the [City Attorney's memorandum](https://media.api.sf.gov/documents/Memo_re_Impacts_of_Charter_Amendments_in_Propositions_A_E_and_F.pdf#page=1) treats Secretary of State filing as separate from the election result.
 
 ## Recreate the structural data
 
-Use the [publisher's documented download controls](https://wayneco.us/ALPCodeLibrary_HELP.pdf#page=12) to save HTML. Keep the authorized export outside the checkout. Retain the capture date, visible edition, selected scope, and expected section-marker count. The command rejects incomplete HTML, duplicate destinations, a mismatch between marker and destination sets, and a count that differs from the receipt.
+Use the [reusable browser capture prompt](../prompts/capture-sf-publisher-exports.md) and the [publisher's documented download controls](https://wayneco.us/ALPCodeLibrary_HELP.pdf#page=12). Retain the capture date, visible edition, selected scope, and expected section-marker count. The local capture script never connects to the publisher. It refuses to write when Git doesn't ignore the storage area or any raw capture is tracked.
+
+If you saved the complete Elections collection on December 9, 2026, adopt it with a receipt:
+
+```sh
+python3 tools/capture_exports.py sources
+python3 tools/capture_exports.py guard
+python3 tools/capture_exports.py adopt /path/to/elections.html \
+  --collection sf_elections --edition '2026 S-97' --observed-at 2026-12-09 \
+  --selection entire_collection --expected-section-markers 103 \
+  --source-url https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-2
+python3 tools/capture_exports.py replay --output /tmp/sf-current-export.json
+python3 tools/capture_exports.py verify
+```
+
+The `adopt` command keeps the exact bytes and a receipt under the Git-ignored `.source-captures/` directory. The receipt records the official source URL, edition, observation date, selection scope, byte count, marker count, and SHA-256. Use `--selection bounded_chapter` and the exact chapter URL for a partial download. It stays local and never counts as a complete collection. Replay uses the most recently observed whole collection per root. If two different whole exports have the same date, it stops rather than choosing one. After you adopt all exports represented in the repository, the `verify` command compares your replay to the committed structural data.
+
+The importer rejects incomplete HTML, duplicate destinations, a mismatch between marker and destination sets, and a count that differs from the receipt.
 
 Inspect a raw input without printing its legal text:
 

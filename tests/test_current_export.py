@@ -58,6 +58,26 @@ class CurrentExportTests(unittest.TestCase):
             'title="100"', 'title="An appendix"').replace("</h3>", "</h3><p>SEC. 999.</p>")
         self.assertIsNone(read_html(document(item)).sections[0]["printedSection"])
 
+    def test_publisher_level_section_h4_is_distinct_from_subsection(self):
+        def level(markup, kind):
+            return markup.replace('class="Section toc-',f'class="{kind} toc-').replace('class="Section"',f'class="{kind}"')
+        heading = level(row(status="Section-Deleted"),"level-Section").replace("h3","h4")
+        subsection = level(row("18"),"level-SubSection")
+        data = self.capture_input(document(heading + subsection), receipt())
+        self.assertEqual(data["exports"][0]["sectionMarkerCount"],1)
+        self.assertEqual(data["exports"][0]["rows"][0]["status"],"deleted_as_marked")
+
+    def test_disputed_heading_keeps_both_identifiers(self):
+        item = row().replace('title="100"', 'title="101"')
+        data = self.capture_input(document(item), receipt())
+        hit = data["exports"][0]["rows"][0]
+        self.assertEqual(hit["printedSection"],"100")
+        self.assertEqual(hit["candidateAnchorIdentifiers"],["101"])
+        self.assertEqual(hit["identifierEvidence"],"heading_and_anchor_disagree")
+        del hit["candidateAnchorIdentifiers"]
+        with self.assertRaisesRegex(ValueError, "retain"):
+            validate(data)
+
     def test_unknown_collection_css_and_duplicate_coverage_refused(self):
         with self.assertRaisesRegex(ValueError, "ownership"):
             self.capture_input(document(row(), "sf_charter"), receipt())

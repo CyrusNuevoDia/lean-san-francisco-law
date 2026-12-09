@@ -39,6 +39,12 @@ python3 tools/current_export.py lookup sf_port 5.1 | grep -F '/sf_port/0-0-0-177
 python3 tools/current_export.py lookup sf_park 5.03 | grep -F '/sf_park/0-0-0-270' >/dev/null
 python3 tools/current_export.py lookup sf_environment 1703.5 | grep -F '/sf_environment/0-0-0-2807' >/dev/null
 python3 tools/current_export.py lookup sf_campaign 1.110 | grep -F '/sf_campaign/0-0-0-111' >/dev/null
+python3 tools/current_export.py lookup sf_charter 13.103 | grep -F '/sf_charter/0-0-0-1193' >/dev/null
+python3 tools/current_export.py lookup sf_laboremployment 101.1 | grep -F '/sf_laboremployment/0-0-0-6704' >/dev/null
+python3 tools/current_export.py lookup sf_subdivision 1356 | grep -F '/sf_subdivision/0-0-0-510' >/dev/null
+python3 tools/current_export.py lookup sf_publicworks 250.017 | grep -F '/sf_publicworks/0-0-0-2120' >/dev/null
+python3 tools/current_export.py lookup sf_police 2313 | grep -F '/sf_police/0-0-0-5873' >/dev/null
+python3 tools/current_export.py lookup sf_police 1074.17 | grep -F 'export anchor also labels 1074.17; not reconciled' >/dev/null
 if python3 tools/current_export.py lookup sf_elections 999999; then exit 1; else test "$?" -eq 2; fi
 python3 tools/recent.py lookup sf_planning 206.10 | grep -F '#page=11' >/dev/null
 python3 tools/recent.py lookup sf_business 8 | grep -F '#page=463' >/dev/null

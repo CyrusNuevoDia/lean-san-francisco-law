@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[1]
 NAV = ROOT / "data/snapshots/code-index.json"
 OUTPUT = ROOT / "data/coverage/current-export.json"
 AUXILIARY = {"sf_ordtable", "sf_zoningmaps"}
+SECTION_CLASSES = {"section", "level-section"}
 RECEIPT_FIELDS = {"collection", "input", "selection", "expectedSectionMarkers"}
 COLLECTION = re.compile(r"sf_[a-z]+")
 RID = re.compile(r"rid-(0-0-0-[0-9]+)")
@@ -67,7 +68,7 @@ class ExportHTML(HTMLParser):
             if (href.scheme == "https" and href.hostname == "export.amlegal.com" and
                     href.path.startswith("/media/") and suffix.endswith(".css") and COLLECTION.fullmatch(suffix[:-4])):
                 self.styles.add(suffix[:-4])
-        if tag == "codeoptions" and "section" in classes:
+        if tag == "codeoptions" and SECTION_CLASSES & classes:
             anchor = attr.get("destid") or ""
             if RID.fullmatch(anchor) is None:
                 raise ValueError("malformed section CodeOptions destination")
@@ -87,7 +88,7 @@ class ExportHTML(HTMLParser):
         if tag == "div":
             if self.active is not None:
                 self.depth += 1
-            if {"section", "toc-destination", "rbox"} <= classes:
+            if {"toc-destination", "rbox"} <= classes and SECTION_CLASSES & classes:
                 anchor = attr.get("id") or ""
                 if self.active is not None or RID.fullmatch(anchor) is None:
                     raise ValueError("nested or malformed publisher section destination")
@@ -125,6 +126,7 @@ class ExportHTML(HTMLParser):
                     row["identifierEvidence"] = "printed_heading"
                     if candidates and row["printedSection"] not in candidates:
                         row["identifierEvidence"] = "heading_and_anchor_disagree"
+                        row["candidateAnchorIdentifiers"] = candidates
                 elif len(candidates) == 1:
                     row["printedSection"] = candidates[0]
                     row["identifierEvidence"] = "numbered_heading_anchor"
@@ -349,8 +351,15 @@ def validate(data: dict) -> None:
         last_location = (0,0)
         for i, r in enumerate(rows, 1):
             location = (r["htmlLine"], r["htmlColumn"])
-            if (set(r) != {"anchor", "position", "htmlLine", "htmlColumn", "printedSection", "url", "status",
-                           "identifierEvidence"} or r["position"] != i or min(location) < 1 or
+            fields = {"anchor", "position", "htmlLine", "htmlColumn", "printedSection", "url", "status",
+                      "identifierEvidence"}
+            if r["identifierEvidence"] == "heading_and_anchor_disagree":
+                fields.add("candidateAnchorIdentifiers")
+                alternatives = r.get("candidateAnchorIdentifiers",[])
+                if (not alternatives or alternatives != sorted(set(alternatives)) or r["printedSection"] in alternatives
+                        or not all(re.fullmatch(PRINTED,x) for x in alternatives)):
+                    raise ValueError("disputed heading must retain its other structural identifier")
+            if (set(r) != fields or r["position"] != i or min(location) < 1 or
                     location <= last_location or r["url"] != pointer(key, r["anchor"]) or
                     r["status"] not in {"deleted_as_marked", "reserved_as_marked", "ordinance_list", "unmarked"} or
                     r["identifierEvidence"] not in {"printed_heading", "numbered_heading_anchor",
@@ -407,9 +416,13 @@ def main() -> None:
         validate(data)
     if a.action == "lookup":
         hits = [r for doc in data["exports"] if doc["collection"] == a.collection
-                for r in doc["rows"] if a.identifier.upper() == r["printedSection"] or a.identifier == r["anchor"]]
+                for r in doc["rows"] if a.identifier.upper() == r["printedSection"] or a.identifier == r["anchor"]
+                or a.identifier.upper() in r.get("candidateAnchorIdentifiers",[])]
         for x in hits:
-            print(f"{a.collection}:{x['printedSection'] or x['anchor']} — {x['url']}")
+            message = f"{a.collection}:{x['printedSection'] or x['anchor']} — {x['url']}"
+            if x["identifierEvidence"] == "heading_and_anchor_disagree":
+                message += " (export anchor also labels " + ", ".join(x["candidateAnchorIdentifiers"]) + "; not reconciled)"
+            print(message)
         if not hits:
             if a.collection in data["missingCollections"]:
                 print(f"Collection not yet captured: {a.collection}")

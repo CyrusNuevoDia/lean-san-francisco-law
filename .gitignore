@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Local material from official UI downloads. Never add these files with git add -f.
+/.source-captures/

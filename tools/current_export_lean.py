@@ -19,6 +19,11 @@ OTHER_WITNESSES = {
     "currentExportParkAnimalRestraintAnchor": ("sf_park", 270, "5.03", "unmarked"),
     "currentExportEnvironmentBagChargeAnchor": ("sf_environment", 2807, "1703.5", "unmarked"),
     "currentExportCampaignPublicAccessAnchor": ("sf_campaign", 111, "1.110", "unmarked"),
+    "currentExportCharterSpecialElectionsAnchor": ("sf_charter", 1193, "13.103", "unmarked"),
+    "currentExportLaborGeneralDefinitionsAnchor": ("sf_laboremployment", 6704, "101.1", "unmarked"),
+    "currentExportSubdivisionFinalMapAnchor": ("sf_subdivision", 510, "1356", "unmarked"),
+    "currentExportPublicWorksCharterDefinitionAnchor": ("sf_publicworks", 2120, "250.017", "unmarked"),
+    "currentExportPolicePortVehiclesAnchor": ("sf_police", 5873, "2313", "unmarked"),
 }
 
 
@@ -34,7 +39,7 @@ def main() -> None:
     args = parser.parse_args()
     data = json.loads(OUTPUT.read_text())
     validate(data)
-    summaries, witnesses = [], []
+    summaries, witnesses, disputes = [], [], []
     wanted = (ELECTIONS_515, ELECTIONS_586, *OTHER_WITNESSES.values())
     for d in data["exports"]:
         states = Counter(r["status"] for r in d["rows"])
@@ -44,6 +49,9 @@ def main() -> None:
                          f"{uncertain}⟩")
         for r in d["rows"]:
             anchor = int(RID.fullmatch(r["anchor"])[1].rsplit("-", 1)[1])
+            if r["identifierEvidence"] == "heading_and_anchor_disagree":
+                aliases = ", ".join(quoted(a) for a in r["candidateAnchorIdentifiers"])
+                disputes.append(f"  ⟨{quoted(d['collection'])}, {anchor}, {quoted(r['printedSection'])}, [{aliases}]⟩")
             if (d["collection"], anchor, r["printedSection"], r["status"]) in wanted:
                 witnesses.append(f"  ⟨{quoted(d['collection'])}, {anchor}, "
                                  f"some {quoted(r['printedSection'])}, {quoted(r['status'])}⟩")
@@ -59,6 +67,7 @@ def main() -> None:
         "import SanFranciscoLaw.CurrentExportModel", "", "namespace SanFranciscoLaw", "",
         "def currentExportSummaries : List CurrentExportSummary := [", ",\n".join(summaries), "]", "",
         "def currentExportWitnesses : List CurrentExportWitness := [", ",\n".join(witnesses), "]", "",
+        "def currentExportDisputes : List CurrentExportDispute := [", ",\n".join(disputes), "]", "",
         "theorem currentExportCountsBounded :",
         "    currentExportSummaries.all currentExportSummaryOk = true := by decide", "",
         "theorem currentExportHeadingTotal :",
@@ -69,6 +78,12 @@ def main() -> None:
         '    currentHasWitness currentExportWitnesses "sf_elections" 288 (some "586") "deleted_as_marked" = true := by decide',
         "", "theorem currentExportDeletedElections586DoesNotBecomeUnmarked :",
         '    currentHasWitness currentExportWitnesses "sf_elections" 288 (some "586") "unmarked" = false := by decide',
+        "", "theorem currentExportDisputedIdentifiersCount :",
+        f"    currentExportDisputes.length = {len(disputes)} := by decide",
+        "", "theorem currentPolice104717And107417RetainBothReadings :",
+        '    currentHasDispute currentExportDisputes "sf_police" 4427 "1047.17" "1074.17" = true := by decide',
+        "", "theorem currentPolice107417IsNotThePrintedReading :",
+        '    currentHasDispute currentExportDisputes "sf_police" 4427 "1074.17" "1047.17" = false := by decide',
         *other_proofs, "", "end SanFranciscoLaw", "",
     ))
     proof_names = ["impossibleCurrentSummaryRejected"]

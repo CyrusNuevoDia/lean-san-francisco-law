@@ -32,7 +32,7 @@ The first command returns ordinance `0232-25` for file `250975`. The second poin
 | [Signed 2025 enactments](docs/CURRENT-SOURCES.md) | 152 printed heading locators from Housing and Family Zoning amendments, plus six Building Inspection code adoption records that point to outside attachments. |
 | [Publisher's 2026 S-97 catalogue](docs/EDITIONS.md) | 657 navigation records across 19 collections and 30 edition notices across 26 title pages. |
 | [Zoning Maps source inventory](docs/ZONING-MAP.md) | The six map categories, their eight linked spatial layers, and the code sheet index. |
-| [Current publisher export](docs/CURRENT-EXPORT.md) | 960 section destinations from five of 19 collections, captured with the official Download control: Campaign and Governmental Conduct, Elections, Environment, Park, and Port. |
+| [Current publisher export](docs/CURRENT-EXPORT.md) | 6,676 section destinations from 12 of 19 collections, captured with the official Download control. The export guide lists the covered collections and the remaining gaps. |
 
 For an older version of a rule, look up its group and section number. To see what pointed to that rule in the 2014 export, use `where-used`:
 
@@ -45,6 +45,12 @@ python3 tools/current_export.py lookup sf_elections 515
 ```
 
 The historical Charter prints section 16.108 twice, with different operative windows. The index keeps both source lines. A match to a base section doesn't prove that a particular subsection appears in the source. A missing result means the index didn't find a record within its stated scope.
+
+## Capture the official exports again
+
+Use the [reusable publisher capture prompt](prompts/capture-sf-publisher-exports.md) for the browser steps. The publisher's Download panel prepares files in the background. Wait for the completed download and retain the original HTML locally.
+
+Run `python3 tools/capture_exports.py sources` to see the official links and `python3 tools/capture_exports.py guard` to check that raw paths stay ignored by Git. The [capture and replay guide](docs/CURRENT-EXPORT.md) shows how to adopt a local HTML file and reproduce the checked-in index. The script never contacts the publisher.
 
 ## What Lean checks
 

@@ -16,6 +16,18 @@ structure CurrentExportWitness where
   printedNumber : Option String
   disposition : String
 
+/-- The printed heading and the alternate anchor metadata are different fields. -/
+structure CurrentExportDispute where
+  collection : String
+  anchorNumber : Nat
+  printedNumber : String
+  alternateAnchors : List String
+
+def currentHasDispute (rows : List CurrentExportDispute) (collection : String)
+    (anchorNumber : Nat) (printedNumber alternate : String) : Bool :=
+  rows.any fun r => r.collection == collection && r.anchorNumber == anchorNumber &&
+    r.printedNumber == printedNumber && r.alternateAnchors.contains alternate
+
 def currentExportSummaryOk (row : CurrentExportSummary) : Bool :=
   decide (row.printedNumbers ≤ row.destinations ∧
     row.deletedMarkers + row.reservedMarkers + row.ordinanceTables ≤ row.destinations ∧
