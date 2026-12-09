@@ -4,6 +4,7 @@ open SanFranciscoLaw
 
 def usage : String :=
   "sf-law audit [--strict]\n" ++
+  "sf-law coverage\n" ++
   "sf-law lookup <catalogue-key | section-key | enactment-number | Board-file>\n" ++
   "sf-law examples\n" ++
   "sf-law case agenda <accessible-physical-hours|absent> <website-hours|absent>\n" ++
@@ -94,8 +95,16 @@ def badInput : IO UInt32 := do
   IO.eprintln usage
   return 64
 
+def reportCoverage : IO Unit := do
+  IO.println s!"Historical Charter 16.108 printed windows: 2001-06-30 => {repr (headingsAt charter16108PrintedWindows 20010630)}; 2001-07-01 => {repr (headingsAt charter16108PrintedWindows 20010701)}."
+  IO.println s!"Housing selected effective changes beyond overview cutoff: 2026-12-04: {repr (laterEffectiveInScope housingOverviewThrough 20261204 housingLaterSignedRecords)}"
+  IO.println s!"Housing selected effective changes beyond overview cutoff: 2026-12-05: {repr (laterEffectiveInScope housingOverviewThrough 20261205 housingLaterSignedRecords)}"
+  IO.println s!"Housing section-specific title-page cutoff leaves these selected records later: {repr (laterEffectiveInScope housingTitlePageThrough observationDay housingLaterSignedRecords)}"
+  IO.println "Comparisons of frozen source metadata, not findings about what the consolidated body says."
+
 def main : List String → IO UInt32
   | ["audit"] => audit false
+  | ["coverage"] => do reportCoverage; return 0
   | ["audit", "--strict"] => audit true
   | ["lookup", key] => lookup key
   | ["examples"] => do examples; return 0

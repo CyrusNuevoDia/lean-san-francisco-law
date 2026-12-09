@@ -1,0 +1,379 @@
+{
+  "edition": "2026 S-97",
+  "evidenceMethod": "Manual factual transcription of the public codifier title pages; not raw downloaded HTML.",
+  "historicalClaimBoundary": "Title-page publication wording only; neither effective-law coverage nor all operative text.",
+  "observedAt": "2026-12-09",
+  "pages": [
+    {
+      "collection": "sf_charter",
+      "observations": [
+        {
+          "dateAsPublished": "2022-11-03",
+          "kind": "ballot_amendment_approval_date"
+        }
+      ],
+      "scope": "sf_charter",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_charter/0-0-0-52610"
+    },
+    {
+      "collection": "sf_admin",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-10-30",
+          "effectiveDateAsPublished": "2026-11-30",
+          "file": "261014",
+          "kind": "ordinance",
+          "number": "227-26"
+        }
+      ],
+      "scope": "sf_admin",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_admin/0-0-0-2"
+    },
+    {
+      "collection": "sf_business",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-10-30",
+          "effectiveDateAsPublished": "2026-11-30",
+          "file": "260792",
+          "kind": "ordinance",
+          "number": "225-26"
+        }
+      ],
+      "scope": "sf_business",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_business/0-0-0-2"
+    },
+    {
+      "collection": "sf_campaign",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2024-06-21",
+          "effectiveDateAsPublished": "2024-07-22",
+          "file": "230868",
+          "kind": "ordinance",
+          "number": "116-24"
+        },
+        {
+          "adoptedDateAsPublished": "2024-03-05",
+          "effectiveDateAsPublished": "2024-04-12",
+          "kind": "ballot_measure",
+          "label": "Proposition D",
+          "operativeDateAsPublished": "2024-10-12"
+        }
+      ],
+      "scope": "sf_campaign",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_campaign/0-0-0-2"
+    },
+    {
+      "collection": "sf_environment",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-10-23",
+          "effectiveDateAsPublished": "2026-11-23",
+          "file": "260837",
+          "kind": "ordinance",
+          "number": "218-26"
+        }
+      ],
+      "scope": "sf_environment",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_environment/0-0-0-2"
+    },
+    {
+      "collection": "sf_fire",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-07-30",
+          "effectiveDateAsPublished": "2026-08-30",
+          "file": "260684",
+          "kind": "ordinance",
+          "number": "150-26"
+        }
+      ],
+      "scope": "sf_fire",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_fire/0-0-0-47748"
+    },
+    {
+      "collection": "sf_health",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-07-30",
+          "effectiveDateAsPublished": "2026-08-30",
+          "file": "260600",
+          "kind": "ordinance",
+          "number": "157-26"
+        }
+      ],
+      "scope": "sf_health",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_health/0-0-0-2"
+    },
+    {
+      "collection": "sf_elections",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-05-29",
+          "effectiveDateAsPublished": "2026-06-29",
+          "file": "260217",
+          "kind": "ordinance",
+          "number": "99-26"
+        }
+      ],
+      "scope": "sf_elections",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-2"
+    },
+    {
+      "collection": "sf_laboremployment",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-10-02",
+          "effectiveDateAsPublished": "2026-11-02",
+          "file": "260084",
+          "kind": "ordinance",
+          "number": "202-26"
+        }
+      ],
+      "scope": "sf_laboremployment",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_laboremployment/0-0-0-3290"
+    },
+    {
+      "collection": "sf_park",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-07-23",
+          "effectiveDateAsPublished": "2026-08-23",
+          "file": "250630",
+          "kind": "ordinance",
+          "number": "137-26"
+        }
+      ],
+      "scope": "sf_park",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_park/0-0-0-2"
+    },
+    {
+      "collection": "sf_planning",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-10-30",
+          "effectiveDateAsPublished": "2026-11-30",
+          "file": "260709",
+          "kind": "ordinance",
+          "number": "224-26"
+        }
+      ],
+      "scope": "sf_planning",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-17747"
+    },
+    {
+      "collection": "sf_zoningmaps",
+      "observations": [
+        {
+          "kind": "map_pointer_no_date_on_title_page",
+          "system": "ArcGIS Experience"
+        }
+      ],
+      "scope": "sf_zoningmaps",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_zoningmaps/0-0-0-339"
+    },
+    {
+      "collection": "sf_police",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-07-30",
+          "effectiveDateAsPublished": "2026-08-30",
+          "file": "260543",
+          "kind": "ordinance",
+          "number": "161-26"
+        }
+      ],
+      "scope": "sf_police",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_police/0-0-0-2"
+    },
+    {
+      "collection": "sf_port",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2025-12-10",
+          "effectiveDateAsPublished": "2026-01-10",
+          "file": "251051",
+          "kind": "ordinance",
+          "number": "242-25"
+        }
+      ],
+      "scope": "sf_port",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_port/0-0-0-2"
+    },
+    {
+      "collection": "sf_publicworks",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-09-19",
+          "effectiveDateAsPublished": "2026-10-19",
+          "file": "251211",
+          "kind": "ordinance",
+          "number": "186-26"
+        }
+      ],
+      "scope": "sf_publicworks",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_publicworks/0-0-0-2"
+    },
+    {
+      "collection": "sf_subdivision",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-07-23",
+          "effectiveDateAsPublished": "2026-08-23",
+          "file": "250630",
+          "kind": "ordinance",
+          "number": "137-26"
+        }
+      ],
+      "scope": "sf_subdivision",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_subdivision/0-0-0-2"
+    },
+    {
+      "collection": "sf_transportation",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-07-23",
+          "division": "I",
+          "effectiveDateAsPublished": "2026-08-23",
+          "file": "250630",
+          "kind": "ordinance",
+          "number": "137-26"
+        },
+        {
+          "approvedDateAsPublished": "2026-08-04",
+          "division": "II",
+          "effectiveDateAsPublished": "2026-09-04",
+          "kind": "resolution",
+          "number": "260804-066"
+        }
+      ],
+      "scope": "sf_transportation",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_transportation/0-0-0-51205"
+    },
+    {
+      "collection": "sf_ordtable",
+      "observations": [
+        {
+          "beginningYearAsPublished": 2011,
+          "kind": "amendment_table_scope"
+        }
+      ],
+      "scope": "sf_ordtable",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_ordtable/0-0-0-2"
+    },
+    {
+      "collection": "sf_building",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-11-04",
+          "effectiveDateAsPublished": "2026-12-05",
+          "file": null,
+          "kind": "ordinance",
+          "number": "234-26"
+        },
+        {
+          "dateAsPublished": "2025-07-11",
+          "kind": "administrative_bulletins_approved_through"
+        }
+      ],
+      "scope": "sf_building",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-103196"
+    },
+    {
+      "bookEditionAsPublished": "2025",
+      "collection": "sf_building",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-07-23",
+          "effectiveDateAsPublished": "2026-08-23",
+          "file": null,
+          "kind": "ordinance",
+          "number": "137-26"
+        },
+        {
+          "dateAsPublished": "2025-07-11",
+          "kind": "administrative_bulletins_approved_through"
+        }
+      ],
+      "scope": "bic:building",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-91586"
+    },
+    {
+      "bookEditionAsPublished": "2025",
+      "collection": "sf_building",
+      "observations": [
+        {
+          "dateAsPublished": "2025-12-31",
+          "kind": "legislation_adopted_through"
+        }
+      ],
+      "scope": "bic:electrical",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-84694"
+    },
+    {
+      "bookEditionAsPublished": "2025",
+      "collection": "sf_building",
+      "observations": [
+        {
+          "dateAsPublished": "2025-12-31",
+          "kind": "legislation_adopted_through"
+        }
+      ],
+      "scope": "bic:existing-building",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-87930"
+    },
+    {
+      "bookEditionAsPublished": "2025",
+      "collection": "sf_building",
+      "observations": [
+        {
+          "dateAsPublished": "2025-12-31",
+          "kind": "legislation_adopted_through"
+        }
+      ],
+      "scope": "bic:green-building",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-87478"
+    },
+    {
+      "bookEditionAsPublished": "2025",
+      "collection": "sf_building",
+      "observations": [
+        {
+          "approvedDateAsPublished": "2026-11-04",
+          "effectiveDateAsPublished": "2026-12-05",
+          "file": null,
+          "kind": "ordinance",
+          "number": "234-26"
+        }
+      ],
+      "scope": "bic:housing",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-52855"
+    },
+    {
+      "bookEditionAsPublished": "2025",
+      "collection": "sf_building",
+      "observations": [
+        {
+          "dateAsPublished": "2025-12-31",
+          "kind": "legislation_adopted_through"
+        }
+      ],
+      "scope": "bic:mechanical",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-85284"
+    },
+    {
+      "bookEditionAsPublished": "2025",
+      "collection": "sf_building",
+      "observations": [
+        {
+          "dateAsPublished": "2025-12-31",
+          "kind": "legislation_adopted_through"
+        }
+      ],
+      "scope": "bic:plumbing",
+      "sourceUrl": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-85773"
+    }
+  ],
+  "schemaVersion": 1
+}

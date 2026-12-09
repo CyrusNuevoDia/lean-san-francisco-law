@@ -25,3 +25,9 @@ open SanFranciscoLaw
 #print axioms catSixFootLeashMeets
 #print axioms catCarrierOnlyMeets
 #print axioms catNoRestraintFails
+#print axioms charterBeforeJuly2001SelectsEarlierPrintedRow
+#print axioms charterOnJuly2001SelectsLaterPrintedRow
+#print axioms housingOverviewOmitsTwoAlreadyEffectiveSelectedRecords
+#print axioms housingSpecificHeadlineIncludesLastSelectedEffectiveDate
+#print axioms housingDayBeforeCeilingChangeDoesNotCountIt
+#print axioms housingOnCeilingChangeCountsIt

@@ -1,0 +1,23 @@
+{
+  "commit": "5ee8e116836a4b302b4159d8f8fe1d84afae81ab",
+  "sha256": {
+    "Administrative.txt": "5fb28ca748f339d3301643ab825c2b273e52b2e34b4c8a3ec0f66899cb3c471b",
+    "Business.txt": "f16b8ca56ccba6c3513b329c7d53a2d3584eb37701de8b5e47c4a6c0550af4e9",
+    "Campaign.txt": "5b6ca10143ee811415f9524b982262288ce33fb12ee09fd940de3432e51949e7",
+    "Charter_sf.txt": "0d88df6e8cdaa82192ee686d9568978e47a4f5e38863a0b1383f1d7b9d2cad4d",
+    "Elections.txt": "02eedd8e3e580ffbaa1679a2e685432bdbca1283488fdded43a0c2330b984118",
+    "Environment.txt": "ffaed309d2352eba3c3207af9354c814f112d6a9571301be365e7b4e7dc17cea",
+    "Fire.txt": "0a8ffbdedd38fde09586f537f85322d74fc8bf2250ded5bb6e497ea8a4d70f94",
+    "Health.txt": "3439f29739927fe359872e716aca3d52a42d3a2865007c7eee0625eec2c8665f",
+    "OrdTable.txt": "3bd292dd38e2a69206fe748b780b6a086a439adc4b10da95075d47a1f38dff49",
+    "Park.txt": "b6ff30bbceeb411bb856afb2b514f9c24896be5e3d9d5c3c59fb953871ff0ed3",
+    "Planning.txt": "a536a53d5a1953c977174147a6b09c072dd876470bad9d7844aa35b4118c2af0",
+    "Police.txt": "2c503c8d7fd61e27812c54fd362e85d2f7f2b89f6af6d0df88505d2221dcc538",
+    "Port.txt": "96ec6cfd8b0e978dae17f2748a275763c5a45923364aaf1d652c97a6d42f9507",
+    "PublicWorks.txt": "827360f220db24c9aef1a581172e23ee7929c8c6c2aa291ba0a00f624e84958f",
+    "SFBuilding.txt": "a84c4742f0fc3ce9f1f174b70d83b1dbb7450796c6511682dd42ced4979a143b",
+    "Subdivision.txt": "36a700b6f466789c8816a82c758e6547e30117fb8c052dabd315ba73f66345f9",
+    "Transportation.txt": "db2048ea3d2405cec097350ba6147716094d46405ee5ecadc750ea1fff48f9ca",
+    "ZoningMaps.txt": "eb199cfc7df85dac9fa8dbe6873b3d3e9e77e6e660d0c5356e635afec55dbef4"
+  }
+}

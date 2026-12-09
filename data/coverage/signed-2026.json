@@ -1,0 +1,6729 @@
+{
+  "entries": [
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 1473,
+          "page": 4,
+          "section": "209.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 1473,
+          "page": 4,
+          "section": "210.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 1473,
+          "page": 4,
+          "section": "211.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 1473,
+          "page": 4,
+          "section": "249.5"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0001-26.pdf",
+      "effectiveDate": "2026-02-08",
+      "enactment": "0001-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250385",
+      "firstPageHeader": {
+        "enactment": "0001-26",
+        "file": "250385",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "4393bdf5aacbc3b3d5b7d7100966ee72d3ca8d18367a80d9ced8375e00df458b",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 706,
+          "page": 2,
+          "section": "350"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 204,
+          "page": 3,
+          "section": "31.22"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin",
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0002-26.pdf",
+      "effectiveDate": "2026-02-08",
+      "enactment": "0002-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250440",
+      "firstPageHeader": {
+        "enactment": "0002-26",
+        "file": "250440",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "fe133cf42e3a8b0eb44cd554b5297bcbd6f1232c941398fc7dd2f6375c67a1c0",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 675,
+          "page": 4,
+          "section": "176"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 675,
+          "page": 4,
+          "section": "311"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 675,
+          "page": 4,
+          "section": "317"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 675,
+          "page": 4,
+          "section": "333"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 675,
+          "page": 4,
+          "section": "415.4"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 675,
+          "page": 4,
+          "section": "415.5"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 675,
+          "page": 4,
+          "section": "415.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 675,
+          "page": 4,
+          "section": "415.7"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 82,
+          "page": 37,
+          "section": "37.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 82,
+          "page": 37,
+          "section": "37.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 82,
+          "page": 37,
+          "section": "37.8B"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 82,
+          "page": 37,
+          "section": "37.9"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 82,
+          "page": 37,
+          "section": "37"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin",
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0003-26.pdf",
+      "effectiveDate": "2026-02-08",
+      "enactment": "0003-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250926",
+      "firstPageHeader": {
+        "enactment": "0003-26",
+        "file": "250926",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "baf0b50b2f5a1c1a93fce79abec8e5e44ac87d93aaec2260489de50fd1e80735",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 38,
+          "page": 5,
+          "section": "102"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 38,
+          "page": 5,
+          "section": "176"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0004-26.pdf",
+      "effectiveDate": "2026-02-23",
+      "enactment": "0004-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250719",
+      "firstPageHeader": {
+        "enactment": "0004-26",
+        "file": "250719",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "684ec4a8288b40d07ee26336f4b5be617706496c9c3924eaf8c2069a04a3c5b1",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0005-26.pdf",
+      "effectiveDate": "2026-02-23",
+      "enactment": "0005-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250823",
+      "firstPageHeader": {
+        "enactment": "0005-26",
+        "file": "250823",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "296ca5c440aea07b99ffa60026d9261795e3b02d499bfcabc97331699e0bcdd0",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0006-26.pdf",
+      "effectiveDate": "2026-02-23",
+      "enactment": "0006-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250824",
+      "firstPageHeader": {
+        "enactment": "0006-26",
+        "file": "250824",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "519bb8454a6fa0a9d9fdcd43999dcd584aff60cc52080a872411d72b5f004584",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 619,
+          "page": 1,
+          "section": "3.20"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0007-26.pdf",
+      "effectiveDate": "2026-03-09",
+      "enactment": "0007-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251214",
+      "firstPageHeader": {
+        "enactment": "0007-26",
+        "file": "251214",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "f9574bcbc651fb64eadc4d9e42516750538c153fda7ba2fcf2f61afa985fc8e7",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin",
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0008-26.pdf",
+      "effectiveDate": "2026-02-06",
+      "enactment": "0008-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251216",
+      "firstPageHeader": {
+        "enactment": "0008-26",
+        "file": "251216",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e53f9249414350ca9054e635352855c71b65fb8ca46e796aa5a16c0099d9aa79",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1105,
+          "page": 1,
+          "section": "57.5"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1105,
+          "page": 1,
+          "section": "57.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1105,
+          "page": 1,
+          "section": "57.8"
+        },
+        {
+          "action": "add",
+          "code": "sf_admin",
+          "offset": 1116,
+          "page": 10,
+          "section": "57.10"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0009-26.pdf",
+      "effectiveDate": "2026-03-14",
+      "enactment": "0009-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251225",
+      "firstPageHeader": {
+        "enactment": "0009-26",
+        "file": "251225",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "5b434f70457ee729fd4850ac28b8a4045bb3e985ff86604889a81b61d326dfd6",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 439,
+          "page": 2,
+          "section": "132"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0010-26.pdf",
+      "effectiveDate": "2026-03-16",
+      "enactment": "0010-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250887",
+      "firstPageHeader": {
+        "enactment": "0010-26",
+        "file": "250887",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "3b0ffe8eeef5ddfb15f3412b156adfda15449b3006c74b04b76ce675c8a9c6fa",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_business",
+          "offset": 1091,
+          "page": 1,
+          "section": "782"
+        }
+      ],
+      "codeMentions": [
+        "sf_business"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0011-26.pdf",
+      "effectiveDate": "2026-03-16",
+      "enactment": "0011-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251002",
+      "firstPageHeader": {
+        "enactment": "0011-26",
+        "file": "251002",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "de4558fbfb0d69d9dc1c9bd5866bc0335dd65465dc549aa503b7321d6d819ade",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_building",
+          "offset": 491,
+          "page": 2,
+          "section": "106A.1.16"
+        },
+        {
+          "action": "revise",
+          "code": "sf_building",
+          "offset": 491,
+          "page": 2,
+          "section": "106A.1"
+        }
+      ],
+      "codeMentions": [
+        "sf_building"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0012-26.pdf",
+      "effectiveDate": "2026-03-16",
+      "enactment": "0012-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251024",
+      "firstPageHeader": {
+        "enactment": "0012-26",
+        "file": "251024",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "27ed72250fc21dd20ebd6f54a9f33fc0c8082f06587beb930e7a6c5c97acc606",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "102"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "106"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "121.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "121.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "121.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "134"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "138"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "147"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "155.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "201"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "202.12"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "204.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "210.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "249.5"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "249.31"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "270"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "270.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "303.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "305.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "306.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "306.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 613,
+          "page": 2,
+          "section": "306"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0013-26.pdf",
+      "effectiveDate": "2026-03-16",
+      "enactment": "0013-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251099",
+      "firstPageHeader": {
+        "enactment": "0013-26",
+        "file": "251099",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "944700488e2d5cd0a462501c95ed19745378a231c1ba99156b3904ae4c41e741",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0014-26.pdf",
+      "effectiveDate": "2026-03-16",
+      "enactment": "0014-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251100",
+      "firstPageHeader": {
+        "enactment": "0014-26",
+        "file": "251100",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e98ebaa82e72baf8cbb7397c2413592d2913f7af588070dda9afb886454e4883",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0015-26.pdf",
+      "effectiveDate": "2026-03-16",
+      "enactment": "0015-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251101",
+      "firstPageHeader": {
+        "enactment": "0015-26",
+        "file": "251101",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "6b26db7209c9c8e43a6d4b3b97f85e27af44d6696fe3f030d9db54fdeba4f7c9",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0016-26.pdf",
+      "effectiveDate": "2026-02-13",
+      "enactment": "0016-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251163",
+      "firstPageHeader": {
+        "enactment": "0016-26",
+        "file": "251163",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "75cb2ead51605504d1fca7f3e186aabce1ae90650ea9f51bb8e9b6f2001de27a",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0017-26.pdf",
+      "effectiveDate": "2026-02-13",
+      "enactment": "0017-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251164",
+      "firstPageHeader": {
+        "enactment": "0017-26",
+        "file": "251164",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "9771af388bc6b7177a4e5d5883f1ec3b5168569aabae5c338ebb699757684c83",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0018-26.pdf",
+      "effectiveDate": "2026-02-13",
+      "enactment": "0018-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251177",
+      "firstPageHeader": {
+        "enactment": "0018-26",
+        "file": "251177",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "3a0c8bf2f29cb561d85a0d17db2c80d79e788b4bdfbc7a51d88ab3d501300de2",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0019-26.pdf",
+      "effectiveDate": "2026-02-13",
+      "enactment": "0019-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251178",
+      "firstPageHeader": {
+        "enactment": "0019-26",
+        "file": "251178",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "343545c2250bda5c6f201f4c70a9a8a61a97cefb7572b8565574334590e845e6",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0020-26.pdf",
+      "effectiveDate": "2026-02-13",
+      "enactment": "0020-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251179",
+      "firstPageHeader": {
+        "enactment": "0020-26",
+        "file": "251179",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e89432efe7bb773fa6aaded0b2f9daf7a2bd04201d185ebb19b9e55013473e34",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0021-26.pdf",
+      "effectiveDate": "2026-02-13",
+      "enactment": "0021-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251180",
+      "firstPageHeader": {
+        "enactment": "0021-26",
+        "file": "251180",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "591b7780c0cb727c140b7a58ea2a993954d38797ccea4705d08c58967ffacf7b",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0022-26.pdf",
+      "effectiveDate": "2026-05-15",
+      "enactment": "0022-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251223",
+      "firstPageHeader": {
+        "enactment": "0022-26",
+        "file": "251223",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "db7d0c143a42b0bf830a9099234cea0e30c4c08ac3a950364ff5a7ad6bc44b5a",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0023-26.pdf",
+      "effectiveDate": "2026-02-13",
+      "enactment": "0023-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251226",
+      "firstPageHeader": {
+        "enactment": "0023-26",
+        "file": "251226",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "a713701bf2537f9bc8a0a369e8679b39bbbb762e15beea83f38debb071fe9b9d",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1273,
+          "page": 1,
+          "section": "5800"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1273,
+          "page": 1,
+          "section": "5801"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1273,
+          "page": 1,
+          "section": "5802"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1273,
+          "page": 1,
+          "section": "5809"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1273,
+          "page": 1,
+          "section": "5812"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1273,
+          "page": 1,
+          "section": "5813"
+        }
+      ],
+      "codeMentions": [
+        "sf_police"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0024-26.pdf",
+      "effectiveDate": "2026-03-16",
+      "enactment": "0024-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251251",
+      "firstPageHeader": {
+        "enactment": "0024-26",
+        "file": "251251",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "a0f30ab6caf9a12b5d001a03e5c07d99571567267e62e701e7bc513375ac4271",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0025-26.pdf",
+      "effectiveDate": "2026-02-27",
+      "enactment": "0025-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251255",
+      "firstPageHeader": {
+        "enactment": "0025-26",
+        "file": "251255",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "eaa57bc97a856938a01d9b7d282520605e8bb4264c87c525dc7db3e43dec9a46",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin",
+        "sf_laboremployment",
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0026-26.pdf",
+      "effectiveDate": "2026-03-30",
+      "enactment": "0026-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251246",
+      "firstPageHeader": {
+        "enactment": "0026-26",
+        "file": "251246",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "2ee42fd83ad871b6457ddc3bce1f1345f1ccaf90cfdcc64c6c357485f6494b9c",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1806,
+          "page": 4,
+          "section": "4.19"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0027-26.pdf",
+      "effectiveDate": "2026-03-30",
+      "enactment": "0027-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251224",
+      "firstPageHeader": {
+        "enactment": "0027-26",
+        "file": "251224",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "f9103076bc3ad1951baa13126cf65084175d22e6aba7362ae2a0aea0ccc17f27",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 817,
+          "page": 1,
+          "section": "3710.7"
+        }
+      ],
+      "codeMentions": [
+        "sf_police"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0028-26.pdf",
+      "effectiveDate": "2026-03-30",
+      "enactment": "0028-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251165",
+      "firstPageHeader": {
+        "enactment": "0028-26",
+        "file": "251165",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "b4ca5c1de4d14f9167afedd4ee2b4a3e32ec469e90a006208ddf68511524023c",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 702,
+          "page": 3,
+          "section": "102"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 1689,
+          "page": 5,
+          "section": "718"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0029-26.pdf",
+      "effectiveDate": "2026-03-30",
+      "enactment": "0029-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251103",
+      "firstPageHeader": {
+        "enactment": "0029-26",
+        "file": "251103",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "db202bb0bf7c37e830cab9b99c0b6e86e849269bfb146f27678e0f70da5a1636",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0030-26.pdf",
+      "effectiveDate": "2026-03-30",
+      "enactment": "0030-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250814",
+      "firstPageHeader": {
+        "enactment": "0030-26",
+        "file": "250814",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "f960d131cec27ef61aeeb3f9491572acbfde4af0d20ce8773536c708ac64f1f7",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 41,
+          "page": 2,
+          "section": "107.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 41,
+          "page": 2,
+          "section": "107B.1"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0031-26.pdf",
+      "effectiveDate": "2026-03-30",
+      "enactment": "0031-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250391",
+      "firstPageHeader": {
+        "enactment": "0031-26",
+        "file": "250391",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "70013859d5f02e41ff31799b8844a2b1c8f2f50929ee62c4033ebed4a764dcd6",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "delete",
+          "code": "sf_admin",
+          "offset": 870,
+          "page": 1,
+          "section": "2A.91"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0032-26.pdf",
+      "effectiveDate": "2026-04-06",
+      "enactment": "0032-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251143",
+      "firstPageHeader": {
+        "enactment": "0032-26",
+        "file": "251143",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "d98d3fbe82e8a7950309f1f12b3e1002bc6c0fbad4435a74bb2de5810b2e7868",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0033-26.pdf",
+      "effectiveDate": "2026-03-06",
+      "enactment": "0033-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251248",
+      "firstPageHeader": {
+        "enactment": "0033-26",
+        "file": "251248",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "538433098535a0256a3cef567bb364ee9e7f8e3791121ef6a8c69c5b798eb8f1",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1681,
+          "page": 1,
+          "section": "94B.4"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0034-26.pdf",
+      "effectiveDate": "2026-04-06",
+      "enactment": "0034-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251253",
+      "firstPageHeader": {
+        "enactment": "0034-26",
+        "file": "251253",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "69fd4bfe129d5bd74c890605420c3bd2cce817cfff49fa26880d40d094edc7cc",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0035-26.pdf",
+      "effectiveDate": "2026-03-06",
+      "enactment": "0035-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260085",
+      "firstPageHeader": {
+        "enactment": "0035-26",
+        "file": "260085",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "5eb23e555e0b8a8c5f5c7a7a62f1943341005d5df5eaa27c23bdd623a1b3951b",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0036-26.pdf",
+      "effectiveDate": "2026-03-12",
+      "enactment": "0036-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251249",
+      "firstPageHeader": {
+        "enactment": "0036-26",
+        "file": "251249",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ee78879b27223275ca3c6ed6e48bf1ee7dbec3f0c97b12ff82de09147aae6d99",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "add",
+          "code": "sf_planning",
+          "offset": 1455,
+          "page": 3,
+          "section": "202.11"
+        },
+        {
+          "action": "add",
+          "code": "sf_planning",
+          "offset": 1455,
+          "page": 3,
+          "section": "205.8"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 378,
+          "page": 61,
+          "section": "202.8"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0037-26.pdf",
+      "effectiveDate": "2026-04-11",
+      "enactment": "0037-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250886",
+      "firstPageHeader": {
+        "enactment": "0037-26",
+        "file": "250886",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "9ec481d5888e53140092e10705693ab458a822bef9a961ef4bfd630786449832",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 740,
+          "page": 4,
+          "section": "94A.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 740,
+          "page": 4,
+          "section": "94A.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 740,
+          "page": 4,
+          "section": "94A.4"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 740,
+          "page": 4,
+          "section": "94A.5"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 740,
+          "page": 4,
+          "section": "94A.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 740,
+          "page": 4,
+          "section": "94A.7"
+        },
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 1760,
+          "page": 15,
+          "section": "793"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin",
+        "sf_publicworks"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0038-26.pdf",
+      "effectiveDate": "2026-04-12",
+      "enactment": "0038-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251004",
+      "firstPageHeader": {
+        "enactment": "0038-26",
+        "file": "251004",
+        "method": "visual_readback",
+        "page": 1
+      },
+      "machineFirstPageHeader": {
+        "enactment": "0938-26",
+        "file": "251004",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "6fecad9cffa4165139e9636959ef5d23dca61810fd813fdd0e7c44d3104fcd81",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_fire"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0039-26.pdf",
+      "effectiveDate": "2026-04-12",
+      "enactment": "0039-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251247",
+      "firstPageHeader": {
+        "enactment": "0039-26",
+        "file": "251247",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "4dfd9bb8518b79007cd8a55e2260e5c819a2823ca94b130d2b81ff113278cf89",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://www.sf.gov/documents/54435/o0040-26_20BmGSD.pdf",
+      "effectiveDate": "2026-03-20",
+      "enactment": "0040-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260001",
+      "firstPageHeader": {
+        "enactment": "0040-26",
+        "file": "260001",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "49a0cfe4f9fa2c7609c50e91ae634c4c7a95c9621dd7457fe97acddf6cf33da8",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://www.sf.gov/documents/54434/o0041-26_38v7Bx8.pdf",
+      "effectiveDate": "2026-03-20",
+      "enactment": "0041-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260012",
+      "firstPageHeader": {
+        "enactment": "0041-26",
+        "file": "260012",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "fb763bc91650876a1be34b821bb13f5a3b67e08bc296146809f4cc2354966258",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://www.sf.gov/documents/54433/o0042-26_JHr3Ap6.pdf",
+      "effectiveDate": "2026-03-20",
+      "enactment": "0042-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260080",
+      "firstPageHeader": {
+        "enactment": "0042-26",
+        "file": "260080",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "2a9c53fe9b19eef69937c7de4c449e4f2dee11f3d743ed4598c6d4807d491392",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_police"
+      ],
+      "document": "https://www.sf.gov/documents/54432/o0043-26_vJXCi4l.pdf",
+      "effectiveDate": "2026-04-26",
+      "enactment": "0043-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251252",
+      "firstPageHeader": {
+        "enactment": "0043-26",
+        "file": "251252",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e1cbe7d5c76debe93b018504d0a63d015af961d8426e959822a1951324e59ff8",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "add",
+          "code": "sf_planning",
+          "offset": 1133,
+          "page": 4,
+          "section": "249.26"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://www.sf.gov/documents/54431/o0044-26_R7jPyUn.pdf",
+      "effectiveDate": "2026-04-26",
+      "enactment": "0044-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251144",
+      "firstPageHeader": {
+        "enactment": "0044-26",
+        "file": "251144",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "1b6b832e99d25e4bde2bd6e07e79ef51d2f04184faf2b96a509daacfd0885197",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 1502,
+          "page": 4,
+          "section": "249.15"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://www.sf.gov/documents/54430/o0045-26_BW49WOl.pdf",
+      "effectiveDate": "2026-04-26",
+      "enactment": "0045-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251250",
+      "firstPageHeader": {
+        "enactment": "0045-26",
+        "file": "251250",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "64cccc9c1d5ceccea843c0b32dcbf8159372d67ebe273b2f78c1aaa3eb3f0bee",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_police",
+        "sf_publicworks"
+      ],
+      "document": "https://www.sf.gov/documents/54429/o0046-26_j27cnBn.pdf",
+      "effectiveDate": "2026-04-26",
+      "enactment": "0046-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260133",
+      "firstPageHeader": {
+        "enactment": "0046-26",
+        "file": "260133",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "a7bc417a26d9f0e1e7c9ead0679c2f7f566c34deaaac6335c0c65e5aed5c8761",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin",
+        "sf_park",
+        "sf_planning",
+        "sf_publicworks"
+      ],
+      "document": "https://www.sf.gov/documents/54428/o0047-26_89lu97W.pdf",
+      "effectiveDate": "2026-04-26",
+      "enactment": "0047-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251220",
+      "firstPageHeader": {
+        "enactment": "0047-26",
+        "file": "251220",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "c60c42fb60ed44619d5a8dda0d9d52b3a2710362a5c387fffc5187d837296294",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 152,
+          "page": 2,
+          "section": "94D.3"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://www.sf.gov/documents/54427/o0048-26_3QNGUD8.pdf",
+      "effectiveDate": "2026-04-26",
+      "enactment": "0048-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260131",
+      "firstPageHeader": {
+        "enactment": "0048-26",
+        "file": "260131",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ebadcc7dca57c814b645c04f3b9ecedb2fed5ef36a7e6b08bc0104980c46e9e3",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 29,
+          "page": 2,
+          "section": "451"
+        },
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 29,
+          "page": 2,
+          "section": "454"
+        },
+        {
+          "action": "revise",
+          "code": "sf_business",
+          "offset": 31,
+          "page": 12,
+          "section": "249.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_business",
+          "offset": 31,
+          "page": 12,
+          "section": "249.23"
+        },
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 965,
+          "page": 18,
+          "section": "184.80"
+        }
+      ],
+      "codeMentions": [
+        "sf_publicworks"
+      ],
+      "document": "https://www.sf.gov/documents/54426/o0049-26.pdf",
+      "effectiveDate": "2026-05-11",
+      "enactment": "0049-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250967",
+      "firstPageHeader": {
+        "enactment": "0049-26",
+        "file": "250967",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "3bcb8836376b1869cf32ed41cf8fffeb256dbc846c4f4e28116e75d0b4001b7f",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://www.sf.gov/documents/54425/o0050-26.pdf",
+      "effectiveDate": "2026-05-11",
+      "enactment": "0050-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250979",
+      "firstPageHeader": {
+        "enactment": "0050-26",
+        "file": "250979",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ac2f7696c9df18487a96877f500542827baa63c2fe8f1044f11817c38b93c9e8",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 1270,
+          "page": 4,
+          "section": "283"
+        },
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 1270,
+          "page": 4,
+          "section": "283.1"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin",
+        "sf_health"
+      ],
+      "document": "https://www.sf.gov/documents/54437/o0051-26.pdf",
+      "effectiveDate": "2026-05-11",
+      "enactment": "0051-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251254",
+      "firstPageHeader": {
+        "enactment": "0051-26",
+        "file": "251254",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "4db0dec3424ce77a36d1a144da93b26ba34d4bdb642b2cab9bbc73787c032773",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://www.sf.gov/documents/54436/o0052-26.pdf",
+      "effectiveDate": "2026-04-10",
+      "enactment": "0052-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260176",
+      "firstPageHeader": {
+        "enactment": "0052-26",
+        "file": "260176",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "537091144ea045923420b1eb99cfac15441fa525ed807e6128d950bf95cdf082",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0053-26.pdf",
+      "effectiveDate": "2026-04-16",
+      "enactment": "0053-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260108",
+      "firstPageHeader": {
+        "enactment": "0053-26",
+        "file": "260108",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "909d4945355293561c10ce70ccc498961d6094ba7cd2225d5bf7e9e9bdf29ca0",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0054-26.pdf",
+      "effectiveDate": "2026-04-16",
+      "enactment": "0054-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260109",
+      "firstPageHeader": {
+        "enactment": "0054-26",
+        "file": "260109",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "f910b497bbb4c507c49de3b0b6dd741211db7fd3811a0e03d05940ebae67dff1",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0055-26.pdf",
+      "effectiveDate": "2026-04-16",
+      "enactment": "0055-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260110",
+      "firstPageHeader": {
+        "enactment": "0055-26",
+        "file": "260110",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "b3ee933efb083b68c17583b468c53e90d3a8add8f6ad57208382290bb2ea4a2b",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0056-26.pdf",
+      "effectiveDate": "2026-04-16",
+      "enactment": "0056-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260112",
+      "firstPageHeader": {
+        "enactment": "0056-26",
+        "file": "260112",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "1465c0e060980a126cab9a6a62b1c313b2caeaaf912684c0d8b7978556c41b46",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0057-26.pdf",
+      "effectiveDate": "2026-04-16",
+      "enactment": "0057-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260114",
+      "firstPageHeader": {
+        "enactment": "0057-26",
+        "file": "260114",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "246344120ffd4e950390a19eaca190e2c9ab8f9865314b40c441059aa860a0be",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0058-26.pdf",
+      "effectiveDate": "2026-04-16",
+      "enactment": "0058-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260115",
+      "firstPageHeader": {
+        "enactment": "0058-26",
+        "file": "260115",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ac33f64437b8ed1612d1d3947955e7e75d7f09c6a3f07eae10da4d1475531ac5",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 1325,
+          "page": 1,
+          "section": "900"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 1325,
+          "page": 1,
+          "section": "901"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 1325,
+          "page": 1,
+          "section": "902"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 1325,
+          "page": 1,
+          "section": "903"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 1325,
+          "page": 1,
+          "section": "904"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 1325,
+          "page": 1,
+          "section": "905"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 1325,
+          "page": 1,
+          "section": "907"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 1325,
+          "page": 1,
+          "section": "908"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 1325,
+          "page": 1,
+          "section": "909"
+        }
+      ],
+      "codeMentions": [
+        "sf_environment"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0059-26.pdf",
+      "effectiveDate": "2026-05-17",
+      "enactment": "0059-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260177",
+      "firstPageHeader": {
+        "enactment": "0059-26",
+        "file": "260177",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "77d4b5aac1a63305dce5682c8017d8959fe0c81c274cd8c85853f33e10d3fbeb",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0060-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0060-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260151",
+      "firstPageHeader": {
+        "enactment": "0060-26",
+        "file": "260151",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "76bc7e2dee276a061ad9b983de6cb8e2bd417844666636c3ed8db15396615fb9",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0061-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0061-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260152",
+      "firstPageHeader": {
+        "enactment": "0061-26",
+        "file": "260152",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "f81fa3b9fa426eb22e100936240e79a1444635f361a497cefb54bd086e29e075",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0062-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0062-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260153",
+      "firstPageHeader": {
+        "enactment": "0062-26",
+        "file": "260153",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e9263870a961f15d5ca6348ee36fba78ea5ff937ff856139adf55d2a004ab7cb",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0063-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0063-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260154",
+      "firstPageHeader": {
+        "enactment": "0063-26",
+        "file": "260154",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "17a730507769fb147c99bb6d9990c7c89914d50c80cb31b7f47422ae401ac959",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0064-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0064-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260155",
+      "firstPageHeader": {
+        "enactment": "0064-26",
+        "file": "260155",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "909872eb73cc9f1078aea8fe591f01862ac82940e18c0759e89a2ace4f1301bf",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0065-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0065-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260156",
+      "firstPageHeader": {
+        "enactment": "0065-26",
+        "file": "260156",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "204d2fec6e16ccfdf43f47a0424adf83e80db8a161cef8881946b197ca4ab650",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0066-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0066-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260157",
+      "firstPageHeader": {
+        "enactment": "0066-26",
+        "file": "260157",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "20eab3fd4a82bd7ffd2557470e94e094264a18379481a0a175f004a704fd8a26",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0067-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0067-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260158",
+      "firstPageHeader": {
+        "enactment": "0067-26",
+        "file": "260158",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "559a9312d5c8903b5434d00f2e1839541dfed855face1e515cd790139288bd01",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0068-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0068-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260159",
+      "firstPageHeader": {
+        "enactment": "0068-26",
+        "file": "260159",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "f5cfb2e369cc6b2e470235bc2ac659e1dda1dade4420670fdf96d11d8167a2f1",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0069-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0069-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260160",
+      "firstPageHeader": {
+        "enactment": "0069-26",
+        "file": "260160",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "d32a4e568a4e4b2a3e1a8ab9956affba73f96471dbd4b392d424df5f77107258",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0070-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0070-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260161",
+      "firstPageHeader": {
+        "enactment": "0070-26",
+        "file": "260161",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "6337fbd30d3e7c71399ff9178fc8a4cf6b089320c6c23f5edb90b25b4b1a3f16",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0071-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0071-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260162",
+      "firstPageHeader": {
+        "enactment": "0071-26",
+        "file": "260162",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ee9fed74b0ba217954d04245c1c14d5c55e1f0f75b9e26a4a01b3f02b41061f1",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0072-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0072-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260163",
+      "firstPageHeader": {
+        "enactment": "0072-26",
+        "file": "260163",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "0e20350a0363cc52b61e05ae17b0da986c602d3f85bad259e2f8efa87c7dc3ff",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0073-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0073-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260164",
+      "firstPageHeader": {
+        "enactment": "0073-26",
+        "file": "260164",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "6b2f0c415d5cbb849b5b7280265b710c6bece708fae8205c688840a5ab965591",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin",
+        "sf_fire"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0074-26.pdf",
+      "effectiveDate": "2026-05-31",
+      "enactment": "0074-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260216",
+      "firstPageHeader": {
+        "enactment": "0074-26",
+        "file": "260216",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "40d15ff3ba75e0ea1597b412ad16606cca0be744a36fdb36fc61fae1426091a5",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1458,
+          "page": 1,
+          "section": "94B.4"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0075-26.pdf",
+      "effectiveDate": "2026-06-07",
+      "enactment": "0075-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260038",
+      "firstPageHeader": {
+        "enactment": "0075-26",
+        "file": "260038",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "8b05ccb7d087cb83898b5cfd417225b3c2ada43191ce4131582f235fff80f75f",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 30,
+          "page": 5,
+          "section": "723"
+        },
+        {
+          "action": "add",
+          "code": "sf_transportation",
+          "offset": 31,
+          "page": 6,
+          "section": "7.2.56"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin",
+        "sf_publicworks",
+        "sf_transportation"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0076-26.pdf",
+      "effectiveDate": "2026-06-07",
+      "enactment": "0076-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260238",
+      "firstPageHeader": {
+        "enactment": "0076-26",
+        "file": "260238",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "b9860715dd1ff28eeeb1b8ae746d5949d983a30bff667250be2ead0249a9ed0a",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0077-26.pdf",
+      "effectiveDate": "2026-06-08",
+      "enactment": "0077-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260083",
+      "firstPageHeader": {
+        "enactment": "0077-26",
+        "file": "260083",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "0bfeda0cfca2d87fdc964aa1b6afb15ad0596cd682cdd7c74eeadeaafb696230",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 214,
+          "page": 2,
+          "section": "107.3"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0078-26.pdf",
+      "effectiveDate": "2026-06-08",
+      "enactment": "0078-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260179",
+      "firstPageHeader": {
+        "enactment": "0078-26",
+        "file": "260179",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ddec7967ac183c029605bf6a4c918f53a353445b1adc8c72ffe93382ce1a4b18",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0079-26.pdf",
+      "effectiveDate": "2026-06-08",
+      "enactment": "0079-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260240",
+      "firstPageHeader": {
+        "enactment": "0079-26",
+        "file": "260240",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "6f2e0f814c5c4898c2047df974a927d9d80e5ea8061662f41b33d0f93f86713a",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1392,
+          "page": 1,
+          "section": "94B.4"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0080-26.pdf",
+      "effectiveDate": "2026-06-08",
+      "enactment": "0080-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260304",
+      "firstPageHeader": {
+        "enactment": "0080-26",
+        "file": "260304",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "86426f7b3ced8db5a8ed7cb1e531a531b054488b343c04e39d79084a9ff9bfa6",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0081-26.pdf",
+      "effectiveDate": "2026-05-08",
+      "enactment": "0081-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260116",
+      "firstPageHeader": {
+        "enactment": "0081-26",
+        "file": "260116",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "720cdd1a51f40dbb83988061828173475fc24310973d3f6088b60060c4c560ca",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "add",
+          "code": "sf_planning",
+          "offset": 793,
+          "page": 6,
+          "section": "207.11"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0082-26.pdf",
+      "effectiveDate": "2026-06-08",
+      "enactment": "0082-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260132",
+      "firstPageHeader": {
+        "enactment": "0082-26",
+        "file": "260132",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "223a92963ac719d5269c709aeaa0a9c573c728f84cb88be866a53a7303319595",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0083-26.pdf",
+      "effectiveDate": "2026-05-08",
+      "enactment": "0083-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260201",
+      "firstPageHeader": {
+        "enactment": "0083-26",
+        "file": "260201",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "83a8a8931f5736584c7a469656857b0dd9d520a21109b5e88d299583864ae902",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0084-26.pdf",
+      "effectiveDate": "2026-05-08",
+      "enactment": "0084-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260233",
+      "firstPageHeader": {
+        "enactment": "0084-26",
+        "file": "260233",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "cdfe9c2f4abd37f9411a792d2210e8cea2d024b11dad508197c1f79ce7bad8ce",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0085-26.pdf",
+      "effectiveDate": "2026-05-11",
+      "enactment": "0085-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260235",
+      "firstPageHeader": {
+        "enactment": "0085-26",
+        "file": "260235",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "22a3dbc516d408f1e1c0b59fd845f0560fb6765dde15af73ba36ce7b19ec67fb",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0086-26.pdf",
+      "effectiveDate": "2026-05-08",
+      "enactment": "0086-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260236",
+      "firstPageHeader": {
+        "enactment": "0086-26",
+        "file": "260236",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "417b77b53f1cf064183e2383bb01f2a59e42e8563527de29fb2681d4e4f9dd23",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0087-26.pdf",
+      "effectiveDate": "2026-05-11",
+      "enactment": "0087-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260299",
+      "firstPageHeader": {
+        "enactment": "0087-26",
+        "file": "260299",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "dacbb1e3ab8774485269613d1730e9ee3c55f1880f3bcf915ff17be7d9389de2",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0088-26.pdf",
+      "effectiveDate": "2026-05-11",
+      "enactment": "0088-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260355",
+      "firstPageHeader": {
+        "enactment": "0088-26",
+        "file": "260355",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "95c594a94f97fd0218ac7f3b4946a1c90506f585337bc141f5aa7a1b410ddb0f",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0089-26.pdf",
+      "effectiveDate": "2026-05-08",
+      "enactment": "0089-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260356",
+      "firstPageHeader": {
+        "enactment": "0089-26",
+        "file": "260356",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "70cd281706eac0ddad7fe06fa2d1111754533640b5e3851bfa2a984c3bd1f8c8",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0090-26.pdf",
+      "effectiveDate": "2026-05-08",
+      "enactment": "0090-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260357",
+      "firstPageHeader": {
+        "enactment": "0090-26",
+        "file": "260357",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "40eba1bf9ac36d17e26ea2538204552039922b4df36a26a3952f7f2fe10059f9",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0091-26.pdf",
+      "effectiveDate": "2026-05-15",
+      "enactment": "0091-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260298",
+      "firstPageHeader": {
+        "enactment": "0091-26",
+        "file": "260298",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "251a74ef8f4db248d2e22131892c7e189d602a9016be55c6ee1d7e33d7a4abb6",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_housing",
+          "offset": 316,
+          "page": 2,
+          "section": "604"
+        }
+      ],
+      "codeMentions": [
+        "sf_housing"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0092-26.pdf",
+      "effectiveDate": "2026-06-15",
+      "enactment": "0092-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260295",
+      "firstPageHeader": {
+        "enactment": "0092-26",
+        "file": "260295",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e7d1436f2b59245bc30dc08e3fc6d695dc14f405c59478ba4d6b14e85e9772d0",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0093-26.pdf",
+      "effectiveDate": "2026-06-15",
+      "enactment": "0093-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260301",
+      "firstPageHeader": {
+        "enactment": "0093-26",
+        "file": "260301",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "17c746e41854aeaee794703c12cc890083b1ad1c80391eb89768114faa626ff2",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1252,
+          "page": 2,
+          "section": "99.5"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0094-26.pdf",
+      "effectiveDate": "2026-06-15",
+      "enactment": "0094-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260302",
+      "firstPageHeader": {
+        "enactment": "0094-26",
+        "file": "260302",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "b7f613661cd63f9c6501a9ac3db14f335b44616d3715ab9fc6431c226f92b7be",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_transportation",
+          "offset": 1546,
+          "page": 1,
+          "section": "6.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_transportation",
+          "offset": 1546,
+          "page": 1,
+          "section": "6.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_transportation",
+          "offset": 1546,
+          "page": 1,
+          "section": "6.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 936,
+          "page": 7,
+          "section": "94D"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin",
+        "sf_transportation"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0095-26.pdf",
+      "effectiveDate": "2026-06-20",
+      "enactment": "0095-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260294",
+      "firstPageHeader": {
+        "enactment": "0095-26",
+        "file": "260294",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "1f8b489479429a7e94f431bfeca6a9278ea67fa995a57f2589f60f52d045d92c",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0096-26.pdf",
+      "effectiveDate": "2026-06-21",
+      "enactment": "0096-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260296",
+      "firstPageHeader": {
+        "enactment": "0096-26",
+        "file": "260296",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "23d679282c9152e3f9ea51de770142067c65947eedb23d3058114acb8d6c6b67",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0097-26.pdf",
+      "effectiveDate": "2026-05-21",
+      "enactment": "0097-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260297",
+      "firstPageHeader": {
+        "enactment": "0097-26",
+        "file": "260297",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "aed3322025d94f6bac652f8a20b049813fedd3b891a1d7d83a5fff2755dd40b2",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0098-26.pdf",
+      "effectiveDate": "2026-05-21",
+      "enactment": "0098-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260360",
+      "firstPageHeader": {
+        "enactment": "0098-26",
+        "file": "260360",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "de8e523e29beef1164732e1920cc78e623a5ee3a7f59b79eb590134c8c787c08",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "delete",
+          "code": "sf_admin",
+          "offset": 638,
+          "page": 144,
+          "section": "2A.85"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 973,
+          "page": 158,
+          "section": "7.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 973,
+          "page": 158,
+          "section": "7.4"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 973,
+          "page": 158,
+          "section": "7.7"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 164,
+          "page": 162,
+          "section": "8.24-5"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1056,
+          "page": 163,
+          "section": "9A.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 256,
+          "page": 164,
+          "section": "10.100-73"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 256,
+          "page": 164,
+          "section": "10.100-131"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 256,
+          "page": 164,
+          "section": "10.100-376TO"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1294,
+          "page": 167,
+          "section": "10E.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1294,
+          "page": 167,
+          "section": "10E.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 386,
+          "page": 169,
+          "section": "12A.4"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 755,
+          "page": 174,
+          "section": "12D.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 755,
+          "page": 174,
+          "section": "12D.8"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 755,
+          "page": 174,
+          "section": "12D.9"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 755,
+          "page": 174,
+          "section": "12D.11"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 755,
+          "page": 174,
+          "section": "12D.15"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 93,
+          "page": 180,
+          "section": "14B"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1692,
+          "page": 182,
+          "section": "15.12"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1339,
+          "page": 202,
+          "section": "22A.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 823,
+          "page": 205,
+          "section": "24.7"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 665,
+          "page": 210,
+          "section": "30.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 665,
+          "page": 210,
+          "section": "30.4"
+        },
+        {
+          "action": "delete",
+          "code": "sf_admin",
+          "offset": 1301,
+          "page": 220,
+          "section": "36.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 33,
+          "page": 223,
+          "section": "37.4"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 33,
+          "page": 223,
+          "section": "37.5"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1158,
+          "page": 226,
+          "section": "41.21"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 901,
+          "page": 234,
+          "section": "54.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 41,
+          "page": 239,
+          "section": "57.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1264,
+          "page": 240,
+          "section": "70.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 477,
+          "page": 241,
+          "section": "83.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 458,
+          "page": 242,
+          "section": "86.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1490,
+          "page": 251,
+          "section": "107A.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 709,
+          "page": 254,
+          "section": "121.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 560,
+          "page": 271,
+          "section": "41.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 560,
+          "page": 271,
+          "section": "41.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 560,
+          "page": 271,
+          "section": "3809"
+        },
+        {
+          "action": "revise",
+          "code": "sf_park",
+          "offset": 218,
+          "page": 281,
+          "section": "13.01"
+        },
+        {
+          "action": "revise",
+          "code": "sf_park",
+          "offset": 218,
+          "page": 281,
+          "section": "13.02"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 815,
+          "page": 286,
+          "section": "240"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0099-26.pdf",
+      "effectiveDate": "2026-06-29",
+      "enactment": "0099-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260217",
+      "firstPageHeader": {
+        "enactment": "0099-26",
+        "file": "260217",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "b3e3db429a0b4bf9f64426aa41843d2bcbe8e0d4604c69c28bc134d516f906d8",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "add",
+          "code": "sf_admin",
+          "offset": 1729,
+          "page": 3,
+          "section": "10.100-305.5"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0100-26.pdf",
+      "effectiveDate": "2026-07-06",
+      "enactment": "0100-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260300",
+      "firstPageHeader": {
+        "enactment": "0100-26",
+        "file": "260300",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "8d4f2977ff3d22a236b2113f7e3e2942010fb1bc566c845dfa4e0db750c3e484",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0101-26.pdf",
+      "effectiveDate": "2026-07-12",
+      "enactment": "0101-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260334",
+      "firstPageHeader": {
+        "enactment": "0101-26",
+        "file": "260334",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "4965625bb3769461a55e073ca64243ebc4605504cfceb379294f238d06656454",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0102-26.pdf",
+      "effectiveDate": "2026-06-11",
+      "enactment": "0102-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260335",
+      "firstPageHeader": {
+        "enactment": "0102-26",
+        "file": "260335",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "17e9ffe43430b25d912f46d4bc09d1af156e6eaa3a050787af362a5d396f3022",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0103-26.pdf",
+      "effectiveDate": "2026-06-11",
+      "enactment": "0103-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260336",
+      "firstPageHeader": {
+        "enactment": "0103-26",
+        "file": "260336",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "84b2f2f5d0bd774d236b5a095937854771a120a7296a7980da255a440ca06757",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0104-26.pdf",
+      "effectiveDate": "2026-06-11",
+      "enactment": "0104-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260337",
+      "firstPageHeader": {
+        "enactment": "0104-26",
+        "file": "260337",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e3b0d40bd89611852bc8970798707a0f411c2da4af2d9657dae2aa5fb921fc61",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_business",
+          "offset": 1112,
+          "page": 1,
+          "section": "608"
+        }
+      ],
+      "codeMentions": [
+        "sf_business"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0105-26.pdf",
+      "effectiveDate": "2026-07-12",
+      "enactment": "0105-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260388",
+      "firstPageHeader": {
+        "enactment": "0105-26",
+        "file": "260388",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "99736463fce21e8795e416d19b6a1fd3ab726155ed67f6585885bafd3ba09b92",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0106-26.pdf",
+      "effectiveDate": "2026-06-11",
+      "enactment": "0106-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260398",
+      "firstPageHeader": {
+        "enactment": "0106-26",
+        "file": "260398",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "3b571d217cd4686d6dee72b76e19f79e0fd2b1761cd7a3e2f9d661c7cb195ef1",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 906,
+          "page": 2,
+          "section": "94B.4"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 906,
+          "page": 2,
+          "section": "94D.3"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0107-26.pdf",
+      "effectiveDate": "2026-07-12",
+      "enactment": "0107-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260399",
+      "firstPageHeader": {
+        "enactment": "0107-26",
+        "file": "260399",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ca5836234f0648a807e565d0439b9acd21ab991383b2a42b4cee6ac64d60a4de",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0108-26.pdf",
+      "effectiveDate": "2026-06-11",
+      "enactment": "0108-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260474",
+      "firstPageHeader": {
+        "enactment": "0108-26",
+        "file": "260474",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "21b7c3296a072b97932c54a0e6387e9baced56962bfb8196b2cc29f4a6af5e03",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0109-26.pdf",
+      "effectiveDate": "2026-07-12",
+      "enactment": "0109-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260475",
+      "firstPageHeader": {
+        "enactment": "0109-26",
+        "file": "260475",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "d6f8a5e4e31d9710bc12006ded4b5c72c0e90470e1afaef586b96a9eb4dc770a",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0110-26.pdf",
+      "effectiveDate": "2026-07-12",
+      "enactment": "0110-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260476",
+      "firstPageHeader": {
+        "enactment": "0110-26",
+        "file": "260476",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "599c499e8d721c9429aa15e21c61f37b7f5947f9e36c5052531efab4d1588a4d",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0111-26.pdf",
+      "effectiveDate": "2026-07-12",
+      "enactment": "0111-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260477",
+      "firstPageHeader": {
+        "enactment": "0111-26",
+        "file": "260477",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "67b8e96fa0630fd66baad3eb735dfc2a1b164640e42139542ee33529533fa251",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_building",
+          "offset": 863,
+          "page": 2,
+          "section": "107A.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_building",
+          "offset": 863,
+          "page": 2,
+          "section": "110A"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1080,
+          "page": 30,
+          "section": "8.44"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin",
+        "sf_building"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0112-26.pdf",
+      "effectiveDate": "2026-07-12",
+      "enactment": "0112-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260478",
+      "firstPageHeader": {
+        "enactment": "0112-26",
+        "file": "260478",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "f193b54aaaede5becea20d9a6bc03fea34e1c93bd784364e5bb6a7023a963478",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 1495,
+          "page": 3,
+          "section": "249.90"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0113-26.pdf",
+      "effectiveDate": "2026-07-27",
+      "enactment": "0113-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260362",
+      "firstPageHeader": {
+        "enactment": "0113-26",
+        "file": "260362",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "eae8d7fbb0e2414eef24e9629653d53f587f0ccfd768dcd84484fc3fbada35f4",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin",
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0114-26.pdf",
+      "effectiveDate": "2026-07-27",
+      "enactment": "0114-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260419",
+      "firstPageHeader": {
+        "enactment": "0114-26",
+        "file": "260419",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "6799e2b45ae57d30c9602f6adf824fdfe7652daa792138d30c524ed8bbb8ec9e",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0115-26.pdf",
+      "effectiveDate": "2026-07-27",
+      "enactment": "0115-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260450",
+      "firstPageHeader": {
+        "enactment": "0115-26",
+        "file": "260450",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "c41175bab0dafa9b1c18a4ca73e2d98d8aea87d5afbd7e910c50ef0a343267b0",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0116-26.pdf",
+      "effectiveDate": "2026-07-27",
+      "enactment": "0116-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260506",
+      "firstPageHeader": {
+        "enactment": "0116-26",
+        "file": "260506",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "6fe1c56b24b12b6ff4601616b589915c6bd70444f203d6415618e527648c9636",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0117-26.pdf",
+      "effectiveDate": "2026-06-26",
+      "enactment": "0117-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260530",
+      "firstPageHeader": {
+        "enactment": "0117-26",
+        "file": "260530",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "3c33276d6e3c10ed1157b91146a2a98dd80ddd9afd125a1d56ae474cdd1c4ae4",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0118-26.pdf",
+      "effectiveDate": "2026-06-26",
+      "enactment": "0118-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260531",
+      "firstPageHeader": {
+        "enactment": "0118-26",
+        "file": "260531",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "43881773b143dbc08ae0ec667b187b9fa66347772a6ac24121618266fcd2fa59",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0119-26.pdf",
+      "effectiveDate": "2026-06-26",
+      "enactment": "0119-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260532",
+      "firstPageHeader": {
+        "enactment": "0119-26",
+        "file": "260532",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "03f7fdc7f21a083290a25750863aadb511a729e9c8af0bbc6969fbb2a643e85c",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0120-26.pdf",
+      "effectiveDate": "2026-06-26",
+      "enactment": "0120-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260533",
+      "firstPageHeader": {
+        "enactment": "0120-26",
+        "file": "260533",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "d374487a1fd34362663b3124aa6224540ebbbb978dc5a7a215efd337a89debc7",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_transportation",
+          "offset": 32,
+          "page": 2,
+          "section": "6.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_transportation",
+          "offset": 32,
+          "page": 2,
+          "section": "6.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_transportation",
+          "offset": 32,
+          "page": 2,
+          "section": "6.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_fire",
+          "offset": 625,
+          "page": 67,
+          "section": "108"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin",
+        "sf_transportation"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0121-26.pdf",
+      "effectiveDate": "2026-07-27",
+      "enactment": "0121-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260449",
+      "firstPageHeader": {
+        "enactment": "0121-26",
+        "file": "260449",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "38e94b3bdf615dbdb6eab4346d170fdf02d7a513d5e23836d26ca172631308ef",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "add",
+          "code": "sf_fire",
+          "offset": 1777,
+          "page": 2,
+          "section": "326"
+        }
+      ],
+      "codeMentions": [
+        "sf_fire"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0122-26.pdf",
+      "effectiveDate": "2026-07-27",
+      "enactment": "0122-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260359",
+      "firstPageHeader": {
+        "enactment": "0122-26",
+        "file": "260359",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "2f36108735fd17ab5c8342d4582c8118384865e364c49cdc3c852627f56ad9d1",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0123-26.pdf",
+      "effectiveDate": "2026-06-26",
+      "enactment": "0123-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260594",
+      "firstPageHeader": {
+        "enactment": "0123-26",
+        "file": "260594",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "4c42b4b9d36b8211bde7fa8a11216010f43b1a7de430665b64bea4443de64025",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0124-26.pdf",
+      "effectiveDate": "2026-06-26",
+      "enactment": "0124-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260595",
+      "firstPageHeader": {
+        "enactment": "0124-26",
+        "file": "260595",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "5ea7b6f4fbf89ae774820da6bed8a7ba1beea7c07c7b68ecf50e5f47a2f8ecb6",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0125-26.pdf",
+      "effectiveDate": "2026-08-02",
+      "enactment": "0125-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250720",
+      "firstPageHeader": {
+        "enactment": "0125-26",
+        "file": "250720",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "0d9e6af38a1d8e9d84868047aa0543d72e3bd986651e7100f456e0c4ba07ae8e",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0126-26.pdf",
+      "effectiveDate": "2026-07-10",
+      "enactment": "0126-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260483",
+      "firstPageHeader": {
+        "enactment": "0126-26",
+        "file": "260483",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "4e621e791ea2e14d0ef0db3b6d42b6961ee48f8f7db61c4eb6bcabf714fe5475",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0127-26.pdf",
+      "effectiveDate": "2026-07-10",
+      "enactment": "0127-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260484",
+      "firstPageHeader": {
+        "enactment": "0127-26",
+        "file": "260484",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "1da57cd8b43fd1e24c7df1bbd6b1279082218fad10c5c3d9b98801dc744f2ac7",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1285,
+          "page": 1,
+          "section": "4902"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1285,
+          "page": 1,
+          "section": "4903"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1285,
+          "page": 1,
+          "section": "4904"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1285,
+          "page": 1,
+          "section": "4906"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1285,
+          "page": 1,
+          "section": "4909"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1285,
+          "page": 1,
+          "section": "4910"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1285,
+          "page": 1,
+          "section": "4911"
+        }
+      ],
+      "codeMentions": [
+        "sf_police"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0128-26.pdf",
+      "effectiveDate": "2026-08-10",
+      "enactment": "0128-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260540",
+      "firstPageHeader": {
+        "enactment": "0128-26",
+        "file": "260540",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "082b188154e1a5770d4eabc439addbe8c4fb81d4f82ee8b955464f0a1d80d014",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0129-26.pdf",
+      "effectiveDate": "2026-07-10",
+      "enactment": "0129-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260566",
+      "firstPageHeader": {
+        "enactment": "0129-26",
+        "file": "260566",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "864dee348c4c91029a12091164ea71c0e75a2f65d18efa83af3208174229b1e4",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 771,
+          "page": 2,
+          "section": "249.62"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 771,
+          "page": 2,
+          "section": "737"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0130-26.pdf",
+      "effectiveDate": "2026-08-23",
+      "enactment": "0130-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260180",
+      "firstPageHeader": {
+        "enactment": "0130-26",
+        "file": "260180",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "dc1e5f72a6aee7e08752d87507726ad29653aaa60df5529f5a22f81489af465e",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 1337,
+          "page": 2,
+          "section": "8A.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 1337,
+          "page": 2,
+          "section": "8A.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 228,
+          "page": 4,
+          "section": "102"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1783,
+          "page": 5,
+          "section": "1602"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1783,
+          "page": 5,
+          "section": "1606"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1783,
+          "page": 5,
+          "section": "1607"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1783,
+          "page": 5,
+          "section": "1608"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1783,
+          "page": 5,
+          "section": "1609"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1783,
+          "page": 5,
+          "section": "1613"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1783,
+          "page": 5,
+          "section": "1615"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1783,
+          "page": 5,
+          "section": "1618"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1783,
+          "page": 5,
+          "section": "1619"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1783,
+          "page": 5,
+          "section": "1620"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1783,
+          "page": 5,
+          "section": "1630"
+        },
+        {
+          "action": "revise",
+          "code": "sf_business",
+          "offset": 29,
+          "page": 20,
+          "section": "249.20"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0131-26.pdf",
+      "effectiveDate": "2026-08-23",
+      "enactment": "0131-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260281",
+      "firstPageHeader": {
+        "enactment": "0131-26",
+        "file": "260281",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "5dd873d8a4c49b41278ddc9cbe7cf07d8ada19409236c910b267e7e1e6de8e10",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_publicworks"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0132-26.pdf",
+      "effectiveDate": "2026-08-23",
+      "enactment": "0132-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260541",
+      "firstPageHeader": {
+        "enactment": "0132-26",
+        "file": "260541",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "0b82c591aeacbe31279a0f6ce4b7f518b898cb068358508614b8c09199a36f6c",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1546,
+          "page": 1,
+          "section": "94B.4"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin",
+        "sf_transportation"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0133-26.pdf",
+      "effectiveDate": "2026-08-23",
+      "enactment": "0133-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260686",
+      "firstPageHeader": {
+        "enactment": "0133-26",
+        "file": "260686",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e367dbc8a011c3966f255c4eb097c684ac6daaa077f6751f3d36537c5fa3874b",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_business",
+          "offset": 1126,
+          "page": 1,
+          "section": "76.3"
+        }
+      ],
+      "codeMentions": [
+        "sf_business"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0134-26.pdf",
+      "effectiveDate": "2026-08-23",
+      "enactment": "0134-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260118",
+      "firstPageHeader": {
+        "enactment": "0134-26",
+        "file": "260118",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "5bd0a1a8f6f3a457f273ef624da2de44e6b488512434a7f74c0bb1e4e56bfeba",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0135-26.pdf",
+      "effectiveDate": "2026-08-23",
+      "enactment": "0135-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260303",
+      "firstPageHeader": {
+        "enactment": "0135-26",
+        "file": "260303",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "4f70fe070620499e6d66f8ab5752c2a09f872cdb2985f3528b212264ae8b3a86",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 756,
+          "page": 177,
+          "section": "402"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 756,
+          "page": 177,
+          "section": "403"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 756,
+          "page": 177,
+          "section": "406"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 756,
+          "page": 177,
+          "section": "409"
+        },
+        {
+          "action": "revise",
+          "code": "sf_building",
+          "offset": 884,
+          "page": 186,
+          "section": "107"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 988,
+          "page": 190,
+          "section": "5.29-6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 988,
+          "page": 190,
+          "section": "10.100-49"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin",
+        "sf_building",
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0136-26.pdf",
+      "effectiveDate": "2026-08-23",
+      "enactment": "0136-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260538",
+      "firstPageHeader": {
+        "enactment": "0136-26",
+        "file": "260538",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "a2197099f04e0f5f07546dbf70cf846765ccdf9ce6a5760af4d247ac2d0f9459",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 200,
+          "page": 6,
+          "section": "2A.20"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 200,
+          "page": 6,
+          "section": "2A.88"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 200,
+          "page": 6,
+          "section": "2A.110"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 200,
+          "page": 6,
+          "section": "2A.17"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 73,
+          "page": 295,
+          "section": "203"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 73,
+          "page": 295,
+          "section": "425"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 73,
+          "page": 295,
+          "section": "500"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 73,
+          "page": 295,
+          "section": "909"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 73,
+          "page": 295,
+          "section": "1703.5"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 73,
+          "page": 295,
+          "section": "1906"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 73,
+          "page": 295,
+          "section": "2305"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 73,
+          "page": 295,
+          "section": "2407"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 73,
+          "page": 295,
+          "section": "2409"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 73,
+          "page": 295,
+          "section": "2601"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 73,
+          "page": 295,
+          "section": "2803"
+        },
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 1551,
+          "page": 305,
+          "section": "1635"
+        },
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 1551,
+          "page": 305,
+          "section": "3103"
+        },
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 1551,
+          "page": 305,
+          "section": "4118"
+        },
+        {
+          "action": "revise",
+          "code": "sf_laboremployment",
+          "offset": 1382,
+          "page": 308,
+          "section": "131.2"
+        },
+        {
+          "action": "delete",
+          "code": "sf_park",
+          "offset": 205,
+          "page": 309,
+          "section": "3"
+        },
+        {
+          "action": "delete",
+          "code": "sf_park",
+          "offset": 205,
+          "page": 309,
+          "section": "20"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 1467,
+          "page": 309,
+          "section": "155.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 1467,
+          "page": 309,
+          "section": "169.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 1467,
+          "page": 309,
+          "section": "207"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 1467,
+          "page": 309,
+          "section": "207"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 230,
+          "page": 342,
+          "section": "1613"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 230,
+          "page": 342,
+          "section": "2912"
+        },
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 230,
+          "page": 342,
+          "section": "2913"
+        },
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 1629,
+          "page": 346,
+          "section": "2.4.46"
+        },
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 1629,
+          "page": 346,
+          "section": "184.12"
+        },
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 1629,
+          "page": 346,
+          "section": "250.260"
+        },
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 1629,
+          "page": 346,
+          "section": "707"
+        },
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 1629,
+          "page": 346,
+          "section": "786.9"
+        },
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 1629,
+          "page": 346,
+          "section": "794"
+        },
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 1629,
+          "page": 346,
+          "section": "1203"
+        },
+        {
+          "action": "revise",
+          "code": "sf_subdivision",
+          "offset": 1746,
+          "page": 353,
+          "section": "1359"
+        },
+        {
+          "action": "revise",
+          "code": "sf_subdivision",
+          "offset": 1746,
+          "page": 353,
+          "section": "1396.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_subdivision",
+          "offset": 1746,
+          "page": 353,
+          "section": "1396.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_subdivision",
+          "offset": 1746,
+          "page": 353,
+          "section": "1399.6"
+        },
+        {
+          "action": "revise",
+          "code": "sf_subdivision",
+          "offset": 1746,
+          "page": 353,
+          "section": "1399.7"
+        },
+        {
+          "action": "revise",
+          "code": "sf_transportation",
+          "offset": 812,
+          "page": 358,
+          "section": "4.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_transportation",
+          "offset": 812,
+          "page": 358,
+          "section": "6.4.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_buildinginspection",
+          "offset": 1250,
+          "page": 359,
+          "section": "107"
+        }
+      ],
+      "codeMentions": [
+        "sf_housing"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0137-26.pdf",
+      "effectiveDate": "2026-08-23",
+      "enactment": "0137-26",
+      "evidenceStatus": "verified_pair",
+      "file": "250630",
+      "firstPageHeader": {
+        "enactment": "0137-26",
+        "file": "250630",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "1361080255730121905d19446b6ac99ed78871901e42a18b380e05f04ba9089a",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0138-26.pdf",
+      "effectiveDate": "2026-08-23",
+      "enactment": "0138-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260732",
+      "firstPageHeader": {
+        "enactment": "0138-26",
+        "file": "260732",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "27b2d459f664debdfef7a34bff0d0682b17c0e9fb63f1366022184faf12d4580",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0139-26.pdf",
+      "effectiveDate": "2026-08-29",
+      "enactment": "0139-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251003",
+      "firstPageHeader": {
+        "enactment": "0139-26",
+        "file": "251003",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "0f571f24846e2cc2ecc828a2b2859ef2f0fc3f751abf134ffe5e3340259a2070",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0140-26.pdf",
+      "effectiveDate": "2026-07-30",
+      "enactment": "0140-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260596",
+      "firstPageHeader": {
+        "enactment": "0140-26",
+        "file": "260596",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "723590dcc181507d807616018d78cd26e3d757e7ae67bcf07d7876af93c02e2c",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0141-26.pdf",
+      "effectiveDate": "2026-07-30",
+      "enactment": "0141-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260597",
+      "firstPageHeader": {
+        "enactment": "0141-26",
+        "file": "260597",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "3a3dceded74e28210cf8f307e92c19a61aa2d5271c015ec7ae2f8f921a568847",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0142-26.pdf",
+      "effectiveDate": "2026-07-30",
+      "enactment": "0142-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260567",
+      "firstPageHeader": {
+        "enactment": "0142-26",
+        "file": "260567",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "00bc0b787a979c9a5b28c8396af75ee3fd06a21b0dcbdd5bb51b48c10fbc0647",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0143-26.pdf",
+      "effectiveDate": "2026-07-30",
+      "enactment": "0143-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260591",
+      "firstPageHeader": {
+        "enactment": "0143-26",
+        "file": "260591",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e102c0604c4c05bf89ae095eff560ebff63c19e52db558826ddae035fae508c2",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0144-26.pdf",
+      "effectiveDate": "2026-07-30",
+      "enactment": "0144-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260669",
+      "firstPageHeader": {
+        "enactment": "0144-26",
+        "file": "260669",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e960e1761077ba1b371f44e986403ae788c3fe37f0d121d0cb9c849f4a237e75",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0145-26.pdf",
+      "effectiveDate": "2026-07-30",
+      "enactment": "0145-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260670",
+      "firstPageHeader": {
+        "enactment": "0145-26",
+        "file": "260670",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "d8c33d3fd212d10b8f9266c4784b066ba5ae642cd4084fb815ee683431f3e9bf",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0146-26.pdf",
+      "effectiveDate": "2026-07-30",
+      "enactment": "0146-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260671",
+      "firstPageHeader": {
+        "enactment": "0146-26",
+        "file": "260671",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "1ddc79fd49712fa11fa1154b000bcab1ff011e95635d4d9cb9bb07991890f462",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0147-26.pdf",
+      "effectiveDate": "2026-07-30",
+      "enactment": "0147-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260699",
+      "firstPageHeader": {
+        "enactment": "0147-26",
+        "file": "260699",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "52cb5c81ca4b5488d2bc91b33f93535ced7c42e2ea25178c9369ec60f3441ab3",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 29,
+          "page": 5,
+          "section": "303"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0148-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0148-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260282",
+      "firstPageHeader": {
+        "enactment": "0148-26",
+        "file": "260282",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "3aa469d8c693f8a2b7c442e2e2087fadf449f591dab234c66d120b330841b253",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 1393,
+          "page": 1,
+          "section": "184.78"
+        }
+      ],
+      "codeMentions": [
+        "sf_publicworks"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0149-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0149-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260683",
+      "firstPageHeader": {
+        "enactment": "0149-26",
+        "file": "260683",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "de535fb9a645897f5cdf23d071c478f74f7babfcbe66fa0f34ecba37cadf4fc9",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_fire",
+          "offset": 1350,
+          "page": 1,
+          "section": "108.19"
+        },
+        {
+          "action": "add",
+          "code": "sf_publicworks",
+          "offset": 214,
+          "page": 2,
+          "section": "2.1.5"
+        }
+      ],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0150-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0150-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260684",
+      "firstPageHeader": {
+        "enactment": "0150-26",
+        "file": "260684",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "4f2b6a17f5f4d5cac1bcece49f023b6c0f153c44239bb5d810f1aa42eb4dae23",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 1501,
+          "page": 2,
+          "section": "1602"
+        },
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 1501,
+          "page": 2,
+          "section": "1604"
+        },
+        {
+          "action": "revise",
+          "code": "sf_publicworks",
+          "offset": 1501,
+          "page": 2,
+          "section": "1606"
+        }
+      ],
+      "codeMentions": [
+        "sf_publicworks"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0151-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0151-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260685",
+      "firstPageHeader": {
+        "enactment": "0151-26",
+        "file": "260685",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e5dcd5ae3d81691df8bd6e4c4e15cdbea1f257548ff6086ba608913e870e8646",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0152-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0152-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260698",
+      "firstPageHeader": {
+        "enactment": "0152-26",
+        "file": "260698",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "b3956849758dc3af8314875069d9ae940fdae2ba4f25e03d520717c952bf0752",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "delete",
+          "code": "sf_police",
+          "offset": 927,
+          "page": 1,
+          "section": "515"
+        },
+        {
+          "action": "delete",
+          "code": "sf_police",
+          "offset": 927,
+          "page": 1,
+          "section": "516"
+        }
+      ],
+      "codeMentions": [
+        "sf_police"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0153-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0153-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260544",
+      "firstPageHeader": {
+        "enactment": "0153-26",
+        "file": "260544",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "4a6d1f652913167d6cd950f87ab813dfd2c892c5dda6bc0b44b4ad91772bd5af",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "delete",
+          "code": "sf_health",
+          "offset": 970,
+          "page": 1,
+          "section": "407"
+        },
+        {
+          "action": "delete",
+          "code": "sf_health",
+          "offset": 1430,
+          "page": 1,
+          "section": "694"
+        },
+        {
+          "action": "delete",
+          "code": "sf_health",
+          "offset": 1430,
+          "page": 1,
+          "section": "695"
+        }
+      ],
+      "codeMentions": [
+        "sf_health"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0154-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0154-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260545",
+      "firstPageHeader": {
+        "enactment": "0154-26",
+        "file": "260545",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "0db3392757f73a87e906de4d4898f6e5e9b5ca5582556749fb6efae4a0c9d0a2",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 898,
+          "page": 1,
+          "section": "148.16"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 898,
+          "page": 1,
+          "section": "10.100-317"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0155-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0155-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260598",
+      "firstPageHeader": {
+        "enactment": "0155-26",
+        "file": "260598",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ff9295920c90bce4626c69850a0b4d1b18b5c1c47cbd4dfa1ad75c002650ac8a",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_business"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0156-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0156-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260599",
+      "firstPageHeader": {
+        "enactment": "0156-26",
+        "file": "260599",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "0c0091d9ba43602d1f25e739c9c51a8b3e5626d296c4cec6f553b441d0b0ec6f",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_health",
+          "offset": 795,
+          "page": 1,
+          "section": "128"
+        }
+      ],
+      "codeMentions": [
+        "sf_health"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0157-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0157-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260600",
+      "firstPageHeader": {
+        "enactment": "0157-26",
+        "file": "260600",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "8d4e0d6fa246e0075d37ccdc395ae1e14ebd49b4b228e9bd518a497b4f9f5034",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 852,
+          "page": 1,
+          "section": "1.13-5"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0158-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0158-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260655",
+      "firstPageHeader": {
+        "enactment": "0158-26",
+        "file": "260655",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "29a4e5a6a27110496ab3fcd68cd1b7e8a4f6f14e94107ab6b50e331f5f244a00",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_business"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0159-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0159-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260601",
+      "firstPageHeader": {
+        "enactment": "0159-26",
+        "file": "260601",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "28274208b3d3dac79226035e482c11319e5216b4114828446bb96a37253a5cd5",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0160-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0160-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260602",
+      "firstPageHeader": {
+        "enactment": "0160-26",
+        "file": "260602",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "427471ca59181bc111f62c0e1c44704cd1368d42ce952926404cb803ccd8e0ef",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_police",
+          "offset": 1373,
+          "page": 3,
+          "section": "1290"
+        }
+      ],
+      "codeMentions": [
+        "sf_police"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0161-26.pdf",
+      "effectiveDate": "2026-08-30",
+      "enactment": "0161-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260543",
+      "firstPageHeader": {
+        "enactment": "0161-26",
+        "file": "260543",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "7f91aeb6fc634510fd497fe4ffeeb11ab19e2063784d50dbf368153a439c2934",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_laboremployment",
+          "offset": 1014,
+          "page": 1,
+          "section": "14.3"
+        }
+      ],
+      "codeMentions": [
+        "sf_laboremployment"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0162-26.pdf",
+      "effectiveDate": "2026-09-07",
+      "enactment": "0162-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260451",
+      "firstPageHeader": {
+        "enactment": "0162-26",
+        "file": "260451",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "440f66f3e8db64a442edf9b38cbe794857006cd66760f09db760b9e9ed95361f",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0163-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0163-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260570",
+      "firstPageHeader": {
+        "enactment": "0163-26",
+        "file": "260570",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "5e0032b4b111cdc98de045a67b089101f197b5f808237193d101fa052451048f",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0164-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0164-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260571",
+      "firstPageHeader": {
+        "enactment": "0164-26",
+        "file": "260571",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "633677293ec1de8bf7a17e5434be38b97b32b2c05d9ae978d3b5c62642a9da40",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0165-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0165-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260572",
+      "firstPageHeader": {
+        "enactment": "0165-26",
+        "file": "260572",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "092a1cb3190d7ad3211ebbf986f8f93e76bfd9423b837cb88fc79e56fc7c6cbf",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0166-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0166-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260573",
+      "firstPageHeader": {
+        "enactment": "0166-26",
+        "file": "260573",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "84e17d820c8c2c1cbe24b2d8d648604b0b104666e7c9f0a2a7a88ea76625f7f8",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0167-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0167-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260574",
+      "firstPageHeader": {
+        "enactment": "0167-26",
+        "file": "260574",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "98ec86196614520d3d7fd3806c4f8042506c9947475cbbd95b37a98114a530b4",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0168-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0168-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260575",
+      "firstPageHeader": {
+        "enactment": "0168-26",
+        "file": "260575",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "dc33413686e3070311752e7aff566beff8a0ca624e998feab455b3f086d3b205",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0169-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0169-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260576",
+      "firstPageHeader": {
+        "enactment": "0169-26",
+        "file": "260576",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "b196502afb8642575a2bc52bf1c28cedfac75f107ef35cb19b48d376ab2e8359",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0170-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0170-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260577",
+      "firstPageHeader": {
+        "enactment": "0170-26",
+        "file": "260577",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "8fd62983825e93d52da97a4400bb9d29020a7b8491ed878ca2c9983a674248e1",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0171-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0171-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260578",
+      "firstPageHeader": {
+        "enactment": "0171-26",
+        "file": "260578",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "af283c5855e7445937ef5f088a7baf2b50b89a17b9536b767985235a8131dfdc",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0172-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0172-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260579",
+      "firstPageHeader": {
+        "enactment": "0172-26",
+        "file": "260579",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "f4dcb45601927a6156b1c8234bb7ac5f43977eab411f55c1c298a53c39bde452",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0173-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0173-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260580",
+      "firstPageHeader": {
+        "enactment": "0173-26",
+        "file": "260580",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "44e5e37ff9be059f2e9e65b1ad2bac90c0cf6c8bc6cbc0841dc1b8f74faedf9d",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0174-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0174-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260581",
+      "firstPageHeader": {
+        "enactment": "0174-26",
+        "file": "260581",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "f6922d0e01fd3ab84a6d3938444fafe5363fa6f5dce44d05c58bbf433bd924a6",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0175-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0175-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260582",
+      "firstPageHeader": {
+        "enactment": "0175-26",
+        "file": "260582",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ba853ec75681f179cb74346df9792466fdc934febe175211c834834ae16e56df",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0176-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0176-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260583",
+      "firstPageHeader": {
+        "enactment": "0176-26",
+        "file": "260583",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "36725c760025ae9cf6d69a04c664020540f48f69bf7f7bd725cc9f60b6c118ce",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0177-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0177-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260584",
+      "firstPageHeader": {
+        "enactment": "0177-26",
+        "file": "260584",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "c3c016ef05f482284792e84f27dcf4a6f62961027999e977b37dcf8af25902e0",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0178-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0178-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260587",
+      "firstPageHeader": {
+        "enactment": "0178-26",
+        "file": "260587",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "f573c44cc8e3167504145276d0ffbc4b4256544f9c295bb738f18a3b427ab221",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0179-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0179-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260588",
+      "firstPageHeader": {
+        "enactment": "0179-26",
+        "file": "260588",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "c6c17a61be17e5264d26972f8ac7bab48b60dd438863459cec36c38aebccfd7d",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0180-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0180-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260589",
+      "firstPageHeader": {
+        "enactment": "0180-26",
+        "file": "260589",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "51ab2ed722dd3e35e9257c3d21d896f52f540757ba4c4be3967cb33e5cd22320",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0181-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0181-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260590",
+      "firstPageHeader": {
+        "enactment": "0181-26",
+        "file": "260590",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "9f0f1d5a0eff3dcda3e73b0b6a160066255bb1e2e5d9061ba2906f391a0f6655",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0182-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0182-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260681",
+      "firstPageHeader": {
+        "enactment": "0182-26",
+        "file": "260681",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "cfb8f88cb0f7c61856e606908e451aa046bbfc628c6805bc399d9d57d516344d",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0183-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0183-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260682",
+      "firstPageHeader": {
+        "enactment": "0183-26",
+        "file": "260682",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "8e62219dc0ef11d3ac39e09fe089e992b2c8cc6b68ac37c63a04d9035b88bb1c",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0184-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0184-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260710",
+      "firstPageHeader": {
+        "enactment": "0184-26",
+        "file": "260710",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "7c8dff1fe8ed4bcb474c944f08122d78af77c594bef3a63f57d7f45ec46f3fa0",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0185-26.pdf",
+      "effectiveDate": "2026-10-12",
+      "enactment": "0185-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260754",
+      "firstPageHeader": {
+        "enactment": "0185-26",
+        "file": "260754",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "96464d686a9ad1723891af422439771c7c8b6a6e54743afc693f87c379d516ac",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin",
+        "sf_business",
+        "sf_planning",
+        "sf_publicworks"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0186-26.pdf",
+      "effectiveDate": "2026-10-19",
+      "enactment": "0186-26",
+      "evidenceStatus": "verified_pair",
+      "file": "251211",
+      "firstPageHeader": {
+        "enactment": "0186-26",
+        "file": "251211",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "f961971c67e680923791cf09f39dfc853204934263c98b686a3a9e2c4e64f488",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0187-26.pdf",
+      "effectiveDate": "2026-10-26",
+      "enactment": "0187-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260658",
+      "firstPageHeader": {
+        "enactment": "0187-26",
+        "file": "260658",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "aa00b42d71a491d71a175d914973edcdc3522aea90f8173874a592bf66f21716",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0188-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0188-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260659",
+      "firstPageHeader": {
+        "enactment": "0188-26",
+        "file": "260659",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "7781b8aa7d8e345b9bfeb0e799aa7ebe4cb6600ae06d36042d2a6bd987e8ceaf",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0189-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0189-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260779",
+      "firstPageHeader": {
+        "enactment": "0189-26",
+        "file": "260779",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "8d806134b30bd9c3ed64c001f748991de099f096d32e53dac0c22c31d3234c36",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0190-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0190-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260781",
+      "firstPageHeader": {
+        "enactment": "0190-26",
+        "file": "260781",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "96cfe7595e01d57c3af0d0fb7f949f0b05b12d529da101b9c971b1e39695c50d",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0191-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0191-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260782",
+      "firstPageHeader": {
+        "enactment": "0191-26",
+        "file": "260782",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "acf7f6bc3c916b8eba2bcd2522d907536b0595a226f293102682d54829d39e54",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0192-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0192-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260783",
+      "firstPageHeader": {
+        "enactment": "0192-26",
+        "file": "260783",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "c3be03e74c1d94df325ebbf5e1bed32e8565c873b05eceae6f71d8891bfce0cd",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0193-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0193-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260784",
+      "firstPageHeader": {
+        "enactment": "0193-26",
+        "file": "260784",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "3d1cc813ce6a5d1164bd70e61d7fa79453b1234e41b576104d8ffddc5c853e7a",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0194-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0194-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260785",
+      "firstPageHeader": {
+        "enactment": "0194-26",
+        "file": "260785",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "aed573a08c059fceb8069348bc7ed049c68d788100f339722fa048da5c38b6c1",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0195-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0195-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260808",
+      "firstPageHeader": {
+        "enactment": "0195-26",
+        "file": "260808",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "3d6c82ff8ed085ab77e6eb77e5ebc1882a01a4febb0ce0947790ba07f5c790d3",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0196-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0196-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260814",
+      "firstPageHeader": {
+        "enactment": "0196-26",
+        "file": "260814",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "2170c46af888e196c006f822dd9936b44142724ca2753c53d49fd64fa25324da",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0197-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0197-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260867",
+      "firstPageHeader": {
+        "enactment": "0197-26",
+        "file": "260867",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "9ca0c759da97e99fa3097f1049a681ba4574be2acc2097165070bff6627febdf",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0198-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0198-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260868",
+      "firstPageHeader": {
+        "enactment": "0198-26",
+        "file": "260868",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "c15820c67b6561bf97cd71552fea40304d99ed3bf4627c0fa286368e7677a746",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0199-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0199-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260870",
+      "firstPageHeader": {
+        "enactment": "0199-26",
+        "file": "260870",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ba55afcd2ab078501bfe0b0722b5953870c5df239d424ee55f722b8661c669ef",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0200-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0200-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260871",
+      "firstPageHeader": {
+        "enactment": "0200-26",
+        "file": "260871",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "a10f088830de9e13c4dbdb00bc87c974677f0b0cd0744012aa171d25c6ecd98f",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0201-26.pdf",
+      "effectiveDate": "2026-09-25",
+      "enactment": "0201-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260872",
+      "firstPageHeader": {
+        "enactment": "0201-26",
+        "file": "260872",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "6e296095a6c08e828bb4ea298c36d94aeeb941fcef6ec0b84f5387c159e1776d",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_laboremployment",
+          "offset": 813,
+          "page": 1,
+          "section": "101.1"
+        }
+      ],
+      "codeMentions": [
+        "sf_laboremployment"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0202-26.pdf",
+      "effectiveDate": "2026-11-02",
+      "enactment": "0202-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260084",
+      "firstPageHeader": {
+        "enactment": "0202-26",
+        "file": "260084",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ce2befa4222872f1a0a1f74e39177de0784c42967d2967196b94dabe84ae6012",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 1016,
+          "page": 4,
+          "section": "607.2"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0203-26.pdf",
+      "effectiveDate": "2026-11-02",
+      "enactment": "0203-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260679",
+      "firstPageHeader": {
+        "enactment": "0203-26",
+        "file": "260679",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "6f817b0e50b257689dfbdc7c1cab20abf34078c7cc236e66a091cbc2b0e8e81a",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 624,
+          "page": 2,
+          "section": "151.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 624,
+          "page": 2,
+          "section": "166"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 624,
+          "page": 2,
+          "section": "204.5"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 624,
+          "page": 2,
+          "section": "210.5"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0204-26.pdf",
+      "effectiveDate": "2026-11-02",
+      "enactment": "0204-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260771",
+      "firstPageHeader": {
+        "enactment": "0204-26",
+        "file": "260771",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "3ea7514c60cceb8cf8bfdcd6e148a53fc1c94490c277e3172acf5c1e24b3456c",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1394,
+          "page": 1,
+          "section": "10.20-1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1394,
+          "page": 1,
+          "section": "10.20-2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1394,
+          "page": 1,
+          "section": "10.20-3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1394,
+          "page": 1,
+          "section": "10.20-4"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1394,
+          "page": 1,
+          "section": "10.20-5"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1394,
+          "page": 1,
+          "section": "10.20-7"
+        },
+        {
+          "action": "revise",
+          "code": "sf_business",
+          "offset": 1148,
+          "page": 12,
+          "section": "6.15-1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_business",
+          "offset": 831,
+          "page": 13,
+          "section": "1113"
+        }
+      ],
+      "codeMentions": [
+        "sf_business"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0205-26.pdf",
+      "effectiveDate": "2026-11-02",
+      "enactment": "0205-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260772",
+      "firstPageHeader": {
+        "enactment": "0205-26",
+        "file": "260772",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e04811e53c6aab5aae4501f229ee7af37d22e87b658f7185d79f9eb250e6a474",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin",
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0206-26.pdf",
+      "effectiveDate": "2026-11-02",
+      "enactment": "0206-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260873",
+      "firstPageHeader": {
+        "enactment": "0206-26",
+        "file": "260873",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "5f7cc52ecc36573779f5d9ef06c05bc3d1cf2fbbe7524a711eba8558d6a7f7b4",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 789,
+          "page": 1,
+          "section": "37.4"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0207-26.pdf",
+      "effectiveDate": "2026-11-02",
+      "enactment": "0207-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260875",
+      "firstPageHeader": {
+        "enactment": "0207-26",
+        "file": "260875",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "d8935ebf217130a406c7f9145f82cc94184e1d306b4c159954f42f7240da07bc",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning",
+        "sf_publicworks"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0208-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0208-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260724",
+      "firstPageHeader": {
+        "enactment": "0208-26",
+        "file": "260724",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "55c760890d3658211210c1d6d33f1472946f204a56d16268b6834649d1fa631c",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 180,
+          "page": 3,
+          "section": "249.87"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0209-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0209-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260770",
+      "firstPageHeader": {
+        "enactment": "0209-26",
+        "file": "260770",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ba45125e9a4d4a66d075ed2e2d362617eda1d792cd10bd40420b9dd76e2bc759",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 455,
+          "page": 12,
+          "section": "10.100-73"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 280,
+          "page": 13,
+          "section": "53.3"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0210-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0210-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260869",
+      "firstPageHeader": {
+        "enactment": "0210-26",
+        "file": "260869",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "78b8dd56b070a0f135004ccc069e02b66bc4c000dc67eeb0769ee2e7790f4cda",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0211-26.pdf",
+      "effectiveDate": "2026-11-16",
+      "enactment": "0211-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260557",
+      "firstPageHeader": {
+        "enactment": "0211-26",
+        "file": "260557",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "aceb028bfaf224eb4fdfde002c108231f48e57182d44ee902d593c72fe737318",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0212-26.pdf",
+      "effectiveDate": "2026-10-16",
+      "enactment": "0212-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260930",
+      "firstPageHeader": {
+        "enactment": "0212-26",
+        "file": "260930",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "25c7a7e96b819843423531d4624aa8872acdcfc44c0f408bb8606cf9a4d9d32c",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_laboremployment",
+          "offset": 1150,
+          "page": 2,
+          "section": "121.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_laboremployment",
+          "offset": 1150,
+          "page": 2,
+          "section": "121.3"
+        }
+      ],
+      "codeMentions": [
+        "sf_laboremployment"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0213-26.pdf",
+      "effectiveDate": "2026-11-16",
+      "enactment": "0213-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260874",
+      "firstPageHeader": {
+        "enactment": "0213-26",
+        "file": "260874",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "145b4cf55dd26a30883600d3d7121040668177c834075c55b14bca1e8e6aa499",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0214-26.pdf",
+      "effectiveDate": "2026-11-16",
+      "enactment": "0214-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260569",
+      "firstPageHeader": {
+        "enactment": "0214-26",
+        "file": "260569",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "b66d2106a18ef0a54c1aaf81b7e5070a67d1caefe770d33d50760d46240c8508",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0215-26.pdf",
+      "effectiveDate": "2026-10-16",
+      "enactment": "0215-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261021",
+      "firstPageHeader": {
+        "enactment": "0215-26",
+        "file": "261021",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "68503d9b35501ffcabc838bc88ed1c93635173ab0567192a88a2d76d49b6d2fb",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0216-26.pdf",
+      "effectiveDate": "2026-11-23",
+      "enactment": "0216-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260539",
+      "firstPageHeader": {
+        "enactment": "0216-26",
+        "file": "260539",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "3402a837197cd965e9c054d75e51495a5db3cae2380a933e63f65f45fd2ad4f9",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0217-26.pdf",
+      "effectiveDate": "2026-11-23",
+      "enactment": "0217-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260809",
+      "firstPageHeader": {
+        "enactment": "0217-26",
+        "file": "260809",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "1acc708763e0dc19faf80f763e7a54ee53e00e11d2403b294b3b4c89f96e7d3e",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 1304,
+          "page": 1,
+          "section": "701"
+        },
+        {
+          "action": "revise",
+          "code": "sf_environment",
+          "offset": 1304,
+          "page": 1,
+          "section": "704"
+        }
+      ],
+      "codeMentions": [
+        "sf_environment"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0218-26.pdf",
+      "effectiveDate": "2026-11-23",
+      "enactment": "0218-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260837",
+      "firstPageHeader": {
+        "enactment": "0218-26",
+        "file": "260837",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "5eba66e08a06c8257a744c34d33f206e8069767295dc165d20174b9451860790",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1248,
+          "page": 1,
+          "section": "37.9"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0219-26.pdf",
+      "effectiveDate": "2026-11-29",
+      "enactment": "0219-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260680",
+      "firstPageHeader": {
+        "enactment": "0219-26",
+        "file": "260680",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "8b468022aa74949d0843cc5283312d1f6b6b83951a428854fa941309d1b50279",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 32,
+          "page": 2,
+          "section": "37"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0220-26.pdf",
+      "effectiveDate": "2026-11-29",
+      "enactment": "0220-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260962",
+      "firstPageHeader": {
+        "enactment": "0220-26",
+        "file": "260962",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "32e2155cf29a3d84ab364fa0d6498f75b5b76ae9c3d9753d417d0d5b9dc498b0",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0221-26.pdf",
+      "effectiveDate": "2026-11-30",
+      "enactment": "0221-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260415",
+      "firstPageHeader": {
+        "enactment": "0221-26",
+        "file": "260415",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "27b43c76b8b3cf9d6183cd06a95ddb54985287031250dd05086c71f4ff3e8c06",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0222-26.pdf",
+      "effectiveDate": "2026-11-30",
+      "enactment": "0222-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260272",
+      "firstPageHeader": {
+        "enactment": "0222-26",
+        "file": "260272",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "794945a4cf1b2eba590f2a40f224159a3bccc80b887b4bce52b23130fa5205d3",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0223-26.pdf",
+      "effectiveDate": "2026-11-30",
+      "enactment": "0223-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260414",
+      "firstPageHeader": {
+        "enactment": "0223-26",
+        "file": "260414",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "163f6dabc6706c840132bade45a8d1c14205f5c3fbb61904cd007b6c7e62adaf",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 924,
+          "page": 2,
+          "section": "102"
+        },
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 924,
+          "page": 2,
+          "section": "890.118"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0224-26.pdf",
+      "effectiveDate": "2026-11-30",
+      "enactment": "0224-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260709",
+      "firstPageHeader": {
+        "enactment": "0224-26",
+        "file": "260709",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "2a9da593bf2217fad4bf265f6cbeb36539bb12b3975f4c439e766d55d6bce0bb",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_business",
+          "offset": 1475,
+          "page": 1,
+          "section": "952.4"
+        }
+      ],
+      "codeMentions": [
+        "sf_business"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0225-26.pdf",
+      "effectiveDate": "2026-11-30",
+      "enactment": "0225-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260792",
+      "firstPageHeader": {
+        "enactment": "0225-26",
+        "file": "260792",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "a5e95b39c9ffc65a715084973c31680cf32c6e2913d98e14cbf950ec9e50cfc9",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0226-26.pdf",
+      "effectiveDate": "2026-10-30",
+      "enactment": "0226-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260959",
+      "firstPageHeader": {
+        "enactment": "0226-26",
+        "file": "260959",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "3ea135363416a2f54e035f8c4ad5512b42d3b3a55d4fc34e466a75198f56cb26",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 43,
+          "page": 2,
+          "section": "10.2"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0227-26.pdf",
+      "effectiveDate": "2026-11-30",
+      "enactment": "0227-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261014",
+      "firstPageHeader": {
+        "enactment": "0227-26",
+        "file": "261014",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "e9e6fea9de6a4964083045b7e1538b6913e709efbbf1b6b2eef0e42a16b89468",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0228-26.pdf",
+      "effectiveDate": "2026-10-30",
+      "enactment": "0228-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261080",
+      "firstPageHeader": {
+        "enactment": "0228-26",
+        "file": "261080",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "ace85e7100b924f3f1ad9e3b580c1135daf3a868ea9cc00cfc87618e69f34c41",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0229-26.pdf",
+      "effectiveDate": "2026-10-30",
+      "enactment": "0229-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261081",
+      "firstPageHeader": {
+        "enactment": "0229-26",
+        "file": "261081",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "57413d49426d7677293f56d74c9f090ca9b8fa01f43f78be96fbb4f6e107eb01",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0230-26.pdf",
+      "effectiveDate": "2026-10-30",
+      "enactment": "0230-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261082",
+      "firstPageHeader": {
+        "enactment": "0230-26",
+        "file": "261082",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "c83dbfc7787e70f40bcee6a130e15508b1541c603f2d828a0fa9e16088e20171",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0231-26.pdf",
+      "effectiveDate": "2026-10-30",
+      "enactment": "0231-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261083",
+      "firstPageHeader": {
+        "enactment": "0231-26",
+        "file": "261083",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "a33339d0ac07282f214a4bd1814e3a576f802f8a4f719f2911aa403cb3b97614",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0232-26.pdf",
+      "effectiveDate": "2026-10-30",
+      "enactment": "0232-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261084",
+      "firstPageHeader": {
+        "enactment": "0232-26",
+        "file": "261084",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "3c7b172e2bd2b03237e03ea404f41a36e7feb1653cea0d60e5c0b4849608de69",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0233-26.pdf",
+      "effectiveDate": "2026-10-30",
+      "enactment": "0233-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261085",
+      "firstPageHeader": {
+        "enactment": "0233-26",
+        "file": "261085",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "91e5134417721184add406cf028bf13c4832d463b9c79c986cd1459b2a70e68b",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_housing",
+          "offset": 406,
+          "page": 2,
+          "section": "503"
+        }
+      ],
+      "codeMentions": [
+        "sf_housing"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0234-26.pdf",
+      "effectiveDate": "2026-12-05",
+      "enactment": "0234-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260623",
+      "firstPageHeader": {
+        "enactment": "0234-26",
+        "file": "260623",
+        "method": "text",
+        "page": 1
+      },
+      "sha256": "b1f0440e2607f4bafe04c49a7076d90832a9a5d02e6099668ac569eb0e30645d",
+      "textCoverage": "all_pages_text_layer"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0235-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0235-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260926",
+      "firstPageHeader": {
+        "enactment": "0235-26",
+        "file": "260926",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "1c01be5754f2dcc432e198333942417c6f305dc7e4fa06f0a92eefe27d130c2a",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0236-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0236-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260927",
+      "firstPageHeader": {
+        "enactment": "0236-26",
+        "file": "260927",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "fa1c1b6ff0e67a3e4e4c5810e3f701f200a1c827817caafa6ae8680ea0188048",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0237-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0237-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260928",
+      "firstPageHeader": {
+        "enactment": "0237-26",
+        "file": "260928",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "e8d2f5304046113b3afaa8f6e7c26aa82e8f9f5d15196d02b93e48fd04be3e73",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0238-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0238-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260929",
+      "firstPageHeader": {
+        "enactment": "0238-26",
+        "file": "260929",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "87d7920275dcb1fa6bc51a7e0380297e294dc3f74c3ff61facff7c2c3e88d413",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0239-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0239-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260993",
+      "firstPageHeader": {
+        "enactment": "0239-26",
+        "file": "260993",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "4c4acee54a710115a77e3d345b17faafe2297ad5360a29f76e1851fa96565c7f",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0240-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0240-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260994",
+      "firstPageHeader": {
+        "enactment": "0240-26",
+        "file": "260994",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "2e90ab30586667b663916c87a81cb677aec255106f7a75a7d6c71080c3710190",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0241-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0241-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260995",
+      "firstPageHeader": {
+        "enactment": "0241-26",
+        "file": "260995",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "f00bceea9c96d239c1cb90d12b42b9300bd61bf335d7bbf0fe0c98055094dd0f",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0242-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0242-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261038",
+      "firstPageHeader": {
+        "enactment": "0242-26",
+        "file": "261038",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "79b8580ceeec45881c0920ebfc4b96474c929db2c681141b809e31647cbfb6c1",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0243-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0243-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261039",
+      "firstPageHeader": {
+        "enactment": "0243-26",
+        "file": "261039",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "4b5602445836c586bca13d130abc80b3ac56700ad2359ec62cb329d5c346cc66",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0244-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0244-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261040",
+      "firstPageHeader": {
+        "enactment": "0244-26",
+        "file": "261040",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "a0461483d9829f4a9fe7e3204e974d0e0d702f4e8e66bee835ab511b6e3ea3e8",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0245-26.pdf",
+      "effectiveDate": "2026-11-13",
+      "enactment": "0245-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261042",
+      "firstPageHeader": {
+        "enactment": "0245-26",
+        "file": "261042",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "b231b2145d62b536dfe3fecaee493859fde12ff1e3d569ee9c39d7a43e370032",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 880,
+          "page": 1,
+          "section": "21H.2"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 880,
+          "page": 1,
+          "section": "21H.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 880,
+          "page": 1,
+          "section": "21H.4"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 880,
+          "page": 1,
+          "section": "21H.6"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0246-26.pdf",
+      "effectiveDate": "2026-12-14",
+      "enactment": "0246-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260838",
+      "firstPageHeader": {
+        "enactment": "0246-26",
+        "file": "260838",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "9b0f7ca8586b2016cf4bec46dec15ba3e735fa5bba124e9b169cd5993dc5e481",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_planning",
+          "offset": 650,
+          "page": 2,
+          "section": "260"
+        }
+      ],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0247-26.pdf",
+      "effectiveDate": "2026-12-20",
+      "enactment": "0247-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260791",
+      "firstPageHeader": {
+        "enactment": "0247-26",
+        "file": "260791",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "a44292bf70e8cb0d61034e460a6bd45f0a87e032778638e655ec0cddf3ccac80",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [
+        "sf_planning"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0248-26.pdf",
+      "effectiveDate": "2026-12-20",
+      "enactment": "0248-26",
+      "evidenceStatus": "verified_pair",
+      "file": "260991",
+      "firstPageHeader": {
+        "enactment": "0248-26",
+        "file": "260991",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "1385a65c058ea71c1c9c30e2bf9ec2782a73578bf705644e6cc3e8d0a52f1d65",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0249-26.pdf",
+      "effectiveDate": "2026-11-19",
+      "enactment": "0249-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261012",
+      "firstPageHeader": {
+        "enactment": "0249-26",
+        "file": "261012",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "45ecfdb63f554a1d643513eaf20116621bf4d6eb66ddc8b6721d9fd125b5059c",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1082,
+          "page": 1,
+          "section": "37.1"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1082,
+          "page": 1,
+          "section": "37.3"
+        },
+        {
+          "action": "revise",
+          "code": "sf_admin",
+          "offset": 1082,
+          "page": 1,
+          "section": "37.6"
+        }
+      ],
+      "codeMentions": [
+        "sf_admin"
+      ],
+      "document": "https://media.api.sf.gov/documents/o0250-26.pdf",
+      "effectiveDate": "2026-12-20",
+      "enactment": "0250-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261015",
+      "firstPageHeader": {
+        "enactment": "0250-26",
+        "file": "261015",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "20cfa96e65655d115575a21b15fa0d788b9dad5d840aad35cc1185caae21c1ce",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    },
+    {
+      "bodyAmendmentCandidates": [],
+      "codeMentions": [],
+      "document": "https://media.api.sf.gov/documents/o0251-26.pdf",
+      "effectiveDate": "2026-11-19",
+      "enactment": "0251-26",
+      "evidenceStatus": "verified_pair",
+      "file": "261055",
+      "firstPageHeader": {
+        "enactment": "0251-26",
+        "file": "261055",
+        "method": "ocr",
+        "page": 1
+      },
+      "sha256": "b9ae854c34db32ba300fec937d4a35f01edc3f7b8f830cf151dc388aa2bfcce4",
+      "textCoverage": "text_layer_plus_up_to_three_ocr_pages"
+    }
+  ],
+  "inputManifestSha256": "55073c9d7bc4f178404b2256fd26413d341c50f7223b2ef7488ffe70c3b0bb9f",
+  "scope": "All PDFs linked by the 2026 Board signed-ordinance register frozen 2026-12-09; identifiers from first pages, code names from preambles, and narrow numbered amendment formulas from the remaining text layer. Candidate signals, not a complete or consolidated section inventory."
+}

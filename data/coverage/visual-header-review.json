@@ -1,0 +1,20 @@
+{
+  "0038-26": {
+    "machine": {
+      "enactment": "0938-26",
+      "file": "251004",
+      "method": "ocr",
+      "page": 1
+    },
+    "page": 1,
+    "procedure": "Render the original signed first-page header, read the distinct stamped digits visually; 038-26 appears next to ORDINANCE NO.",
+    "sha256": "6fecad9cffa4165139e9636959ef5d23dca61810fd813fdd0e7c44d3104fcd81",
+    "source": "https://media.api.sf.gov/documents/o0038-26.pdf#page=1",
+    "verified": {
+      "enactment": "0038-26",
+      "file": "251004",
+      "method": "visual_readback",
+      "page": 1
+    }
+  }
+}

@@ -91,3 +91,7 @@ The model validates those file/number relationships against the Board data. `rec
 | [Park § 5.03](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_park/0-0-0-270) | Domestic cat in an applicable park: at most six feet of leash, or the carrier meets the stated ventilation condition. The input is in whole inches. | Whether the park is covered, animal classification, whether the carrier really provides sufficient air, and other park and health rules. |
 
 Lean checks only claims under supplied or hypothetical facts. It does not certify the text, fix publication errors or determine legal compliance.
+
+### V2 evidence separation
+
+[PROVISIONS.md](docs/PROVISIONS.md) specifies the pinned historical source, the 2026 signed-PDF evidence and temporal certificates. [EDITIONS.md](docs/EDITIONS.md) specifies collection and BIC title-page metadata separately from any consolidated body.

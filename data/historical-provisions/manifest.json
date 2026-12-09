@@ -1,0 +1,399 @@
+{
+  "derivedSha256": {
+    "provisions.jsonl": "71abdc2079504ff589758adbe415ce9e084d1757e3385c7e1e6b4834fca51ad8",
+    "references.jsonl": "ccfcbf428cb1e4bf95d47496306f578775a86c16e69323800451d54055ff811b"
+  },
+  "disclaimer": "This is not an official copy of the Municipal Codes of San Francisco and should not be relied upon for legal or other official purposes. Please refer to the Official Codes hosted by American Legal Publishing for the verified and official codes.",
+  "headingCount": 13645,
+  "headingCounts": {
+    "sf_admin": 3785,
+    "sf_building": 1064,
+    "sf_business": 750,
+    "sf_campaign": 261,
+    "sf_charter": 802,
+    "sf_elections": 76,
+    "sf_electrical": 104,
+    "sf_environment": 228,
+    "sf_fire": 164,
+    "sf_greenbuilding": 78,
+    "sf_health": 1094,
+    "sf_housing": 117,
+    "sf_mechanical": 59,
+    "sf_park": 171,
+    "sf_planning": 1482,
+    "sf_plumbing": 131,
+    "sf_police": 1641,
+    "sf_port": 76,
+    "sf_publicworks": 1035,
+    "sf_subdivision": 312,
+    "sf_transportation": 215
+  },
+  "headingKinds": {
+    "amendment-instruction": 227,
+    "charter-appendix-heading": 571,
+    "local-code-heading-candidate": 1123,
+    "numbered-heading": 11724
+  },
+  "independentTocCrosscheck": [
+    {
+      "distinctTocCandidates": 2892,
+      "file": "Administrative.txt",
+      "matchedBodyId": 2891,
+      "unmatched": [
+        {
+          "id": "16.9-29A.T",
+          "tocLine": 10633
+        }
+      ]
+    },
+    {
+      "distinctTocCandidates": 605,
+      "file": "Business.txt",
+      "matchedBodyId": 605,
+      "unmatched": []
+    },
+    {
+      "distinctTocCandidates": 195,
+      "file": "Campaign.txt",
+      "matchedBodyId": 195,
+      "unmatched": []
+    },
+    {
+      "distinctTocCandidates": 210,
+      "file": "Charter_sf.txt",
+      "matchedBodyId": 210,
+      "unmatched": []
+    },
+    {
+      "distinctTocCandidates": 67,
+      "file": "Elections.txt",
+      "matchedBodyId": 67,
+      "unmatched": []
+    },
+    {
+      "distinctTocCandidates": 211,
+      "file": "Environment.txt",
+      "matchedBodyId": 211,
+      "unmatched": []
+    },
+    {
+      "distinctTocCandidates": 868,
+      "file": "Health.txt",
+      "matchedBodyId": 867,
+      "unmatched": [
+        {
+          "id": "1009.35",
+          "tocLine": 3386
+        }
+      ]
+    },
+    {
+      "distinctTocCandidates": 149,
+      "file": "Park.txt",
+      "matchedBodyId": 149,
+      "unmatched": []
+    },
+    {
+      "distinctTocCandidates": 892,
+      "file": "Planning.txt",
+      "matchedBodyId": 892,
+      "unmatched": []
+    },
+    {
+      "distinctTocCandidates": 1324,
+      "file": "Police.txt",
+      "matchedBodyId": 1322,
+      "unmatched": [
+        {
+          "id": "1070.7.1",
+          "tocLine": 4061
+        },
+        {
+          "id": "1074.17",
+          "tocLine": 4765
+        }
+      ]
+    },
+    {
+      "distinctTocCandidates": 65,
+      "file": "Port.txt",
+      "matchedBodyId": 65,
+      "unmatched": []
+    },
+    {
+      "distinctTocCandidates": 592,
+      "file": "PublicWorks.txt",
+      "matchedBodyId": 592,
+      "unmatched": []
+    },
+    {
+      "distinctTocCandidates": 116,
+      "file": "SFBuilding.txt",
+      "matchedBodyId": 116,
+      "unmatched": []
+    },
+    {
+      "distinctTocCandidates": 307,
+      "file": "Subdivision.txt",
+      "matchedBodyId": 307,
+      "unmatched": []
+    },
+    {
+      "distinctTocCandidates": 206,
+      "file": "Transportation.txt",
+      "matchedBodyId": 206,
+      "unmatched": []
+    }
+  ],
+  "officialCurrentCodifier": "https://codelibrary.amlegal.com/codes/san_francisco/latest/overview",
+  "publisher": "San Francisco Mayor's Office of Civic Innovation, City Open Law",
+  "referenceCount": 22144,
+  "referenceCounts": {
+    "ambiguous_in_snapshot": 71,
+    "ambiguous_unqualified": 16422,
+    "external_jurisdiction": 1415,
+    "not_found_in_parsed_snapshot": 582,
+    "resolved": 3439,
+    "unclassified_qualifier": 215
+  },
+  "scope": "All 18 text exports at the pinned commit accounted for; historical section/amendment heading candidate inventory, not current or complete law.",
+  "sources": [
+    {
+      "bytes": 6606025,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 409,
+      "file": "Administrative.txt",
+      "group": "sf_admin",
+      "lines": 27214,
+      "scanEndLine": 26805,
+      "scanStartLine": 1,
+      "sha256": "5fb28ca748f339d3301643ab825c2b273e52b2e34b4c8a3ec0f66899cb3c471b",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Administrative.txt"
+    },
+    {
+      "bytes": 862301,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 97,
+      "file": "Business.txt",
+      "group": "sf_business",
+      "lines": 3936,
+      "scanEndLine": 3839,
+      "scanStartLine": 1,
+      "sha256": "f16b8ca56ccba6c3513b329c7d53a2d3584eb37701de8b5e47c4a6c0550af4e9",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Business.txt"
+    },
+    {
+      "bytes": 427205,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 49,
+      "file": "Campaign.txt",
+      "group": "sf_campaign",
+      "lines": 1938,
+      "scanEndLine": 1889,
+      "scanStartLine": 1,
+      "sha256": "5b6ca10143ee811415f9524b982262288ce33fb12ee09fd940de3432e51949e7",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Campaign.txt"
+    },
+    {
+      "bytes": 1933442,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 0,
+      "file": "Charter_sf.txt",
+      "group": "sf_charter",
+      "lines": 5362,
+      "scanEndLine": 5362,
+      "scanStartLine": 1,
+      "sha256": "0d88df6e8cdaa82192ee686d9568978e47a4f5e38863a0b1383f1d7b9d2cad4d",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Charter_sf.txt"
+    },
+    {
+      "bytes": 101857,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 28,
+      "file": "Elections.txt",
+      "group": "sf_elections",
+      "lines": 509,
+      "scanEndLine": 481,
+      "scanStartLine": 1,
+      "sha256": "02eedd8e3e580ffbaa1679a2e685432bdbca1283488fdded43a0c2330b984118",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Elections.txt"
+    },
+    {
+      "bytes": 469054,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 62,
+      "file": "Environment.txt",
+      "group": "sf_environment",
+      "lines": 2257,
+      "scanEndLine": 2195,
+      "scanStartLine": 1,
+      "sha256": "ffaed309d2352eba3c3207af9354c814f112d6a9571301be365e7b4e7dc17cea",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Environment.txt"
+    },
+    {
+      "bytes": 80714,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 14,
+      "file": "Fire.txt",
+      "group": "sf_fire",
+      "lines": 532,
+      "scanEndLine": 518,
+      "scanStartLine": 60,
+      "sha256": "0a8ffbdedd38fde09586f537f85322d74fc8bf2250ded5bb6e497ea8a4d70f94",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Fire.txt"
+    },
+    {
+      "bytes": 1641524,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 96,
+      "file": "Health.txt",
+      "group": "sf_health",
+      "lines": 7235,
+      "scanEndLine": 7139,
+      "scanStartLine": 1,
+      "sha256": "3439f29739927fe359872e716aca3d52a42d3a2865007c7eee0625eec2c8665f",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Health.txt"
+    },
+    {
+      "bytes": 122625,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 0,
+      "file": "OrdTable.txt",
+      "group": "sf_ordtable",
+      "lines": 1162,
+      "scanEndLine": 1162,
+      "scanStartLine": 1,
+      "sha256": "3bd292dd38e2a69206fe748b780b6a086a439adc4b10da95075d47a1f38dff49",
+      "status": "auxiliary_inventory_only",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/OrdTable.txt"
+    },
+    {
+      "bytes": 189225,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 67,
+      "file": "Park.txt",
+      "group": "sf_park",
+      "lines": 1270,
+      "scanEndLine": 1203,
+      "scanStartLine": 1,
+      "sha256": "b6ff30bbceeb411bb856afb2b514f9c24896be5e3d9d5c3c59fb953871ff0ed3",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Park.txt"
+    },
+    {
+      "bytes": 4812058,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 5103,
+      "file": "Planning.txt",
+      "group": "sf_planning",
+      "lines": 21722,
+      "scanEndLine": 16619,
+      "scanStartLine": 1,
+      "sha256": "a536a53d5a1953c977174147a6b09c072dd876470bad9d7844aa35b4118c2af0",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Planning.txt"
+    },
+    {
+      "bytes": 2025664,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 134,
+      "file": "Police.txt",
+      "group": "sf_police",
+      "lines": 9710,
+      "scanEndLine": 9576,
+      "scanStartLine": 1,
+      "sha256": "2c503c8d7fd61e27812c54fd362e85d2f7f2b89f6af6d0df88505d2221dcc538",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Police.txt"
+    },
+    {
+      "bytes": 68339,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 0,
+      "file": "Port.txt",
+      "group": "sf_port",
+      "lines": 454,
+      "scanEndLine": 454,
+      "scanStartLine": 1,
+      "sha256": "96ec6cfd8b0e978dae17f2748a275763c5a45923364aaf1d652c97a6d42f9507",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Port.txt"
+    },
+    {
+      "bytes": 1371697,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 55,
+      "file": "PublicWorks.txt",
+      "group": "sf_publicworks",
+      "lines": 5799,
+      "scanEndLine": 5744,
+      "scanStartLine": 1,
+      "sha256": "827360f220db24c9aef1a581172e23ee7929c8c6c2aa291ba0a00f624e84958f",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/PublicWorks.txt"
+    },
+    {
+      "bytes": 1424175,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 0,
+      "file": "SFBuilding.txt",
+      "group": "sf_bic",
+      "lines": 7718,
+      "scanEndLine": 7718,
+      "scanStartLine": 27,
+      "sha256": "a84c4742f0fc3ce9f1f174b70d83b1dbb7450796c6511682dd42ced4979a143b",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/SFBuilding.txt"
+    },
+    {
+      "bytes": 549742,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 15,
+      "file": "Subdivision.txt",
+      "group": "sf_subdivision",
+      "lines": 2532,
+      "scanEndLine": 2517,
+      "scanStartLine": 1,
+      "sha256": "36a700b6f466789c8816a82c758e6547e30117fb8c052dabd315ba73f66345f9",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Subdivision.txt"
+    },
+    {
+      "bytes": 584253,
+      "encoding": "cp1252",
+      "excludedTrailingLines": 11,
+      "file": "Transportation.txt",
+      "group": "sf_transportation",
+      "lines": 2979,
+      "scanEndLine": 2968,
+      "scanStartLine": 1,
+      "sha256": "db2048ea3d2405cec097350ba6147716094d46405ee5ecadc750ea1fff48f9ca",
+      "status": "scanned_historical_headings",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/Transportation.txt"
+    },
+    {
+      "bytes": 2595,
+      "encoding": "utf-8-sig",
+      "excludedTrailingLines": 0,
+      "file": "ZoningMaps.txt",
+      "group": "sf_zoningmaps",
+      "lines": 67,
+      "scanEndLine": 67,
+      "scanStartLine": 1,
+      "sha256": "eb199cfc7df85dac9fa8dbe6873b3d3e9e77e6e660d0c5356e635afec55dbef4",
+      "status": "auxiliary_inventory_only",
+      "url": "https://github.com/SFMOCI/openlaw/blob/5ee8e116836a4b302b4159d8f8fe1d84afae81ab/ZoningMaps.txt"
+    }
+  ],
+  "upstream": "https://github.com/SFMOCI/openlaw",
+  "upstreamCommit": "5ee8e116836a4b302b4159d8f8fe1d84afae81ab",
+  "upstreamCommitDate": "2014-04-17"
+}

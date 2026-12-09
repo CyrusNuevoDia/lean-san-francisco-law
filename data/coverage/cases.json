@@ -1,0 +1,171 @@
+{
+  "historicalHeadingReadback": [
+    [
+      "sf_admin",
+      "1.1",
+      "Administrative.txt",
+      56
+    ],
+    [
+      "sf_admin",
+      "1.57",
+      "Administrative.txt",
+      307
+    ],
+    [
+      "sf_admin",
+      "67.7",
+      "Administrative.txt",
+      20950
+    ],
+    [
+      "sf_campaign",
+      "1.100",
+      "Campaign.txt",
+      58
+    ],
+    [
+      "sf_elections",
+      "100",
+      "Elections.txt",
+      58
+    ],
+    [
+      "sf_environment",
+      "1703.5",
+      "Environment.txt",
+      1687
+    ],
+    [
+      "sf_fire",
+      "8103.6",
+      "Fire.txt",
+      516
+    ],
+    [
+      "sf_greenbuilding",
+      "7.703.1",
+      "SFBuilding.txt",
+      5995
+    ],
+    [
+      "sf_charter",
+      "A8.909",
+      "Charter_sf.txt",
+      5067
+    ],
+    [
+      "sf_park",
+      "5.03",
+      "Park.txt",
+      330
+    ],
+    [
+      "sf_subdivision",
+      "1399.8",
+      "Subdivision.txt",
+      909
+    ],
+    [
+      "sf_transportation",
+      "1124",
+      "Transportation.txt",
+      2719
+    ]
+  ],
+  "historicalEditorialControl": [
+    "sf_planning",
+    "703.3",
+    "Planning.txt",
+    20530
+  ],
+  "historicalTocOnlyControl": [
+    "Police.txt",
+    "1070.7.1",
+    4061
+  ],
+  "historicalReferenceReadback": [
+    {
+      "file": "Administrative.txt",
+      "line": 146,
+      "target": "11734",
+      "targetGroup": null,
+      "status": "external_jurisdiction",
+      "granularity": null
+    },
+    {
+      "file": "Administrative.txt",
+      "line": 237,
+      "target": "6.208",
+      "targetGroup": "sf_charter",
+      "status": "not_found_in_parsed_snapshot",
+      "granularity": null
+    },
+    {
+      "file": "Administrative.txt",
+      "line": 303,
+      "target": "4.102(2)",
+      "targetGroup": "sf_charter",
+      "status": "resolved",
+      "granularity": "base_section"
+    },
+    {
+      "file": "Administrative.txt",
+      "line": 1253,
+      "target": "16.108",
+      "targetGroup": "sf_charter",
+      "status": "ambiguous_in_snapshot",
+      "granularity": "printed_id"
+    }
+  ],
+  "historicalCharterWindows": [
+    {
+      "file": "Charter_sf.txt",
+      "line": 1480,
+      "group": "sf_charter",
+      "section": "16.108",
+      "through": "2001-06-30",
+      "from": null
+    },
+    {
+      "file": "Charter_sf.txt",
+      "line": 1495,
+      "group": "sf_charter",
+      "section": "16.108",
+      "through": null,
+      "from": "2001-07-01"
+    }
+  ],
+  "housingEvidence": {
+    "overview": "https://codelibrary.amlegal.com/codes/san_francisco/latest/overview",
+    "housingTitlePage": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-52855",
+    "amendmentTable": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-55048",
+    "overviewPrintedPair": {
+      "enactment": "0235-25",
+      "file": "250975"
+    },
+    "overviewDate": "2025-12-22",
+    "correctedPair": {
+      "enactment": "0232-25",
+      "file": "250975"
+    },
+    "specificDate": "2026-12-05",
+    "asOf": "2026-12-09",
+    "signedAmendingRefs": [
+      {
+        "enactment": "0092-26",
+        "file": "260295",
+        "effective": "2026-06-15",
+        "section": "604",
+        "page": 2
+      },
+      {
+        "enactment": "0234-26",
+        "file": "260623",
+        "effective": "2026-12-05",
+        "section": "503",
+        "page": 2
+      }
+    ]
+  }
+}

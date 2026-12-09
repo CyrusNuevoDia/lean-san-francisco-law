@@ -5,7 +5,8 @@ from pathlib import Path
 import sys
 
 allowed = {"propext", "Classical.choice", "Quot.sound"}
-source = (Path(__file__).resolve().parents[1] / "SanFranciscoLaw" / "Proofs.lean").read_text()
+root = Path(__file__).resolve().parents[1] / "SanFranciscoLaw"
+source = "\n".join((root / name).read_text() for name in ("Proofs.lean", "CoverageProofs.lean"))
 expected = set(re.findall(r"^theorem (\w+)", source, flags=re.M))
 reports = {}
 for line in sys.stdin:

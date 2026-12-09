@@ -1,8 +1,31 @@
 # Lean San Francisco Law
 
-A reproducible audit of San Francisco's published municipal-law navigation and two ordinance-register snapshots, with small, source-linked Lean 4 models.
+A reproducible audit of San Francisco's published municipal-law sources and 1999–2026 ordinance register, with source-linked Lean 4 models.
 
 **One real discrepancy:** the publisher's overview labels Housing Code file **250975** as Ordinance **235-25**. The Board register, signed ordinance, § 101 history, and the publisher's own amendment table say **232-25**. The number **235-25** actually belongs to Board file **251080**. The audit checks the file-to-ordinance relationship, so this is detected as a wrong-but-existing number, not a missing one. It is an editorial index mismatch, not a finding that any law is invalid. [Evidence and limitations](SOURCES.md#housing-overview-mismatch).
+
+## Coverage audit v2
+
+The catalogue is no longer the end of the audit. There are three separate layers:
+
+| Layer | Verified capture | Boundary |
+| --- | --- | --- |
+| Current codifier editions | 19 root collections and 7 BIC subcodes; 30 scoped title-page observations | Index and edition notices, not every 2026 provision |
+| City-published historical provisions | All 18 Open Law TXT exports; 13,645 heading candidates across 21 historical code groups; 22,144 classified reference candidates | Pinned 2014 export; not current law |
+| Current signed evidence | All 251 linked 2026 Board PDFs; independent first-page identity readback and 291 narrow body amendment candidates | Legislative evidence, not a reconstruction of the consolidated code |
+
+Of the historical reference candidates, 3,439 have a unique in-snapshot
+heading match, including base-section-only matches. The independent
+TOC/body check matches 8,695 of 8,699 distinct file/ID candidates and leaves
+the other four at their original TOC line for review.
+
+Start with [Coverage and effective-date demonstrations](docs/PROVISIONS.md)
+and [Current edition audit](docs/EDITIONS.md). For a small executable demo:
+
+    python3 tools/provisions.py lookup sf_transportation 1124
+    python3 tools/provisions.py where-used sf_charter 16.108
+    python3 tools/signed.py check
+    lake exe sf-law coverage
 
 ## What's in the snapshot
 
