@@ -12,6 +12,7 @@ python3 tools/historical_lean.py check
 python3 tools/current_export.py check
 python3 tools/current_export_lean.py check
 python3 tools/zoning_map.py check
+python3 tools/audit_findings.py check
 python3 -m unittest discover -s tests
 lake build
 trust=$(lake env lean tests/ProofTrust.lean)

@@ -2,6 +2,8 @@
 
 This is an independent research project, not an official City publication or legal advice.
 
+[Read the audit findings](AUDIT.md): two confirmed disagreements between sources, 14 unresolved heading and anchor mismatches, and where body coverage stops.
+
 An election digest of 301 words can meet San Francisco's word limit if the committee determines a longer digest is required. That exception does not excuse sending the digest 84 days before the election. Run `lake exe sf-law case digest 301 84 required` to see both results.
 
 The project distinguishes three steps. The index locates the section. The body compiler turns its downloaded text and clause structure into Lean values on your computer. A separate executable rule models what selected clauses do with specific facts. See [compile the law](docs/COMPILE-LAW.md) for the source and commands.
@@ -20,12 +22,13 @@ Install [Lean through elan](https://lean-lang.org/install/) and Python 3.10 or l
 
 ```sh
 lake exe sf-law lookup 250975
+python3 tools/audit_findings.py check
 python3 tools/recent.py lookup sf_housing 603
 lake exe sf-law coverage
 ./tools/verify.sh
 ```
 
-The first command returns ordinance `0232-25` for file `250975`. The second points you to Housing Code section 603 on page 4 of the signed ordinance. The third shows how the Housing Code date checks separate publisher title-page claims from signed amendments. The final command validates the data, runs the tests, builds the project, and checks which axioms the proofs use. Once you have the pinned Lean toolchain, verification works offline.
+`lookup 250975` returns ordinance `0232-25`. `audit_findings.py check` checks the published findings against their recorded inputs. The Housing lookup points to section 603 on page 4 of the signed ordinance, and `coverage` separates publisher claims from signed amendments. The final command validates the data, runs the tests, builds the project, and checks which axioms the proofs use. Once you have the pinned Lean toolchain, verification works offline.
 
 ## What you can look up
 

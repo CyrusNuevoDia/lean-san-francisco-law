@@ -23,6 +23,8 @@ Keep the repository a reproducible, source-linked audit. Do not treat a data row
 9. `SanFranciscoLaw/LawBody.lean` and `tools/compile_law.py`: compile the exact local captures to typed section bodies under ignored `.source-captures/compiled-law-v1/`. Use `python3 tools/compile_law.py check --include-planning-article-1-7` to verify whole and bounded sources separately. Confirm every local shard type-checks; keep text, tables, and compiled artifacts out of Git and public logs. Preserve notes, history, tombstones, unknown shapes, and source scope rather than counting them as operative paragraphs. Follow [body compilation](docs/COMPILE-LAW.md).
 10. `SanFranciscoLaw/DigestRule.lean`: source-linked semantic model of two provisions. Keep the rule's factual premises and separate scope explicit; test positive, negative, boundary, exception, and unknown cases without deriving legal authority from the compiler.
 
+11. [AUDIT.md](AUDIT.md) is the generated public finding log. Keep a source disagreement separate from an identifier candidate, a recognized alias, and a coverage gap. Reproduce with `python3 tools/audit_findings.py check`. Update the factual inputs (including evidence URLs and scopes), regenerate the report, and re-check the signed source before changing a finding. Keep any case-specific legal conclusion out of the audit.
+
 ## Change and verify
 
 - Pick the correct jurisdiction, source version, and denominator before capture. Keep source URLs, raw-byte digests when available, and exact source locators. Capture to a temporary file outside the checkout and compare it to the frozen snapshot. Explain removals, parser misses, changes in source navigation, and date differences.
