@@ -1,88 +1,56 @@
 # Lean San Francisco Law
 
-A reproducible audit of San Francisco's published municipal-law sources and 1999–2026 ordinance register, with source-linked Lean 4 models.
+If you see a law cited by number, you need to know which document that number points to. You also need to know whether the rule applied on the date you care about.
 
-**One real discrepancy:** the publisher's overview labels Housing Code file **250975** as Ordinance **235-25**. The Board register, signed ordinance, § 101 history, and the publisher's own amendment table say **232-25**. The number **235-25** actually belongs to Board file **251080**. The audit checks the file-to-ordinance relationship, so this is detected as a wrong-but-existing number, not a missing one. It is an editorial index mismatch, not a finding that any law is invalid. [Evidence and limitations](SOURCES.md#housing-overview-mismatch).
+Take Board file `250975`. The publisher's overview calls it Ordinance `235-25`. The signed Housing Code ordinance and the Board register both say `232-25`. Ordinance `235-25` exists, but it belongs to file `251080`. Checking that an ordinance number exists would miss the error. Checking the number and file together finds it.
 
-## Coverage audit v2
+There's a second distinction. The Board lists December 22, 2025, as the effective date for `232-25`. The signed ordinance says its changes become operative on January 1, 2026. You can't use one date in place of the other. [See the source trail](SOURCES.md#housing-overview-mismatch) and [read the signed date clause](https://sfbos.archive.sf.gov/sites/default/files/o0232-25.pdf#page=18).
 
-The catalogue is no longer the end of the audit. There are three separate layers:
+This repository records those links and dates, then uses Lean 4 to check that selected claims follow from the recorded evidence. It doesn't tell you what the law means or which rules apply to you.
 
-| Layer | Verified capture | Boundary |
-| --- | --- | --- |
-| Current codifier editions | 19 root collections and 7 BIC subcodes; 30 scoped title-page observations | Index and edition notices, not every 2026 provision |
-| City-published historical provisions | All 18 Open Law TXT exports; 13,645 typed heading candidates across 21 groups; 22,144 classified reference candidates, including 3,439 one-target results with kernel-checked target witnesses | Pinned 2014 export; not current law |
-| Current signed evidence | All 251 linked 2026 Board PDFs; independent first-page identity readback and 291 narrow body amendment candidates | Legislative evidence, not a reconstruction of the consolidated code |
+## Try the example
 
-Of the historical reference candidates, 3,439 have a unique in-snapshot
-heading match, including base-section-only matches. The independent
-TOC/body check matches 8,695 of 8,699 distinct file/ID candidates and leaves
-the other four at their original TOC line for review.
-
-Start with [Coverage and effective-date demonstrations](docs/PROVISIONS.md)
-and [Current edition audit](docs/EDITIONS.md). For a small executable demo:
-
-    python3 tools/provisions.py lookup sf_transportation 1124
-    python3 tools/provisions.py where-used sf_charter 16.108
-    python3 tools/signed.py check
-    lake exe sf-law coverage
-
-## What's in the snapshot
-
-| Layer | Captured scope | Coverage |
-| --- | --- | ---: |
-| Published code navigation | Every distinct entry in the designated publisher's **2026 S-97 overview tree**, as observed on 2026-12-09 UTC | **19** top-level collections, **657** rows including roots and auxiliary rows |
-| Enacted ordinance rows in Lean | All visible rows on the Board's [2025 archive](https://sfbos.archive.sf.gov/ordinances-2025) and [2026 register](https://www.sf.gov/ordinances-2026) at capture | **263** in 2025 + **251** in 2026 |
-| Older Board archives | All 26 annual public indexes, **1999–2024**, extracted and checked separately | **7,309** older rows; **7,823** Board rows in all |
-| Pinpoint references | Manually reviewed provision locators inside the catalogue | **5** provision records, **1** explicit provision-to-provision edge |
-| Formal rule cases | Isolated regular-meeting posting, ordinary checkout-bag charge, and domestic-cat restraint conditions | **3** rule models, with boundary and out-of-scope examples |
-| Cross-source reconciliation | Individually selected publisher file/number claims joined against the Board data | **3** pairs: **2** match, **1** wrong-but-existing ordinance number |
-
-The navigation is not a section-level text corpus. It contains factual identifiers, ordering and printed markers such as reserved or repealed, not the codifier's chapter-heading prose or commentary. It includes the Charter, published code collections, Zoning Maps and ordinance-list roots, and the Building Inspection Commission volume with its seven code editions. We do not infer current law from a row or its absence. See [SOURCES.md](SOURCES.md).
-
-## Try it locally
-
-Install [Lean via elan](https://lean-lang.org/install/) and have Python 3.10+ available. The project pins Lean **4.33.1**, depends only on Lean/Std and Python's standard library, and makes no network requests during verification once the toolchain is available.
+Install [Lean through elan](https://lean-lang.org/install/) and Python 3.10 or later, then run these commands from the repository root:
 
 ```sh
-./tools/verify.sh
-lake exe sf-law audit
 lake exe sf-law lookup 250975
-lake exe sf-law lookup sf_environment:1703.5
-lake exe sf-law lookup sf_environment:999999   # not indexed; exit 2
-lake exe sf-law examples
-python3 tools/history.py lookup 0170-10      # two historical rows share this printed label
-lake exe sf-law case agenda 80 71              # fails: website under 72h
-lake exe sf-law case bag 25                    # meets the in-scope price threshold
-lake exe sf-law case cat 73 no-box             # fails: leash exceeds 72 inches
+python3 tools/recent.py lookup sf_housing 603
+lake exe sf-law coverage
+./tools/verify.sh
 ```
 
-`audit` exits 0 when structural checks pass and separately surfaces the known metadata discrepancy. `audit --strict` exits 3 when any selected publisher pair disagrees. A missing key says **not indexed**, not “does not exist in law.” Passing a hypothetical case means the supplied facts meet an isolated predicate, not an approval or legal determination.
+The first command returns ordinance `0232-25` for file `250975`. The second points you to Housing Code section 603 on page 4 of the signed ordinance. The third shows how the Housing Code date checks separate publisher title-page claims from signed amendments. The final command validates the data, runs the tests, builds the project, and checks which axioms the proofs use. Once you have the pinned Lean toolchain, verification works offline.
 
-### Regenerate and compare snapshots
+## What you can look up
+
+| Source | What's indexed |
+| --- | --- |
+| [City's historical code export](docs/PROVISIONS.md) | 13,645 heading candidates from all 18 files in the pinned 2014 export. The index classifies 22,144 citation candidates. |
+| [Board ordinance registers](SOURCES.md#historical-board-archives) | 7,823 records from 1999 through 2026. The audit checks identifier pairs against all 251 signed PDFs in the archived 2026 register. |
+| [Signed 2025 enactments](docs/CURRENT-SOURCES.md) | 152 printed heading locators from Housing and Family Zoning amendments, plus six Building Inspection code adoption records that point to outside attachments. |
+| [Publisher's 2026 S-97 catalogue](docs/EDITIONS.md) | 657 navigation records across 19 collections and 30 edition notices across 26 title pages. This is not an index of every section. |
+
+For an older version of a rule, look up its group and section number. To see what pointed to that rule in the 2014 export, use `where-used`:
 
 ```sh
-python3 tools/catalog.py check
-python3 tools/catalog.py generate  # from checked-in metadata, offline and deterministic
-
-# Optional public Board page refresh; no account or publisher session needed.
-curl --fail --location https://www.sf.gov/ordinances-2026 -o /tmp/sf-ordinances-2026.html
-python3 tools/catalog.py capture-ordinances 2026 /tmp/sf-ordinances-2026.html \
-  --observed-at "$(date -u +%F)" --output /tmp/sf-ordinances-2026-now.json
-python3 tools/catalog.py diff data/snapshots/ordinances-2026.json /tmp/sf-ordinances-2026-now.json
+python3 tools/provisions.py lookup sf_transportation 1124
+python3 tools/provisions.py where-used sf_charter 16.108
+python3 tools/history.py lookup 0170-10
+python3 tools/recent.py lookup sf_planning 206.10
 ```
 
-The historical lookup reports original records, not corrected guesses. For the 26 older pages and reproducible replay, see [Historical Board archives](SOURCES.md#historical-board-archives).
+The historical Charter prints section 16.108 twice, with different operative windows. The index keeps both source lines. A match to a base section doesn't prove that a particular subsection appears in the source. A missing result means the index didn't find a record within its stated scope.
 
-The 2025 adapter takes the [Board archive HTML](https://sfbos.archive.sf.gov/ordinances-2025). Both paths read visible records, not embedded state. They retain compound effective date labels and related PDF links. Capture into a temporary file first; the diff shows changes by enactment ID and ignores snapshot ordering and capture time. The publisher overview is a checked-in normalized observation, not a live scraper; [update instructions](SOURCES.md#updating-the-overview).
+## What Lean checks
 
-## How the evidence fits
+The tools extract identifiers and locations from published sources. The generated Lean data holds each historical heading beside the candidate references to that heading. Lean checks that heading records fall inside the right source range, that target identifiers agree, and that a match to a base section isn't counted as an exact subsection match.
 
-- `data/archive/` is the separate, hash-checked historical series (not embedded in Lean). `data/snapshots/` is the Lean audit baseline. `data/sections.json` adds pinpoint source records, an explicit edge and hand-audited publication claims.
-- `tools/catalog.py` validates scopes, IDs, dates, references and joins before generating `SanFranciscoLaw/Generated.lean`. Tests inject duplicate data and unresolved references.
-- `SanFranciscoLaw/Proofs.lean` checks facts in Lean's kernel and proves the rule thresholds for all natural inputs in the modeled domains. `tests/ProofTrust.lean` prints the proofs' dependencies.
-- [GOAL.md](GOAL.md) is the cold verifier. [SOURCES.md](SOURCES.md) specifies source scope, proof assumptions and primary links. [NOTICE.md](NOTICE.md) separates provenance and rights.
+Lean checks those statements about the data. It doesn't check that a parser found every rule or that an interpretation is correct. For the verification commands, source boundaries, and update steps, see [coverage and reproduction](docs/PROVISIONS.md) and [contributor instructions](AGENTS.md).
 
-Method inspiration: [Lean Montréal Law](https://github.com/hristovassilev/lean-montreal-law) separates a catalogue audit from selected source articles; [Lean Canadian Law](https://github.com/richardsondx/lean-canadian-law) uses generated structural data and kernel-checked reference claims. This repo is independent and does not reuse their code or data. Unlike the federal XML project, this snapshot is not a full section corpus.
+## What the repository doesn't contain
 
-**Not legal advice.** Source rows can be incomplete or superseded. Lean does not check whether we read or modeled the law correctly. Consult the actual provision, legislative record and applicable exceptions.
+The publisher's index and the signed acts don't add up to the full, consolidated code. The City links to [American Legal Publishing's official edition](https://codelibrary.amlegal.com/codes/san_francisco/latest/overview). The direct endpoint denied automated access. [Current sources and remaining gaps](docs/CURRENT-SOURCES.md) lists the official routes, what each one supplies, and what the index leaves out.
+
+Use the repository to find the record and check its dates. For an official or legal purpose, verify the text and the correct edition against the original source. See [provenance and rights](NOTICE.md).
+
+[Lean Montréal Law](https://github.com/hristovassilev/lean-montreal-law) and [Lean Canadian Law](https://github.com/richardsondx/lean-canadian-law) informed the audit design. This repository doesn't reuse their code or data.

@@ -1,0 +1,1248 @@
+{
+  "documents": [
+    {
+      "boardFile": "250955",
+      "boardRegisterEffectiveDate": "2025-12-22",
+      "code": "sf_plumbing",
+      "enactment": "0226-25",
+      "evidenceKind": "incorporation_by_reference",
+      "headings": [],
+      "incorporationPage": 4,
+      "operativeClauses": [
+        {
+          "operativeDate": "2026-01-01",
+          "pages": [
+            5
+          ],
+          "scope": "signed_triennial_clause"
+        }
+      ],
+      "pageCount": 6,
+      "sha256": "7f6caa09c994c09b8eca79513a548416559a2f122be58ac70506327e40a91b52",
+      "sourceUrl": "https://sfbos.archive.sf.gov/sites/default/files/o0226-25.pdf"
+    },
+    {
+      "boardFile": "250956",
+      "boardRegisterEffectiveDate": "2025-12-22",
+      "code": "sf_mechanical",
+      "enactment": "0227-25",
+      "evidenceKind": "incorporation_by_reference",
+      "headings": [],
+      "incorporationPage": 4,
+      "operativeClauses": [
+        {
+          "operativeDate": "2026-01-01",
+          "pages": [
+            5
+          ],
+          "scope": "signed_triennial_clause"
+        }
+      ],
+      "pageCount": 6,
+      "sha256": "adb0eb387270ac00c048bcf493630ad0ae2506e3121e981fd46b71aa6230276a",
+      "sourceUrl": "https://sfbos.archive.sf.gov/sites/default/files/o0227-25.pdf"
+    },
+    {
+      "boardFile": "250957",
+      "boardRegisterEffectiveDate": "2025-12-22",
+      "code": "sf_electrical",
+      "enactment": "0228-25",
+      "evidenceKind": "incorporation_by_reference",
+      "headings": [],
+      "incorporationPage": 4,
+      "operativeClauses": [
+        {
+          "operativeDate": "2026-01-01",
+          "pages": [
+            5
+          ],
+          "scope": "signed_triennial_clause"
+        }
+      ],
+      "pageCount": 6,
+      "sha256": "4da6d43871c29694eb13ba9ebb45a0f09fd6ce58249a84b7a71dd7f71483f872",
+      "sourceUrl": "https://sfbos.archive.sf.gov/sites/default/files/o0228-25.pdf"
+    },
+    {
+      "boardFile": "250958",
+      "boardRegisterEffectiveDate": "2025-12-22",
+      "code": "sf_greenbuilding",
+      "enactment": "0229-25",
+      "evidenceKind": "incorporation_by_reference",
+      "headings": [],
+      "incorporationPage": 5,
+      "operativeClauses": [
+        {
+          "operativeDate": "2026-01-01",
+          "pages": [
+            6
+          ],
+          "scope": "signed_triennial_clause"
+        }
+      ],
+      "pageCount": 7,
+      "sha256": "a6a2a61b920e08a5494b96df6ac3cb6d93bba31fc76d60bd1acae014568547f3",
+      "sourceUrl": "https://sfbos.archive.sf.gov/sites/default/files/o0229-25.pdf"
+    },
+    {
+      "boardFile": "250959",
+      "boardRegisterEffectiveDate": "2025-12-22",
+      "code": "sf_existingbuilding",
+      "enactment": "0230-25",
+      "evidenceKind": "incorporation_by_reference",
+      "headings": [],
+      "incorporationPage": 4,
+      "operativeClauses": [
+        {
+          "operativeDate": "2026-01-01",
+          "pages": [
+            5
+          ],
+          "scope": "signed_triennial_clause"
+        }
+      ],
+      "pageCount": 6,
+      "sha256": "01853dd5629293595c91c1c43fa20bad9ef4379082aa57c979e9fe30091ced4c",
+      "sourceUrl": "https://sfbos.archive.sf.gov/sites/default/files/o0230-25.pdf"
+    },
+    {
+      "boardFile": "250960",
+      "boardRegisterEffectiveDate": "2025-12-22",
+      "code": "sf_building",
+      "enactment": "0231-25",
+      "evidenceKind": "incorporation_by_reference",
+      "headings": [],
+      "incorporationPage": 4,
+      "operativeClauses": [
+        {
+          "operativeDate": "2026-01-01",
+          "pages": [
+            5
+          ],
+          "scope": "signed_triennial_clause"
+        }
+      ],
+      "pageCount": 6,
+      "sha256": "30df1aa042ea1a577fd77c6ab157737382960e54d6f4611b10433f6f8347652f",
+      "sourceUrl": "https://sfbos.archive.sf.gov/sites/default/files/o0231-25.pdf"
+    },
+    {
+      "boardFile": "250975",
+      "boardRegisterEffectiveDate": "2025-12-22",
+      "code": "sf_housing",
+      "enactment": "0232-25",
+      "evidenceKind": "printed_housing_amendment",
+      "headings": [
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 3,
+          "section": "101",
+          "textLayerLine": 7
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 3,
+          "section": "105",
+          "textLayerLine": 13
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 3,
+          "section": "401",
+          "textLayerLine": 17
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 3,
+          "section": "502",
+          "textLayerLine": 25
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 3,
+          "section": "504",
+          "textLayerLine": 39
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 4,
+          "section": "505",
+          "textLayerLine": 27
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 4,
+          "section": "603",
+          "textLayerLine": 49
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 5,
+          "section": "704",
+          "textLayerLine": 9
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 5,
+          "section": "801",
+          "textLayerLine": 19
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 7,
+          "section": "802",
+          "textLayerLine": 5
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 7,
+          "section": "803",
+          "textLayerLine": 17
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 7,
+          "section": "805",
+          "textLayerLine": 35
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 8,
+          "section": "808",
+          "textLayerLine": 5
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 8,
+          "section": "908",
+          "textLayerLine": 19
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 9,
+          "section": "909",
+          "textLayerLine": 39
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 13,
+          "section": "911",
+          "textLayerLine": 21
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 14,
+          "section": "1212",
+          "textLayerLine": 47
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 15,
+          "section": "12A10",
+          "textLayerLine": 23
+        },
+        {
+          "code": "sf_housing",
+          "kind": "printed_heading_candidate",
+          "page": 16,
+          "section": "1304",
+          "textLayerLine": 19
+        }
+      ],
+      "incorporationPage": null,
+      "operativeClauses": [
+        {
+          "operativeDate": "2026-01-01",
+          "pages": [
+            17,
+            18
+          ],
+          "scope": "signed_triennial_clause"
+        }
+      ],
+      "pageCount": 19,
+      "sha256": "e212802cef355b346a25e5bd7303c8d7f5772cf07709e1d1ebdece9d3d075981",
+      "sourceUrl": "https://sfbos.archive.sf.gov/sites/default/files/o0232-25.pdf"
+    },
+    {
+      "boardFile": "250701",
+      "boardRegisterEffectiveDate": "2026-01-12",
+      "code": "sf_planning",
+      "enactment": "0245-25",
+      "evidenceKind": "printed_zoning_amendment",
+      "headings": [
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 11,
+          "section": "206.10",
+          "textLayerLine": 43
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 24,
+          "section": "334",
+          "textLayerLine": 47
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 29,
+          "section": "344",
+          "textLayerLine": 21
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 36,
+          "section": "260",
+          "textLayerLine": 17
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 39,
+          "section": "263.19",
+          "textLayerLine": 41
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 42,
+          "section": "263.20",
+          "textLayerLine": 1
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 43,
+          "section": "270",
+          "textLayerLine": 25
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 45,
+          "section": "270.3",
+          "textLayerLine": 43
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 49,
+          "section": "148",
+          "textLayerLine": 27
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 51,
+          "section": "243",
+          "textLayerLine": 29
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 52,
+          "section": "249.1",
+          "textLayerLine": 36
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 53,
+          "section": "249.78",
+          "textLayerLine": 53
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 56,
+          "section": "209",
+          "textLayerLine": 9
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 57,
+          "section": "209.1",
+          "textLayerLine": 13
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 70,
+          "section": "209.2",
+          "textLayerLine": 2
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 79,
+          "section": "209.3",
+          "textLayerLine": 35
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 85,
+          "section": "124",
+          "textLayerLine": 3
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 85,
+          "section": "132",
+          "textLayerLine": 39
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 88,
+          "section": "134",
+          "textLayerLine": 1
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 90,
+          "section": "135",
+          "textLayerLine": 36
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 93,
+          "section": "144",
+          "textLayerLine": 15
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 94,
+          "section": "186",
+          "textLayerLine": 17
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 95,
+          "section": "186.3",
+          "textLayerLine": 4
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 95,
+          "section": "201",
+          "textLayerLine": 22
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 96,
+          "section": "207.6",
+          "textLayerLine": 9
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 98,
+          "section": "207.7",
+          "textLayerLine": 17
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 98,
+          "section": "208",
+          "textLayerLine": 43
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 99,
+          "section": "209.4",
+          "textLayerLine": 27
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 114,
+          "section": "231",
+          "textLayerLine": 23
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 116,
+          "section": "303",
+          "textLayerLine": 19
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 116,
+          "section": "303.1",
+          "textLayerLine": 39
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 117,
+          "section": "304",
+          "textLayerLine": 21
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 117,
+          "section": "603",
+          "textLayerLine": 43
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 119,
+          "section": "606",
+          "textLayerLine": 16
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 119,
+          "section": "607.1",
+          "textLayerLine": 28
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 124,
+          "section": "151.1",
+          "textLayerLine": 22
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 137,
+          "section": "153",
+          "textLayerLine": 25
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 139,
+          "section": "154",
+          "textLayerLine": 9
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 140,
+          "section": "155",
+          "textLayerLine": 38
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 141,
+          "section": "155.2",
+          "textLayerLine": 45
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 142,
+          "section": "161",
+          "textLayerLine": 30
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 145,
+          "section": "207.9",
+          "textLayerLine": 31
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 149,
+          "section": "207.10",
+          "textLayerLine": 45
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 152,
+          "section": "155",
+          "textLayerLine": 5
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 164,
+          "section": "249.49",
+          "textLayerLine": 27
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 165,
+          "section": "249",
+          "textLayerLine": 15
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 165,
+          "section": "249.11",
+          "textLayerLine": 45
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 169,
+          "section": "202.17",
+          "textLayerLine": 17
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 171,
+          "section": "102",
+          "textLayerLine": 1
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 172,
+          "section": "121",
+          "textLayerLine": 23
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 173,
+          "section": "140.1",
+          "textLayerLine": 6
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 173,
+          "section": "202.2",
+          "textLayerLine": 24
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 174,
+          "section": "206.5",
+          "textLayerLine": 21
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 185,
+          "section": "306.1",
+          "textLayerLine": 5
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 185,
+          "section": "311",
+          "textLayerLine": 47
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 189,
+          "section": "317",
+          "textLayerLine": 33
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 192,
+          "section": "318",
+          "textLayerLine": 6
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 193,
+          "section": "210.1",
+          "textLayerLine": 29
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 198,
+          "section": "210.2",
+          "textLayerLine": 4
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 200,
+          "section": "210.3",
+          "textLayerLine": 36
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 201,
+          "section": "210.4",
+          "textLayerLine": 32
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 204,
+          "section": "710",
+          "textLayerLine": 10
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 217,
+          "section": "711",
+          "textLayerLine": 49
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 231,
+          "section": "712",
+          "textLayerLine": 47
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 236,
+          "section": "713",
+          "textLayerLine": 29
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 241,
+          "section": "714",
+          "textLayerLine": 15
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 244,
+          "section": "715",
+          "textLayerLine": 1
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 248,
+          "section": "716",
+          "textLayerLine": 15
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 252,
+          "section": "717",
+          "textLayerLine": 21
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 256,
+          "section": "718",
+          "textLayerLine": 32
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 261,
+          "section": "719",
+          "textLayerLine": 15
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 265,
+          "section": "720",
+          "textLayerLine": 26
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 268,
+          "section": "721",
+          "textLayerLine": 12
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 270,
+          "section": "722",
+          "textLayerLine": 27
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 275,
+          "section": "723",
+          "textLayerLine": 22
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 281,
+          "section": "724",
+          "textLayerLine": 27
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 286,
+          "section": "725",
+          "textLayerLine": 8
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 290,
+          "section": "726",
+          "textLayerLine": 19
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 295,
+          "section": "727",
+          "textLayerLine": 16
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 299,
+          "section": "728",
+          "textLayerLine": 24
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 304,
+          "section": "729",
+          "textLayerLine": 7
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 308,
+          "section": "730",
+          "textLayerLine": 22
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 312,
+          "section": "731",
+          "textLayerLine": 24
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 316,
+          "section": "732",
+          "textLayerLine": 40
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 321,
+          "section": "733",
+          "textLayerLine": 1
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 325,
+          "section": "734",
+          "textLayerLine": 1
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 329,
+          "section": "735",
+          "textLayerLine": 1
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 333,
+          "section": "736",
+          "textLayerLine": 1
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 337,
+          "section": "737",
+          "textLayerLine": 1
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 339,
+          "section": "738",
+          "textLayerLine": 29
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 342,
+          "section": "739",
+          "textLayerLine": 22
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 346,
+          "section": "740",
+          "textLayerLine": 34
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 349,
+          "section": "741",
+          "textLayerLine": 26
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 352,
+          "section": "742",
+          "textLayerLine": 16
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 356,
+          "section": "743",
+          "textLayerLine": 23
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 360,
+          "section": "744",
+          "textLayerLine": 24
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 363,
+          "section": "745",
+          "textLayerLine": 23
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 367,
+          "section": "746",
+          "textLayerLine": 28
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 370,
+          "section": "750",
+          "textLayerLine": 12
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 374,
+          "section": "751",
+          "textLayerLine": 26
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 378,
+          "section": "752",
+          "textLayerLine": 22
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 382,
+          "section": "753",
+          "textLayerLine": 20
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 385,
+          "section": "754",
+          "textLayerLine": 11
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 388,
+          "section": "755",
+          "textLayerLine": 9
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 391,
+          "section": "756",
+          "textLayerLine": 30
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 395,
+          "section": "757",
+          "textLayerLine": 23
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 398,
+          "section": "758",
+          "textLayerLine": 30
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 401,
+          "section": "759",
+          "textLayerLine": 32
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 406,
+          "section": "760",
+          "textLayerLine": 34
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 410,
+          "section": "761",
+          "textLayerLine": 7
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 414,
+          "section": "762",
+          "textLayerLine": 17
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 417,
+          "section": "763",
+          "textLayerLine": 19
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 420,
+          "section": "764",
+          "textLayerLine": 20
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 424,
+          "section": "780.1",
+          "textLayerLine": 31
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 425,
+          "section": "780.3",
+          "textLayerLine": 31
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 426,
+          "section": "810",
+          "textLayerLine": 9
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 429,
+          "section": "811",
+          "textLayerLine": 1
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 431,
+          "section": "812",
+          "textLayerLine": 12
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 433,
+          "section": "825",
+          "textLayerLine": 25
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 434,
+          "section": "827",
+          "textLayerLine": 13
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 437,
+          "section": "829",
+          "textLayerLine": 37
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 440,
+          "section": "830",
+          "textLayerLine": 5
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 442,
+          "section": "831",
+          "textLayerLine": 5
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 444,
+          "section": "832",
+          "textLayerLine": 13
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 446,
+          "section": "833",
+          "textLayerLine": 16
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 448,
+          "section": "834",
+          "textLayerLine": 20
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 450,
+          "section": "835",
+          "textLayerLine": 34
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 452,
+          "section": "836",
+          "textLayerLine": 30
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 454,
+          "section": "837",
+          "textLayerLine": 33
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 457,
+          "section": "838",
+          "textLayerLine": 20
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 459,
+          "section": "839",
+          "textLayerLine": 13
+        },
+        {
+          "code": "sf_planning",
+          "kind": "printed_heading_candidate",
+          "page": 461,
+          "section": "840",
+          "textLayerLine": 34
+        },
+        {
+          "code": "sf_business",
+          "kind": "printed_heading_candidate",
+          "page": 463,
+          "section": "8",
+          "textLayerLine": 11
+        }
+      ],
+      "incorporationPage": null,
+      "operativeClauses": [
+        {
+          "operativeDate": "2026-01-12",
+          "pages": [
+            465
+          ],
+          "scope": "outside_coastal_zone_permit_area"
+        },
+        {
+          "operativeDate": null,
+          "pages": [
+            465,
+            466
+          ],
+          "scope": "coastal_zone_certification_or_later_modified_enactment"
+        }
+      ],
+      "pageCount": 471,
+      "sha256": "f991c63669076e429576e6af659c64505c19f7065255a0f7f4379f35021bd74d",
+      "sourceUrl": "https://sfbos.archive.sf.gov/sites/default/files/o0245-25.pdf"
+    }
+  ],
+  "scope": "Selected signed enactments, not a complete or consolidated code"
+}

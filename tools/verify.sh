@@ -6,6 +6,7 @@ python3 tools/history.py check
 python3 tools/editions.py
 python3 tools/provisions.py check
 python3 tools/signed.py check
+python3 tools/recent.py check
 python3 tools/coverage_cases.py check
 python3 tools/historical_lean.py check
 python3 -m unittest discover -s tests
@@ -29,6 +30,9 @@ test "$(.lake/build/bin/sf-law case bag 24)" = 'fails modeled condition'
 test "$(.lake/build/bin/sf-law case cat 72 no-box)" = 'meets modeled condition'
 test "$(.lake/build/bin/sf-law case cat 73 no-box)" = 'fails modeled condition'
 test "$(.lake/build/bin/sf-law case cat absent box)" = 'meets modeled condition'
+python3 tools/recent.py lookup sf_planning 206.10 | grep -F '#page=11' >/dev/null
+python3 tools/recent.py lookup sf_business 8 | grep -F '#page=463' >/dev/null
+if python3 tools/recent.py lookup sf_building 101A; then exit 1; else test "$?" -eq 2; fi
 python3 tools/provisions.py lookup sf_transportation 1124 | grep -F 'Transportation.txt#L2719' >/dev/null
 if python3 tools/provisions.py lookup sf_environment 999999; then exit 1; else test "$?" -eq 2; fi
 .lake/build/bin/sf-law coverage | grep -F '2026-12-05: ["0092-26", "0234-26"]' >/dev/null

@@ -20,7 +20,9 @@ The full PDF can contain different grammar, policy references, codification
 instructions, multipart schedules, or unincorporated attachments. This is
 not a complete list of changed sections. Caption mentions are not amendments.
 The archived 1999–2025 enactment register remains a separate listing layer;
-the signed-PDF pass does not represent it as ingested full text.
+the signed-PDF pass does not represent it as ingested full text. A separate
+[pass on selected enactments operative in 2026](CURRENT-SOURCES.md) adds
+signed Housing and Family Zoning locators without changing this distinction.
 
 **Historical:** all 18 text exports at the City's
 [Open Law commit 5ee8e11](https://github.com/SFMOCI/openlaw/tree/5ee8e116836a4b302b4159d8f8fe1d84afae81ab)

@@ -95,3 +95,5 @@ Lean checks only claims under supplied or hypothetical facts. It does not certif
 ### V2 evidence separation
 
 [PROVISIONS.md](docs/PROVISIONS.md) specifies the pinned historical source, the 2026 signed-PDF evidence and temporal certificates. [EDITIONS.md](docs/EDITIONS.md) specifies collection and BIC title-page metadata separately from any consolidated body.
+
+See [sources for current provisions](docs/CURRENT-SOURCES.md) for the selected signed 2025 enactments, the disclosure boundary for incorporated exhibits, and the publisher’s edition and access options.
