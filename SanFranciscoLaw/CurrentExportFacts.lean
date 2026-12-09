@@ -4,6 +4,7 @@ import SanFranciscoLaw.CurrentExportModel
 namespace SanFranciscoLaw
 
 def currentExportSummaries : List CurrentExportSummary := [
+  ⟨"sf_admin", 3382, 3357, 257, 0, 16, 4⟩,
   ⟨"sf_building", 390, 387, 0, 0, 0, 5⟩,
   ⟨"sf_business", 729, 713, 102, 0, 14, 0⟩,
   ⟨"sf_campaign", 281, 258, 35, 0, 13, 0⟩,
@@ -22,6 +23,7 @@ def currentExportSummaries : List CurrentExportSummary := [
 ]
 
 def currentExportWitnesses : List CurrentExportWitness := [
+  ⟨"sf_admin", 19548, some "67.7", "unmarked"⟩,
   ⟨"sf_building", 91624, some "101A", "unmarked"⟩,
   ⟨"sf_campaign", 111, some "1.110", "unmarked"⟩,
   ⟨"sf_charter", 1193, some "13.103", "unmarked"⟩,
@@ -39,6 +41,10 @@ def currentExportWitnesses : List CurrentExportWitness := [
 ]
 
 def currentExportDisputes : List CurrentExportDispute := [
+  ⟨"sf_admin", 1683, "4.20-1", ["420-1"]⟩,
+  ⟨"sf_admin", 73974, "5-15-1", ["5.15-1"]⟩,
+  ⟨"sf_admin", 47597, "19.23", ["19A.23"]⟩,
+  ⟨"sf_admin", 61375, "96C.4", ["96C.5"]⟩,
   ⟨"sf_building", 87693, "5.101", ["G5.106"]⟩,
   ⟨"sf_building", 87697, "5.103", ["G5.106"]⟩,
   ⟨"sf_building", 87721, "5.104", ["G5.106"]⟩,
@@ -55,7 +61,7 @@ theorem currentExportCountsBounded :
     currentExportSummaries.all currentExportSummaryOk = true := by decide
 
 theorem currentExportHeadingTotal :
-    currentRows currentExportSummaries = 7338 := by decide
+    currentRows currentExportSummaries = 10720 := by decide
 
 theorem currentExportElections515HasItsDocumentAnchor :
     currentHasWitness currentExportWitnesses "sf_elections" 202 (some "515") "unmarked" = true := by decide
@@ -67,13 +73,16 @@ theorem currentExportDeletedElections586DoesNotBecomeUnmarked :
     currentHasWitness currentExportWitnesses "sf_elections" 288 (some "586") "unmarked" = false := by decide
 
 theorem currentExportDisputedIdentifiersCount :
-    currentExportDisputes.length = 10 := by decide
+    currentExportDisputes.length = 14 := by decide
 
 theorem currentPolice104717And107417RetainBothReadings :
     currentHasDispute currentExportDisputes "sf_police" 4427 "1047.17" "1074.17" = true := by decide
 
 theorem currentPolice107417IsNotThePrintedReading :
     currentHasDispute currentExportDisputes "sf_police" 4427 "1074.17" "1047.17" = false := by decide
+
+theorem currentExportAdministrativeSunshineAnchor :
+    currentHasWitness currentExportWitnesses "sf_admin" 19548 (some "67.7") "unmarked" = true := by decide
 
 theorem currentExportPortTrafficAnchor :
     currentHasWitness currentExportWitnesses "sf_port" 177 (some "5.1") "unmarked" = true := by decide

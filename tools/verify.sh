@@ -35,6 +35,7 @@ test "$(.lake/build/bin/sf-law case cat 72 no-box)" = 'meets modeled condition'
 test "$(.lake/build/bin/sf-law case cat 73 no-box)" = 'fails modeled condition'
 test "$(.lake/build/bin/sf-law case cat absent box)" = 'meets modeled condition'
 python3 tools/current_export.py lookup sf_elections 515 | grep -F '/sf_elections/0-0-0-202' >/dev/null
+python3 tools/current_export.py lookup sf_admin 67.7 | grep -F '/sf_admin/0-0-0-19548' >/dev/null
 python3 tools/current_export.py lookup sf_port 5.1 | grep -F '/sf_port/0-0-0-177' >/dev/null
 python3 tools/current_export.py lookup sf_park 5.03 | grep -F '/sf_park/0-0-0-270' >/dev/null
 python3 tools/current_export.py lookup sf_environment 1703.5 | grep -F '/sf_environment/0-0-0-2807' >/dev/null

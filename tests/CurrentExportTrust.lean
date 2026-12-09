@@ -10,6 +10,7 @@ import SanFranciscoLaw.CurrentExportFacts
 #print axioms SanFranciscoLaw.currentExportDisputedIdentifiersCount
 #print axioms SanFranciscoLaw.currentPolice104717And107417RetainBothReadings
 #print axioms SanFranciscoLaw.currentPolice107417IsNotThePrintedReading
+#print axioms SanFranciscoLaw.currentExportAdministrativeSunshineAnchor
 #print axioms SanFranciscoLaw.currentExportPortTrafficAnchor
 #print axioms SanFranciscoLaw.currentExportParkAnimalRestraintAnchor
 #print axioms SanFranciscoLaw.currentExportEnvironmentBagChargeAnchor

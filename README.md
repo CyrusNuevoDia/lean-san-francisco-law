@@ -32,7 +32,7 @@ The first command returns ordinance `0232-25` for file `250975`. The second poin
 | [Signed 2025 enactments](docs/CURRENT-SOURCES.md) | 152 printed heading locators from Housing and Family Zoning amendments, plus six Building Inspection code adoption records that point to outside attachments. |
 | [Publisher's 2026 S-97 catalogue](docs/EDITIONS.md) | 657 navigation records across 19 collections and 30 edition notices across 26 title pages. |
 | [Zoning Maps source inventory](docs/ZONING-MAP.md) | The six map categories, their eight linked spatial layers, and the code sheet index. |
-| [Current publisher export](docs/CURRENT-EXPORT.md) | 7,338 section destinations from 15 of 19 collections, captured with the official Download control. The export guide lists the covered collections and the remaining gaps. |
+| [Current publisher export](docs/CURRENT-EXPORT.md) | 10,720 section destinations from 16 of 19 collections, captured with the official Download control. The export guide lists the covered collections and the remaining gaps. |
 
 For an older version of a rule, look up its group and section number. To see what pointed to that rule in the 2014 export, use `where-used`:
 

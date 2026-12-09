@@ -15,6 +15,7 @@ WITNESSES = ROOT / "tests/CurrentExportTrust.lean"
 ELECTIONS_515 = ("sf_elections", 202, "515", "unmarked")
 ELECTIONS_586 = ("sf_elections", 288, "586", "deleted_as_marked")
 OTHER_WITNESSES = {
+    "currentExportAdministrativeSunshineAnchor": ("sf_admin", 19548, "67.7", "unmarked"),
     "currentExportPortTrafficAnchor": ("sf_port", 177, "5.1", "unmarked"),
     "currentExportParkAnimalRestraintAnchor": ("sf_park", 270, "5.03", "unmarked"),
     "currentExportEnvironmentBagChargeAnchor": ("sf_environment", 2807, "1703.5", "unmarked"),

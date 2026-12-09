@@ -11,10 +11,11 @@ python3 tools/current_export.py lookup sf_elections 515
 
 The lookup points to [Municipal Elections Code section 515](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-202). It uses the section's published destination and keeps the position where that destination appears in the exported file. A search can also take a destination identifier such as `rid-0-0-0-202`.
 
-The committed snapshot covers 15 of the publisher's 19 root collections. It records 7,338 section destinations and 7,118 numbered heading identifiers. A number comes from the displayed heading or the publisher's numeric anchor, which the index records separately.
+The committed snapshot covers 16 of the publisher's 19 root collections. It records 10,720 section destinations and 10,475 numbered heading identifiers. A number comes from the displayed heading or the publisher's numeric anchor, which the index records separately.
 
 | Collection | Section destinations | Numbered headings |
 | --- | ---: | ---: |
+| Administrative | 3,382 | 3,357 |
 | Building Inspection Commission | 390 | 387 |
 | Business and Tax Regulations | 729 | 713 |
 | Campaign and Governmental Conduct | 281 | 258 |
@@ -31,9 +32,9 @@ The committed snapshot covers 15 of the publisher's 19 root collections. It reco
 | Subdivision | 324 | 308 |
 | Transportation | 205 | 173 |
 
-The four roots without full captured HTML are Administrative, Comprehensive Ordinance List, Planning, and Zoning Maps. Zoning Maps is an official pointer with a [separate spatial inventory](ZONING-MAP.md), not a code-text export.
+The three roots without full captured HTML are Comprehensive Ordinance List, Planning, and Zoning Maps. Zoning Maps is an official pointer with a [separate spatial inventory](ZONING-MAP.md), not a code-text export.
 
-Ten numbered headings disagree with their anchor labels in the raw export. For example, the Police Code [destination 4427](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_police/0-0-0-4427) prints `1047.17`; the numeric heading anchor and [article index](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_police/0-0-0-4326) say `1074.17`. Looking up either label points to the same record and shows the difference. The repository doesn't pick a replacement number. Health's numbered `level-Section` elements are included; its distinct `level-SubSection` elements aren't part of this denominator.
+Fourteen numbered headings disagree with their anchor labels in the raw export. For example, the Police Code [destination 4427](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_police/0-0-0-4427) prints `1047.17`; the numeric heading anchor and [article index](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_police/0-0-0-4326) say `1074.17`. Looking up either label points to the same record and shows the difference. The repository doesn't pick a replacement number. Health's numbered `level-Section` elements are included; its distinct `level-SubSection` elements aren't part of this denominator.
 
 The Building Inspection export contains the seven local subcodes. The importer verifies their root destinations against the [separate edition notices](EDITIONS.md). It keeps 325 publisher namespaced anchor labels next to their printed identifiers. For example, Building Code `101A` has the publisher alias `B101A`. These labels don't change the printed provisions. Unmatched labels remain unresolved, and the captured local edition excludes incorporated state and model-code text. The section count also excludes the publisher's special-purpose nonordinary markers.
 
