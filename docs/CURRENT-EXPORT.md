@@ -32,7 +32,13 @@ The committed snapshot covers 16 of the publisher's 19 root collections. It reco
 | Subdivision | 324 | 308 |
 | Transportation | 205 | 173 |
 
-The three roots without full captured HTML are Comprehensive Ordinance List, Planning, and Zoning Maps. Zoning Maps is an official pointer with a [separate spatial inventory](ZONING-MAP.md), not a code-text export.
+The three roots excluded from the full code-section export count are Comprehensive Ordinance List, Planning, and Zoning Maps:
+
+- The full [Comprehensive Ordinance List](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_ordtable/0-0-0-2) was downloaded as an auxiliary table. It contains no ordinary section markers; its table rows aren't provisions and don't enter the section count.
+- The [Planning Code Article 1.7 Compliance](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-44218) download contains 41 paired section destinations. The rest of Planning isn't represented by that file, so these destinations don't enter the full-collection count.
+- Zoning Maps is an official pointer with a [separate spatial inventory](ZONING-MAP.md), not a code-text export.
+
+The auxiliary and bounded Planning source files are retained locally with receipts, outside Git.
 
 Fourteen numbered headings disagree with their anchor labels in the raw export. For example, the Police Code [destination 4427](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_police/0-0-0-4427) prints `1047.17`; the numeric heading anchor and [article index](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_police/0-0-0-4326) say `1074.17`. Looking up either label points to the same record and shows the difference. The repository doesn't pick a replacement number. Health's numbered `level-Section` elements are included; its distinct `level-SubSection` elements aren't part of this denominator.
 
@@ -57,7 +63,7 @@ python3 tools/capture_exports.py replay --output /tmp/sf-current-export.json
 python3 tools/capture_exports.py verify
 ```
 
-The `adopt` command keeps the exact bytes and a receipt under the Git-ignored `.source-captures/` directory. The receipt records the official source URL, edition, observation date, selection scope, byte count, marker count, and SHA-256. Use `--selection bounded_chapter` and the exact chapter URL for a partial download. It stays local and never counts as a complete collection. Replay uses the most recently observed whole collection per root. If two different whole exports have the same date, it stops rather than choosing one. After you adopt all exports represented in the repository, the `verify` command compares your replay to the committed structural data.
+The `adopt` command keeps the exact bytes and a receipt under the Git-ignored `.source-captures/` directory. The receipt records the official source URL, edition, observation date, selection scope, byte count, marker count, and SHA-256. Use `--selection bounded_chapter` and the exact chapter URL for a partial download. Use `--selection auxiliary_export` for the full Ordinance List table or Zoning Maps pointer if it has zero ordinary section markers. Neither selection enters the full code-section count. Replay uses the most recently observed whole collection per root. If two different whole exports have the same date, it stops rather than choosing one. After you adopt all exports represented in the repository, the `verify` command compares your replay to the committed structural data.
 
 The importer rejects incomplete HTML, duplicate destinations, a mismatch between marker and destination sets, and a count that differs from the receipt.
 

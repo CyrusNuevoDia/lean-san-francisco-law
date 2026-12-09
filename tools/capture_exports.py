@@ -14,13 +14,13 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from current_export import MAX_BYTES, OUTPUT, ROOT, SHA, canonical_date, capture, index_state, read_html
+from current_export import AUXILIARY, MAX_BYTES, OUTPUT, ROOT, SHA, canonical_date, capture, index_state, read_html
 
 IGNORE = ".source-captures"
 CAPTURE = Path(IGNORE) / "publisher"
 FIELDS = {"edition","observedAt","collection","sourceUrl","selection","rawFile",
           "sectionMarkerCount","bytes","sha256"}
-SELECTIONS = {"entire_collection","bounded_chapter"}
+SELECTIONS = {"entire_collection","bounded_chapter","auxiliary_export"}
 
 
 def git(root: Path, *args: str):
@@ -61,8 +61,11 @@ def validate_receipt(info: dict) -> None:
         raise ValueError("missing or invalid publisher capture receipt fields")
     shelf(info["edition"])
     group = info["collection"]
-    if info["selection"] == "entire_collection":
-        valid_source = info["sourceUrl"] == known[group]
+    if info["selection"] == "auxiliary_export":
+        valid_source = (group in AUXILIARY and info["sourceUrl"] == known[group] and
+                        info["sectionMarkerCount"] == 0)
+    elif info["selection"] == "entire_collection":
+        valid_source = group not in AUXILIARY and info["sourceUrl"] == known[group]
     else:
         folder = known[group].rsplit("/",1)[0]
         valid_source = (info["sourceUrl"] != known[group] and
@@ -148,7 +151,7 @@ def replay(root: Path, edition: str) -> dict:
         elif info["observedAt"] == selected[group]["observedAt"]:
             raise ValueError(f"two different same-day whole-collection sources; resolve before replay: {group}")
     if not selected:
-        raise ValueError("no verified whole-collection captures; chapter files do not count as entire")
+        raise ValueError("no verified whole-collection captures; chapter files do not count as entire, nor do auxiliary exports")
     exports = [
         {"collection":x["collection"],"input":x["rawFile"],"selection":x["selection"],
          "expectedSectionMarkers":x["sectionMarkerCount"]} for _, x in sorted(selected.items())

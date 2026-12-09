@@ -46,6 +46,21 @@ class LocalCaptureWorkflowTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"do not count as entire"):
             replay(self.root,"2026 S-97")
 
+    def test_auxiliary_ordinance_list_stays_out_of_whole_code_replay(self):
+        adopt(self.root, **self.kw)
+        item = self.root/"ordinances.html"
+        item.write_text('<html><head><link href="https://export.amlegal.com/media/f/sf_ordtable.CSS">'
+            '</head><body><table><tr><td>Table metadata</td></tr></table></body></html>')
+        args = dict(self.kw,file=item,group="sf_ordtable",selection="auxiliary_export",expected=0,
+            source="https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_ordtable/0-0-0-2")
+        adopt(self.root, **args)
+        _, receipts = read_receipts(self.root,"2026 S-97")
+        self.assertEqual(len(receipts),2)
+        self.assertEqual([x["collection"] for x in replay(self.root,"2026 S-97")["exports"]], ["sf_elections"])
+        args["selection"] = "entire_collection"
+        with self.assertRaisesRegex(ValueError,"official"):
+            adopt(self.root, **args)
+
     def test_guard_rejects_unignored_or_tracked_source_paths(self):
         (self.root/".gitignore").write_text("")
         with self.assertRaisesRegex(ValueError,"not ignored"):
