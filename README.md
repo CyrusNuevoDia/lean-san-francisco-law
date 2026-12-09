@@ -2,13 +2,17 @@
 
 This is an independent research project, not an official City publication or legal advice.
 
-If you see a law cited by number, you need to know which document that number points to. You also need to know whether the rule applied on the date you care about.
+An election digest of 301 words can meet San Francisco's word limit if the committee determines a longer digest is required. That exception does not excuse sending the digest 84 days before the election. Run `lake exe sf-law case digest 301 84 required` to see both results.
+
+The project distinguishes three steps. The index locates the section. The body compiler turns its downloaded text and clause structure into Lean values on your computer. A separate executable rule models what selected clauses do with specific facts. See [compile the law](docs/COMPILE-LAW.md) for the source and commands.
+
+If you see a law cited by number, you also need to know which document that number points to and whether the rule applied on the date you care about.
 
 Take Board file `250975`. The publisher's overview calls it Ordinance `235-25`. The signed Housing Code ordinance and the Board register both say `232-25`. Ordinance `235-25` exists, but it belongs to file `251080`. Checking that an ordinance number exists would miss the error. Checking the number and file together finds it.
 
 There's a second distinction. The Board lists December 22, 2025, as the effective date for `232-25`. The signed ordinance says its changes become operative on January 1, 2026. You can't use one date in place of the other. [See the source trail](SOURCES.md#housing-overview-mismatch) and [read the signed date clause](https://sfbos.archive.sf.gov/sites/default/files/o0232-25.pdf#page=18).
 
-This repository records those links and dates, then uses Lean 4 to check that selected claims follow from the recorded evidence. It doesn't tell you what the law means or which rules apply to you.
+The audit records links and dates, then uses Lean 4 to check that selected claims follow from the recorded evidence. The body compiler and executable examples use the same source locations without treating them as legal advice.
 
 ## Try the example
 
@@ -50,17 +54,17 @@ The historical Charter prints section 16.108 twice, with different operative win
 
 Use the [reusable publisher capture prompt](prompts/capture-sf-publisher-exports.md) for the browser steps. The publisher's Download panel prepares files in the background. Wait for the completed download and retain the original HTML locally.
 
-Run `python3 tools/capture_exports.py sources` to see the official links and `python3 tools/capture_exports.py guard` to check that raw paths stay ignored by Git. The [capture and replay guide](docs/CURRENT-EXPORT.md) shows how to adopt a local HTML file and reproduce the checked-in index. The script never contacts the publisher.
+Run `python3 tools/capture_exports.py sources` to see the official links and `python3 tools/capture_exports.py guard` to check that raw paths stay ignored by Git. The [capture and replay guide](docs/CURRENT-EXPORT.md) shows how to adopt a local HTML file and reproduce the checked-in index. The script never contacts the publisher. To compile the body text into local Lean terms, run `python3 tools/compile_law.py check --include-planning-article-1-7` after adopting the pinned downloads.
 
 ## What Lean checks
 
 The tools extract identifiers and locations from published sources. The generated Lean data holds each historical heading beside the candidate references to that heading. Lean checks that heading records fall inside the right source range, that target identifiers agree, and that a match to a base section isn't counted as an exact subsection match.
 
-Lean checks those statements about the data. It doesn't check that a parser found every rule or that an interpretation is correct. For the verification commands, source boundaries, and update steps, see [coverage and reproduction](docs/PROVISIONS.md) and [contributor instructions](AGENTS.md).
+Lean checks those statements about the data. It also type-checks the locally generated section bodies and proves properties of the selected executable rules. It doesn't check that a parser found every rule or that an interpretation is correct. For the verification commands, source boundaries, and update steps, see [coverage and reproduction](docs/PROVISIONS.md) and [contributor instructions](AGENTS.md).
 
 ## What the repository doesn't contain
 
-The City links to [American Legal Publishing's official edition](https://codelibrary.amlegal.com/codes/san_francisco/latest/overview). The repository keeps structural data from the publisher's Download control, not the exported legal text. The Charter, code volumes, amendment tables, and maps play different roles. Use [current sources and remaining gaps](docs/CURRENT-SOURCES.md) to find the right one.
+The City links to [American Legal Publishing's official edition](https://codelibrary.amlegal.com/codes/san_francisco/latest/overview). Git keeps structural data from the publisher's Download control, not the exported legal text or the compiled full-text terms. Both stay in your ignored local capture area. The Charter, code volumes, amendment tables, and maps play different roles. Use [current sources and remaining gaps](docs/CURRENT-SOURCES.md) to find the right one.
 
 Use the repository to find the record and check its dates. For an official or legal purpose, verify the text and the correct edition against the original source. See [provenance and rights](NOTICE.md).
 

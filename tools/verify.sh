@@ -34,6 +34,10 @@ test "$(.lake/build/bin/sf-law case bag 24)" = 'fails modeled condition'
 test "$(.lake/build/bin/sf-law case cat 72 no-box)" = 'meets modeled condition'
 test "$(.lake/build/bin/sf-law case cat 73 no-box)" = 'fails modeled condition'
 test "$(.lake/build/bin/sf-law case cat absent box)" = 'meets modeled condition'
+test "$(.lake/build/bin/sf-law case digest 300 85 not-required)" = 'Length: meets; transmission: meets.'
+test "$(.lake/build/bin/sf-law case digest 301 84 required)" = 'Length: meets; transmission: fails.'
+test "$(.lake/build/bin/sf-law case digest 301 85 unknown)" = 'Length: unresolved; transmission: meets.'
+if .lake/build/bin/sf-law case digest 301 85 guessed >/dev/null 2>&1; then exit 1; else test "$?" -eq 64; fi
 python3 tools/current_export.py lookup sf_elections 515 | grep -F '/sf_elections/0-0-0-202' >/dev/null
 python3 tools/current_export.py lookup sf_admin 67.7 | grep -F '/sf_admin/0-0-0-19548' >/dev/null
 python3 tools/current_export.py lookup sf_port 5.1 | grep -F '/sf_port/0-0-0-177' >/dev/null

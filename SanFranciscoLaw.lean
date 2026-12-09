@@ -2,3 +2,6 @@ import SanFranciscoLaw.Proofs
 import SanFranciscoLaw.CoverageProofs
 import SanFranciscoLaw.HistoricalIndex
 import SanFranciscoLaw.CurrentExportFacts
+
+import SanFranciscoLaw.LawBody
+import SanFranciscoLaw.DigestRule

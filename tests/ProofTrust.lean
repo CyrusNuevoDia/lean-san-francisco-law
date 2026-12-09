@@ -31,3 +31,11 @@ open SanFranciscoLaw
 #print axioms housingSpecificHeadlineIncludesLastSelectedEffectiveDate
 #print axioms housingDayBeforeCeilingChangeDoesNotCountIt
 #print axioms housingOnCeilingChangeCountsIt
+
+#print axioms digestNoExceptionLengthExactly
+#print axioms digestTransmissionExactly
+#print axioms digestExactBoundariesMeet
+#print axioms digestBothFailWithoutException
+#print axioms digestExceptionNeverExcusesLateness
+#print axioms digestUnknownDoesNotBecomePermission
+#print axioms digestOutsideScopeNotJudged

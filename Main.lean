@@ -9,12 +9,26 @@ def usage : String :=
   "sf-law examples\n" ++
   "sf-law case agenda <accessible-physical-hours|absent> <website-hours|absent>\n" ++
   "sf-law case bag <cents-per-bag>\n" ++
-  "sf-law case cat <leash-inches|absent> <box|no-box>"
+  "sf-law case cat <leash-inches|absent> <box|no-box>\n" ++
+  "sf-law case digest <body-words> <days-ahead|unknown> <required|not-required|unknown>"
 
 def conditionText : Condition → String
   | .meets => "meets modeled condition"
   | .fails => "fails modeled condition"
   | .outsideScope => "outside modeled conditions"
+
+def digestText : DigestAssessment → String
+  | .meets => "meets"
+  | .fails => "fails"
+  | .unresolved => "unresolved"
+  | .outsideScope => "outside scope"
+
+def optionalBool (s : String) : Option (Option Bool) :=
+  match s with
+  | "required" => some (some true)
+  | "not-required" => some (some false)
+  | "unknown" => some none
+  | _ => none
 
 def printOrdinance (o : Ordinance) : IO Unit := do
   IO.println s!"{o.number}  Board file {o.file}  Effective field: {o.effectiveAsListed}"
@@ -121,5 +135,12 @@ def main : List String → IO UInt32
       | some length, "box" => printCase (parkCatRestraint true length true)
       | some length, "no-box" => printCase (parkCatRestraint true length false)
       | _, _ => badInput
+  | ["case", "digest", words, days, extension] =>
+      match words.toNat?, (if days == "unknown" then some none else days.toNat?.map some), optionalBool extension with
+      | some w, some d, some e => do
+        let r := ballotDigestConditions true w e d
+        IO.println s!"Length: {digestText r.length}; transmission: {digestText r.transmission}."
+        return 0
+      | _, _, _ => badInput
   | [] | ["--help"] => do IO.println usage; return 0
   | _ => badInput
