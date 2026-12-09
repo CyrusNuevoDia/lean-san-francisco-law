@@ -11,7 +11,17 @@ python3 tools/current_export.py lookup sf_elections 515
 
 The lookup points to [Municipal Elections Code section 515](https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_elections/0-0-0-202). It uses the section's published destination and keeps the position where that destination appears in the exported file. A search can also take a destination identifier such as `rid-0-0-0-202`.
 
-The committed snapshot covers the Municipal Elections Code, one of the publisher's 19 root collections. The remaining 18 aren't included. The Elections export contains 103 section destinations: 80 numbered headings without a deletion marker, seven numbered headings with a deletion marker, and 16 annual amendment tables. These are different kinds of evidence. A numbered heading by itself doesn't establish that a rule applies, and an amendment table isn't a numbered provision. A missing lookup doesn't prove an item is absent from the law.
+The committed snapshot covers five of the publisher's 19 root collections. It records 960 section destinations and 884 numbered heading identifiers.
+
+| Collection | Section destinations | Numbered headings |
+| --- | ---: | ---: |
+| Campaign and Governmental Conduct | 281 | 258 |
+| Municipal Elections | 103 | 87 |
+| Environment | 303 | 287 |
+| Park | 180 | 164 |
+| Port | 93 | 88 |
+
+The Elections export contains 103 section destinations: 80 numbered headings without a deletion marker, seven numbered headings with a deletion marker, and 16 annual amendment tables. These are different kinds of evidence. A numbered heading by itself doesn't establish that a rule applies, and an amendment table isn't a numbered provision. A missing lookup doesn't prove an item is absent from the law.
 
 ## Recreate the structural data
 

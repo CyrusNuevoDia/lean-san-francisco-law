@@ -1,0 +1,80 @@
+{
+  "evidenceSha256": {
+    "cz": "0c07187ea6d064441225b3cba26a7b1e8bc702fcf332b457dae8e26892ba68a6",
+    "ht": "2961b3c647b1ee9d8f68637d205d6e3bf1b8dfc0d27e799d080f98b611ee3691",
+    "official-map": "130e00885980b39485046a7570f3f308c7e15e545ff455a56dd237fbeea22bf5",
+    "official-map-config": "89ce5f61be240090c75d45d1305f56094bf1664798f923eb9b62f22bb4d940a1",
+    "pd-10": "13862f084a72fbe80d353527118c5ce361f7edde5713476ca2e774a04952b03a",
+    "pd-11": "b0beaf5a3dbe82ae841ac88bdc3b1174d7e4dec57454b6539e556e58eaadc600",
+    "sheet-index": "d086d346fbb21cce7fd033131dbc339e86fd2416ddc29c726c6708825c13f382",
+    "ss-base": "a801e3865bd6b93fa0f4735ca65ca39157d0351f446ccecbb37ba7501a2e8faf",
+    "ss-scenic": "8a5c7f0a249309a0a490436246d7e4c75abc97488ad2da0c6e85a517ac13cdd2",
+    "su": "4a382fe86b044cd2efa351578da1ff7bfe949e523ffb9e4311f1ee1d78e7a73c",
+    "webmap": "17938384b15430ff307c4ca64fc815eab94c92b251e24a271734bf262f86ef19",
+    "webmap-data": "5e5f6d4dbcc33916f045a348e0403e19e00478d5679dfe00ea983176272164d9",
+    "zn": "86ccf9f5ffc723f25836d856fce4d36f806eb5841b8cf7a7b20dad3f731d9289"
+  },
+  "headingEdition": "2026 S-97",
+  "layers": [
+    {
+      "category": "use",
+      "featureCount": 10617,
+      "key": "zn",
+      "layerUrl": "https://sfplanninggis.org/arcgiswa/rest/services/PlanningData/MapServer/3"
+    },
+    {
+      "category": "height-bulk",
+      "featureCount": 5292,
+      "key": "ht",
+      "layerUrl": "https://sfplanninggis.org/arcgiswa/rest/services/PlanningData/MapServer/5"
+    },
+    {
+      "category": "special-use",
+      "featureCount": 145,
+      "key": "su",
+      "layerUrl": "https://sfplanninggis.org/arcgiswa/rest/services/PlanningData/MapServer/4"
+    },
+    {
+      "category": "coastal-zone",
+      "featureCount": 3,
+      "key": "cz",
+      "layerUrl": "https://services.arcgis.com/Zs2aNLFN00jrS4gG/arcgis/rest/services/coastal_zone/FeatureServer/83"
+    },
+    {
+      "category": "special-sign",
+      "featureCount": 13,
+      "key": "ss-base",
+      "layerUrl": "https://sfplanninggis.org/arcgiswa/rest/services/PlanningData/MapServer/1"
+    },
+    {
+      "category": "special-sign",
+      "featureCount": 12,
+      "key": "ss-scenic",
+      "layerUrl": "https://sfplanninggis.org/arcgiswa/rest/services/PlanningData/MapServer/2"
+    },
+    {
+      "category": "preservation",
+      "featureCount": 16,
+      "key": "pd-10",
+      "layerUrl": "https://sfplanninggis.org/arcgiswa/rest/services/PlanningData/MapServer/17"
+    },
+    {
+      "category": "preservation",
+      "featureCount": 7,
+      "key": "pd-11",
+      "layerUrl": "https://sfplanninggis.org/arcgiswa/rest/services/PlanningData/MapServer/16"
+    },
+    {
+      "category": "sheet-index",
+      "featureCount": 14,
+      "key": "sheet-index",
+      "layerUrl": "https://services.arcgis.com/Zs2aNLFN00jrS4gG/arcgis/rest/services/Zoning_Maps_City_Sections/FeatureServer/14"
+    }
+  ],
+  "mapItem": "bb8b1eed65784b909c2867c11c32f15c",
+  "observedAt": "2026-12-09",
+  "officialExperience": "https://experience.arcgis.com/experience/573d02b43b7b46e381df04b7f225da95",
+  "publisherPointer": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_zoningmaps/0-0-0-339",
+  "schemaVersion": 1,
+  "scope": "public zoning map layer inventory, not provision text or parcel determinations"
+}

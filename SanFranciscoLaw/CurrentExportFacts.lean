@@ -4,19 +4,27 @@ import SanFranciscoLaw.CurrentExportModel
 namespace SanFranciscoLaw
 
 def currentExportSummaries : List CurrentExportSummary := [
-  ⟨"sf_elections", 103, 87, 7, 0, 16, 0⟩
+  ⟨"sf_campaign", 281, 258, 35, 0, 13, 0⟩,
+  ⟨"sf_elections", 103, 87, 7, 0, 16, 0⟩,
+  ⟨"sf_environment", 303, 287, 10, 0, 16, 0⟩,
+  ⟨"sf_park", 180, 164, 7, 0, 15, 0⟩,
+  ⟨"sf_port", 93, 88, 13, 0, 0, 0⟩
 ]
 
 def currentExportWitnesses : List CurrentExportWitness := [
+  ⟨"sf_campaign", 111, some "1.110", "unmarked"⟩,
   ⟨"sf_elections", 202, some "515", "unmarked"⟩,
-  ⟨"sf_elections", 288, some "586", "deleted_as_marked"⟩
+  ⟨"sf_elections", 288, some "586", "deleted_as_marked"⟩,
+  ⟨"sf_environment", 2807, some "1703.5", "unmarked"⟩,
+  ⟨"sf_park", 270, some "5.03", "unmarked"⟩,
+  ⟨"sf_port", 177, some "5.1", "unmarked"⟩
 ]
 
 theorem currentExportCountsBounded :
     currentExportSummaries.all currentExportSummaryOk = true := by decide
 
 theorem currentExportHeadingTotal :
-    currentRows currentExportSummaries = 103 := by decide
+    currentRows currentExportSummaries = 960 := by decide
 
 theorem currentExportElections515HasItsDocumentAnchor :
     currentHasWitness currentExportWitnesses "sf_elections" 202 (some "515") "unmarked" = true := by decide
@@ -26,5 +34,17 @@ theorem currentExportDeletedElections586RetainsItsMarker :
 
 theorem currentExportDeletedElections586DoesNotBecomeUnmarked :
     currentHasWitness currentExportWitnesses "sf_elections" 288 (some "586") "unmarked" = false := by decide
+
+theorem currentExportPortTrafficAnchor :
+    currentHasWitness currentExportWitnesses "sf_port" 177 (some "5.1") "unmarked" = true := by decide
+
+theorem currentExportParkAnimalRestraintAnchor :
+    currentHasWitness currentExportWitnesses "sf_park" 270 (some "5.03") "unmarked" = true := by decide
+
+theorem currentExportEnvironmentBagChargeAnchor :
+    currentHasWitness currentExportWitnesses "sf_environment" 2807 (some "1703.5") "unmarked" = true := by decide
+
+theorem currentExportCampaignPublicAccessAnchor :
+    currentHasWitness currentExportWitnesses "sf_campaign" 111 (some "1.110") "unmarked" = true := by decide
 
 end SanFranciscoLaw

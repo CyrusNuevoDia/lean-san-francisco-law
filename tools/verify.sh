@@ -11,6 +11,7 @@ python3 tools/coverage_cases.py check
 python3 tools/historical_lean.py check
 python3 tools/current_export.py check
 python3 tools/current_export_lean.py check
+python3 tools/zoning_map.py check
 python3 -m unittest discover -s tests
 lake build
 trust=$(lake env lean tests/ProofTrust.lean)
@@ -34,6 +35,10 @@ test "$(.lake/build/bin/sf-law case cat 72 no-box)" = 'meets modeled condition'
 test "$(.lake/build/bin/sf-law case cat 73 no-box)" = 'fails modeled condition'
 test "$(.lake/build/bin/sf-law case cat absent box)" = 'meets modeled condition'
 python3 tools/current_export.py lookup sf_elections 515 | grep -F '/sf_elections/0-0-0-202' >/dev/null
+python3 tools/current_export.py lookup sf_port 5.1 | grep -F '/sf_port/0-0-0-177' >/dev/null
+python3 tools/current_export.py lookup sf_park 5.03 | grep -F '/sf_park/0-0-0-270' >/dev/null
+python3 tools/current_export.py lookup sf_environment 1703.5 | grep -F '/sf_environment/0-0-0-2807' >/dev/null
+python3 tools/current_export.py lookup sf_campaign 1.110 | grep -F '/sf_campaign/0-0-0-111' >/dev/null
 if python3 tools/current_export.py lookup sf_elections 999999; then exit 1; else test "$?" -eq 2; fi
 python3 tools/recent.py lookup sf_planning 206.10 | grep -F '#page=11' >/dev/null
 python3 tools/recent.py lookup sf_business 8 | grep -F '#page=463' >/dev/null

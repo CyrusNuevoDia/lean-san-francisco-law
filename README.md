@@ -1,5 +1,7 @@
 # Lean San Francisco Law
 
+This is an independent research project, not an official City publication or legal advice.
+
 If you see a law cited by number, you need to know which document that number points to. You also need to know whether the rule applied on the date you care about.
 
 Take Board file `250975`. The publisher's overview calls it Ordinance `235-25`. The signed Housing Code ordinance and the Board register both say `232-25`. Ordinance `235-25` exists, but it belongs to file `251080`. Checking that an ordinance number exists would miss the error. Checking the number and file together finds it.
@@ -29,7 +31,8 @@ The first command returns ordinance `0232-25` for file `250975`. The second poin
 | [Board ordinance registers](SOURCES.md#historical-board-archives) | 7,823 records from 1999 through 2026. The audit checks identifier pairs against all 251 signed PDFs in the archived 2026 register. |
 | [Signed 2025 enactments](docs/CURRENT-SOURCES.md) | 152 printed heading locators from Housing and Family Zoning amendments, plus six Building Inspection code adoption records that point to outside attachments. |
 | [Publisher's 2026 S-97 catalogue](docs/EDITIONS.md) | 657 navigation records across 19 collections and 30 edition notices across 26 title pages. |
-| [Current publisher export](docs/CURRENT-EXPORT.md) | 103 section destinations from the Municipal Elections Code (one of 19 collections), captured with the official Download control. |
+| [Zoning Maps source inventory](docs/ZONING-MAP.md) | The six map categories, their eight linked spatial layers, and the code sheet index. |
+| [Current publisher export](docs/CURRENT-EXPORT.md) | 960 section destinations from five of 19 collections, captured with the official Download control: Campaign and Governmental Conduct, Elections, Environment, Park, and Port. |
 
 For an older version of a rule, look up its group and section number. To see what pointed to that rule in the 2014 export, use `where-used`:
 
