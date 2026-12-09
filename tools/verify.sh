@@ -2,6 +2,7 @@
 set -eu
 cd "$(dirname "$0")/.."
 python3 tools/catalog.py check
+python3 tools/history.py check
 python3 -m unittest discover -s tests
 lake build
 trust=$(lake env lean tests/ProofTrust.lean)

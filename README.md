@@ -9,7 +9,8 @@ A reproducible audit of San Francisco's published municipal-law navigation and t
 | Layer | Captured scope | Coverage |
 | --- | --- | ---: |
 | Published code navigation | Every distinct entry in the designated publisher's **2026 S-97 overview tree**, as observed on 2026-12-09 UTC | **19** top-level collections, **657** rows including roots and auxiliary rows |
-| Enacted ordinances | All visible rows on the Board's [2025 archive](https://sfbos.archive.sf.gov/ordinances-2025) and [2026 register](https://www.sf.gov/ordinances-2026) at capture | **263** in 2025 + **251** in 2026 |
+| Enacted ordinance rows in Lean | All visible rows on the Board's [2025 archive](https://sfbos.archive.sf.gov/ordinances-2025) and [2026 register](https://www.sf.gov/ordinances-2026) at capture | **263** in 2025 + **251** in 2026 |
+| Older Board archives | All 26 annual public indexes, **1999–2024**, extracted and checked separately | **7,309** older rows; **7,823** Board rows in all |
 | Pinpoint references | Manually reviewed provision locators inside the catalogue | **5** provision records, **1** explicit provision-to-provision edge |
 | Formal rule cases | Isolated regular-meeting posting, ordinary checkout-bag charge, and domestic-cat restraint conditions | **3** rule models, with boundary and out-of-scope examples |
 | Cross-source reconciliation | Individually selected publisher file/number claims joined against the Board data | **3** pairs: **2** match, **1** wrong-but-existing ordinance number |
@@ -27,6 +28,7 @@ lake exe sf-law lookup 250975
 lake exe sf-law lookup sf_environment:1703.5
 lake exe sf-law lookup sf_environment:999999   # not indexed; exit 2
 lake exe sf-law examples
+python3 tools/history.py lookup 0170-10      # two historical rows share this printed label
 lake exe sf-law case agenda 80 71              # fails: website under 72h
 lake exe sf-law case bag 25                    # meets the in-scope price threshold
 lake exe sf-law case cat 73 no-box             # fails: leash exceeds 72 inches
@@ -47,11 +49,13 @@ python3 tools/catalog.py capture-ordinances 2026 /tmp/sf-ordinances-2026.html \
 python3 tools/catalog.py diff data/snapshots/ordinances-2026.json /tmp/sf-ordinances-2026-now.json
 ```
 
+The historical lookup reports original records, not corrected guesses. For the 26 older pages and reproducible replay, see [Historical Board archives](SOURCES.md#historical-board-archives).
+
 The 2025 adapter takes the [Board archive HTML](https://sfbos.archive.sf.gov/ordinances-2025). Both paths read visible records, not embedded state. They retain compound effective date labels and related PDF links. Capture into a temporary file first; the diff shows changes by enactment ID and ignores snapshot ordering and capture time. The publisher overview is a checked-in normalized observation, not a live scraper; [update instructions](SOURCES.md#updating-the-overview).
 
 ## How the evidence fits
 
-- `data/snapshots/` is the auditable baseline. `data/sections.json` adds pinpoint source records, an explicit edge and hand-audited publication claims.
+- `data/archive/` is the separate, hash-checked historical series (not embedded in Lean). `data/snapshots/` is the Lean audit baseline. `data/sections.json` adds pinpoint source records, an explicit edge and hand-audited publication claims.
 - `tools/catalog.py` validates scopes, IDs, dates, references and joins before generating `SanFranciscoLaw/Generated.lean`. Tests inject duplicate data and unresolved references.
 - `SanFranciscoLaw/Proofs.lean` checks facts in Lean's kernel and proves the rule thresholds for all natural inputs in the modeled domains. `tests/ProofTrust.lean` prints the proofs' dependencies.
 - [GOAL.md](GOAL.md) is the cold verifier. [SOURCES.md](SOURCES.md) specifies source scope, proof assumptions and primary links. [NOTICE.md](NOTICE.md) separates provenance and rights.

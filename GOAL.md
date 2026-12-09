@@ -10,6 +10,6 @@ Evaluate this as a skeptical reader of a clean Git export:
 4. **Proof usefulness.** Follow two independent rule citations to their primary text, read assumptions and omissions, and run boundary cases on both sides of their thresholds. The verdict flips as predicted. A matching record does not establish legal interpretation.
 5. **Trust.** Check sources and rights: no bulk proprietary corpus, silent external calls, credentials or full-law claims. Re-run after fixes rather than weakening a broken gate.
 
-**Verdict:** report pass/fail per gate with counts. Pass only if all required gates pass. Stretch: separate Board enactments from codifier coverage, verify a genuine mismatch and provide a reproducible diff.
+**Verdict:** report pass/fail per gate with counts. Pass only if all required gates pass. Stretch: separate Board enactments from codifier coverage, verify a genuine mismatch and provide a reproducible diff. Historical registers, if included, must replay from the published annual-source pages, preserve ambiguous labels, and not be counted as Lean-checked data.
 
 **Ambition:** lift a source-linked example into auditably generated datasets and leave an update path. Work from raw public publications, validate against independent official records and let the Lean kernel and adversarial tests judge the result.

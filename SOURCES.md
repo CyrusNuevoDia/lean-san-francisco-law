@@ -38,6 +38,37 @@ Both Board pages fetched directly over HTTPS as public HTML on Jarvis. Raw respo
 
 The dataset does not assert there were no later enactments in 2026 or that effective dates equal operative dates. Resolutions, motions, agenda items, ordinances outside these pages, full text, and propagation between portals are out of scope. A reported effective-date label that cannot be normalized to one date is kept, not guessed.
 
+## Historical Board archives
+
+The City's [historical landing page](https://sfbos.archive.sf.gov/ordinances) links annual registers for 1999–2026. The historical extension captures **every displayed ordinance row in the annual tables for 1999–2024**: 7,309 rows and 7,308 distinct printed ordinance labels. The two recent indexes add 514 rows, for **7,823 Board rows with provenance in total**. Only the 2025 and 2026 rows are embedded in the generated Lean audit. History is a separate offline Python-checked searchable series, not a claim about dates or codes in force.
+
+The oldest captured row is `0001-99`, file `982047`, in the [1999 archive](https://sfbos.archive.sf.gov/ordinances-1999); the last 2024 row is `0306-24`, file `241117`, in the [2024 archive](https://sfbos.archive.sf.gov/ordinances-2024). The manifest records per-year source URLs, raw response hashes, search coverage and anomalies. Row counts are not raw hyperlink counts: one visible record may have supplementary links, and page furniture is not a legislative row.
+
+Two older rows have a printed year or number that disagrees with their source links:
+
+- The [2009 archive](https://sfbos.archive.sf.gov/ordinances-2009) labels Board file `090706` **0170-10**, but points to [o0170-09.pdf](https://sfbos.archive.sf.gov/ftp/uploadedfiles/bdsupvrs/ordinances09/o0170-09.pdf). Its certification records final passage in July 2009. The 2010 table also lists **0170-10** for a different file. A lookup returns both records rather than picking a winner.
+- The [2011 archive](https://sfbos.archive.sf.gov/ordinances-2011) labels Board file `101445` **0013-44**, but points to [o0013-11.pdf](https://sfbos.archive.sf.gov/ftp/uploadedfiles/bdsupvrs/ordinances11/o0013-11.pdf), and the [Board's January 11, 2011 minutes](https://sfbos.org/ftp/meetingarchive/full_board/ftp/uploadedfiles/bdsupvrs/bosagendas/minutes/2011/m011111.pdf#page=2) identify it as **13-11**.
+
+These are visible publication-label discrepancies. Raw printed numbers and exact link targets stay in the dataset, and the checks do not “fix” or reject the source. Five nonstandard printed file labels and 3,563 absent effective-date labels are likewise retained. No count is a statement about how many ordinances the City's full historical legislative records contain or whether they apply today.
+
+### Historical capture replay
+
+The verifier is offline and requires only the committed JSONL and manifest. Raw HTML can be independently reacquired if each City page is available. Capture to a separate directory first:
+
+```sh
+mkdir -p /tmp/sf-board-html
+curl --fail --location https://sfbos.archive.sf.gov/ordinances -o /tmp/sf-board-html/directory.html
+for year in $(seq 1999 2024); do
+  curl --fail --location "https://sfbos.archive.sf.gov/ordinances-$year" -o "/tmp/sf-board-html/$year.html" || exit
+  sleep 0.2
+done
+python3 tools/history.py capture /tmp/sf-board-html --observed-at "$(date -u +%F)" --output /tmp/sf-board-replay
+python3 tools/history.py check
+python3 tools/history.py lookup 0170-10
+```
+
+Where the original inputs and observation date are unchanged, replay is byte-identical. Later source-page changes may alter hashes and records. Older document links are retained as published, including any legacy HTTP links; do not infer that every linked PDF is still available.
+
 ## Housing overview mismatch
 
 Observed in the publisher's general overview, not in an operative provision:
