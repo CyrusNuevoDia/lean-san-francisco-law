@@ -1,0 +1,10 @@
+name = "lean-san-francisco-law"
+version = "0.1.0"
+defaultTargets = ["SanFranciscoLaw", "sf-law"]
+
+[[lean_lib]]
+name = "SanFranciscoLaw"
+
+[[lean_exe]]
+name = "sf-law"
+root = "Main"

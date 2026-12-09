@@ -1,0 +1,64 @@
+{
+  "sections": [
+    {
+      "id": "sf_admin:67.7",
+      "container": "sf_admin:chapter:67",
+      "citation": "Administrative Code § 67.7(a), (c), Sunshine Ordinance",
+      "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_admin/0-0-0-19548"
+    },
+    {
+      "id": "sf_environment:1703.5",
+      "container": "sf_environment:chapter:17",
+      "citation": "Environment Code § 1703.5(a), (c), (d), (e)",
+      "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_environment/0-0-0-2807"
+    },
+    {
+      "id": "sf_environment:1705",
+      "container": "sf_environment:chapter:17",
+      "citation": "Environment Code § 1705, referenced enforcement provision",
+      "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_environment/0-0-0-2826"
+    },
+    {
+      "id": "sf_park:5.03",
+      "container": "sf_park:article:5",
+      "citation": "Park Code § 5.03, domestic cats",
+      "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_park/0-0-0-270"
+    },
+    {
+      "id": "sf_building:housing:101",
+      "container": "sf_building:edition:housing-2025",
+      "citation": "Housing Code § 101; codifier identifies Ordinance 232-25",
+      "url": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-53526"
+    }
+  ],
+  "references": [
+    {
+      "from": "sf_environment:1703.5",
+      "to": "sf_environment:1705",
+      "locator": "§ 1703.5(e), penalties"
+    }
+  ],
+  "publisherClaims": [
+    {
+      "id": "housing-2025-overview",
+      "file": "250975",
+      "publishedNumber": "0235-25",
+      "source": "https://codelibrary.amlegal.com/codes/san_francisco/latest/overview",
+      "locator": "Housing Code current-through label; observed 2026-12-09"
+    },
+    {
+      "id": "housing-2025-amendment-table",
+      "file": "250975",
+      "publishedNumber": "0232-25",
+      "source": "https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_building/0-0-0-55048",
+      "locator": "Building Inspection Commission Codes table, File 250975"
+    },
+    {
+      "id": "municipal-2026-overview",
+      "file": "261014",
+      "publishedNumber": "0227-26",
+      "source": "https://codelibrary.amlegal.com/codes/san_francisco/latest/overview",
+      "locator": "General Municipal Code current-through label; observed 2026-12-09"
+    }
+  ]
+}

@@ -1,0 +1,2529 @@
+{
+  "source": {
+    "kind": "board-of-supervisors-enacted-ordinances-index",
+    "url": "https://www.sf.gov/ordinances-2026",
+    "year": 2026,
+    "observedAt": "2026-12-09",
+    "htmlSha256": "a2b48bdb2416bb2b5721ddd3f2c0438a1c1d49d05e4e546188fcc3044ee9dd68",
+    "capture": "visible metadata and ordinance PDF hrefs; not ordinance text"
+  },
+  "entries": [
+    {
+      "position": 1,
+      "enactment": "0001-26",
+      "enactmentAsListed": "0001-26",
+      "file": "250385",
+      "effectiveDate": "2026-02-08",
+      "effectiveAsListed": "2/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0001-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 2,
+      "enactment": "0002-26",
+      "enactmentAsListed": "0002-26",
+      "file": "250440",
+      "effectiveDate": "2026-02-08",
+      "effectiveAsListed": "2/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0002-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 3,
+      "enactment": "0003-26",
+      "enactmentAsListed": "0003-26",
+      "file": "250926",
+      "effectiveDate": "2026-02-08",
+      "effectiveAsListed": "2/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0003-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 4,
+      "enactment": "0004-26",
+      "enactmentAsListed": "0004-26",
+      "file": "250719",
+      "effectiveDate": "2026-02-23",
+      "effectiveAsListed": "2/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0004-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 5,
+      "enactment": "0005-26",
+      "enactmentAsListed": "0005-26",
+      "file": "250823",
+      "effectiveDate": "2026-02-23",
+      "effectiveAsListed": "2/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0005-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 6,
+      "enactment": "0006-26",
+      "enactmentAsListed": "0006-26",
+      "file": "250824",
+      "effectiveDate": "2026-02-23",
+      "effectiveAsListed": "2/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0006-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 7,
+      "enactment": "0007-26",
+      "enactmentAsListed": "0007-26",
+      "file": "251214",
+      "effectiveDate": "2026-03-09",
+      "effectiveAsListed": "3/9/2026",
+      "document": "https://media.api.sf.gov/documents/o0007-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 8,
+      "enactment": "0008-26",
+      "enactmentAsListed": "0008-26",
+      "file": "251216",
+      "effectiveDate": "2026-02-06",
+      "effectiveAsListed": "2/6/2026",
+      "document": "https://media.api.sf.gov/documents/o0008-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 9,
+      "enactment": "0009-26",
+      "enactmentAsListed": "0009-26",
+      "file": "251225",
+      "effectiveDate": "2026-03-14",
+      "effectiveAsListed": "3/14/2026",
+      "document": "https://media.api.sf.gov/documents/o0009-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 10,
+      "enactment": "0010-26",
+      "enactmentAsListed": "0010-26",
+      "file": "250887",
+      "effectiveDate": "2026-03-16",
+      "effectiveAsListed": "3/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0010-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 11,
+      "enactment": "0011-26",
+      "enactmentAsListed": "0011-26",
+      "file": "251002",
+      "effectiveDate": "2026-03-16",
+      "effectiveAsListed": "3/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0011-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 12,
+      "enactment": "0012-26",
+      "enactmentAsListed": "0012-26",
+      "file": "251024",
+      "effectiveDate": "2026-03-16",
+      "effectiveAsListed": "3/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0012-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 13,
+      "enactment": "0013-26",
+      "enactmentAsListed": "0013-26",
+      "file": "251099",
+      "effectiveDate": "2026-03-16",
+      "effectiveAsListed": "3/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0013-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 14,
+      "enactment": "0014-26",
+      "enactmentAsListed": "0014-26",
+      "file": "251100",
+      "effectiveDate": "2026-03-16",
+      "effectiveAsListed": "3/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0014-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 15,
+      "enactment": "0015-26",
+      "enactmentAsListed": "0015-26",
+      "file": "251101",
+      "effectiveDate": "2026-03-16",
+      "effectiveAsListed": "3/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0015-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 16,
+      "enactment": "0016-26",
+      "enactmentAsListed": "0016-26",
+      "file": "251163",
+      "effectiveDate": "2026-02-13",
+      "effectiveAsListed": "2/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0016-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 17,
+      "enactment": "0017-26",
+      "enactmentAsListed": "o0017-26",
+      "file": "251164",
+      "effectiveDate": "2026-02-13",
+      "effectiveAsListed": "2/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0017-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 18,
+      "enactment": "0018-26",
+      "enactmentAsListed": "0018-26",
+      "file": "251177",
+      "effectiveDate": "2026-02-13",
+      "effectiveAsListed": "2/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0018-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 19,
+      "enactment": "0019-26",
+      "enactmentAsListed": "0019-26",
+      "file": "251178",
+      "effectiveDate": "2026-02-13",
+      "effectiveAsListed": "2/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0019-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 20,
+      "enactment": "0020-26",
+      "enactmentAsListed": "0020-26",
+      "file": "251179",
+      "effectiveDate": "2026-02-13",
+      "effectiveAsListed": "2/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0020-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 21,
+      "enactment": "0021-26",
+      "enactmentAsListed": "0021-26",
+      "file": "251180",
+      "effectiveDate": "2026-02-13",
+      "effectiveAsListed": "2/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0021-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 22,
+      "enactment": "0022-26",
+      "enactmentAsListed": "0022-26",
+      "file": "251223",
+      "effectiveDate": "2026-05-15",
+      "effectiveAsListed": "5/15/2026",
+      "document": "https://media.api.sf.gov/documents/o0022-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 23,
+      "enactment": "0023-26",
+      "enactmentAsListed": "0023-26",
+      "file": "251226",
+      "effectiveDate": "2026-02-13",
+      "effectiveAsListed": "2/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0023-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 24,
+      "enactment": "0024-26",
+      "enactmentAsListed": "0024-26",
+      "file": "251251",
+      "effectiveDate": "2026-03-16",
+      "effectiveAsListed": "3/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0024-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 25,
+      "enactment": "0025-26",
+      "enactmentAsListed": "0025-26",
+      "file": "251255",
+      "effectiveDate": "2026-02-27",
+      "effectiveAsListed": "2/27/2026",
+      "document": "https://media.api.sf.gov/documents/o0025-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 26,
+      "enactment": "0026-26",
+      "enactmentAsListed": "0026-26",
+      "file": "251246",
+      "effectiveDate": "2026-03-30",
+      "effectiveAsListed": "3/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0026-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 27,
+      "enactment": "0027-26",
+      "enactmentAsListed": "0027-26",
+      "file": "251224",
+      "effectiveDate": "2026-03-30",
+      "effectiveAsListed": "3/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0027-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 28,
+      "enactment": "0028-26",
+      "enactmentAsListed": "0028-26",
+      "file": "251165",
+      "effectiveDate": "2026-03-30",
+      "effectiveAsListed": "3/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0028-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 29,
+      "enactment": "0029-26",
+      "enactmentAsListed": "0029-26",
+      "file": "251103",
+      "effectiveDate": "2026-03-30",
+      "effectiveAsListed": "3/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0029-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 30,
+      "enactment": "0030-26",
+      "enactmentAsListed": "0030-26",
+      "file": "250814",
+      "effectiveDate": "2026-03-30",
+      "effectiveAsListed": "3/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0030-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 31,
+      "enactment": "0031-26",
+      "enactmentAsListed": "0031-26",
+      "file": "250391",
+      "effectiveDate": "2026-03-30",
+      "effectiveAsListed": "3/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0031-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 32,
+      "enactment": "0032-26",
+      "enactmentAsListed": "0032-26",
+      "file": "251143",
+      "effectiveDate": "2026-04-06",
+      "effectiveAsListed": "4/6/2026",
+      "document": "https://media.api.sf.gov/documents/o0032-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 33,
+      "enactment": "0033-26",
+      "enactmentAsListed": "0033-26",
+      "file": "251248",
+      "effectiveDate": "2026-03-06",
+      "effectiveAsListed": "3/6/2026",
+      "document": "https://media.api.sf.gov/documents/o0033-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 34,
+      "enactment": "0034-26",
+      "enactmentAsListed": "0034-26",
+      "file": "251253",
+      "effectiveDate": "2026-04-06",
+      "effectiveAsListed": "4/6/2026",
+      "document": "https://media.api.sf.gov/documents/o0034-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 35,
+      "enactment": "0035-26",
+      "enactmentAsListed": "0035-26",
+      "file": "260085",
+      "effectiveDate": "2026-03-06",
+      "effectiveAsListed": "3/6/2026",
+      "document": "https://media.api.sf.gov/documents/o0035-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 36,
+      "enactment": "0036-26",
+      "enactmentAsListed": "0036-26",
+      "file": "251249",
+      "effectiveDate": "2026-03-12",
+      "effectiveAsListed": "3/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0036-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 37,
+      "enactment": "0037-26",
+      "enactmentAsListed": "0037-26",
+      "file": "250886",
+      "effectiveDate": "2026-04-11",
+      "effectiveAsListed": "4/11/2026",
+      "document": "https://media.api.sf.gov/documents/o0037-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 38,
+      "enactment": "0038-26",
+      "enactmentAsListed": "0038-26",
+      "file": "251004",
+      "effectiveDate": "2026-04-12",
+      "effectiveAsListed": "4/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0038-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 39,
+      "enactment": "0039-26",
+      "enactmentAsListed": "0039-26",
+      "file": "251247",
+      "effectiveDate": "2026-04-12",
+      "effectiveAsListed": "4/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0039-26.pdf",
+      "relatedDocuments": [
+        "https://www.sf.gov/documents/54428/o0047-26_89lu97W.pdf"
+      ]
+    },
+    {
+      "position": 40,
+      "enactment": "0040-26",
+      "enactmentAsListed": "0040-26",
+      "file": "260001",
+      "effectiveDate": "2026-03-20",
+      "effectiveAsListed": "3/20/2026",
+      "document": "https://www.sf.gov/documents/54435/o0040-26_20BmGSD.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 41,
+      "enactment": "0041-26",
+      "enactmentAsListed": "0041-26",
+      "file": "260012",
+      "effectiveDate": "2026-03-20",
+      "effectiveAsListed": "3/20/2026",
+      "document": "https://www.sf.gov/documents/54434/o0041-26_38v7Bx8.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 42,
+      "enactment": "0042-26",
+      "enactmentAsListed": "0042-26",
+      "file": "260080",
+      "effectiveDate": "2026-03-20",
+      "effectiveAsListed": "3/20/2026",
+      "document": "https://www.sf.gov/documents/54433/o0042-26_JHr3Ap6.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 43,
+      "enactment": "0043-26",
+      "enactmentAsListed": "0043-26",
+      "file": "251252",
+      "effectiveDate": "2026-04-26",
+      "effectiveAsListed": "4/26/2026",
+      "document": "https://www.sf.gov/documents/54432/o0043-26_vJXCi4l.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 44,
+      "enactment": "0044-26",
+      "enactmentAsListed": "0044-26",
+      "file": "251144",
+      "effectiveDate": "2026-04-26",
+      "effectiveAsListed": "4/26/2026",
+      "document": "https://www.sf.gov/documents/54431/o0044-26_R7jPyUn.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 45,
+      "enactment": "0045-26",
+      "enactmentAsListed": "0045-26",
+      "file": "251250",
+      "effectiveDate": "2026-04-26",
+      "effectiveAsListed": "4/26/2026",
+      "document": "https://www.sf.gov/documents/54430/o0045-26_BW49WOl.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 46,
+      "enactment": "0046-26",
+      "enactmentAsListed": "0046-26",
+      "file": "260133",
+      "effectiveDate": "2026-04-26",
+      "effectiveAsListed": "4/26/2026",
+      "document": "https://www.sf.gov/documents/54429/o0046-26_j27cnBn.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 47,
+      "enactment": "0047-26",
+      "enactmentAsListed": "0047-26",
+      "file": "251220",
+      "effectiveDate": "2026-04-26",
+      "effectiveAsListed": "4/26/2026",
+      "document": "https://www.sf.gov/documents/54428/o0047-26_89lu97W.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 48,
+      "enactment": "0048-26",
+      "enactmentAsListed": "0048-26",
+      "file": "260131",
+      "effectiveDate": "2026-04-26",
+      "effectiveAsListed": "4/26/2026",
+      "document": "https://www.sf.gov/documents/54427/o0048-26_3QNGUD8.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 49,
+      "enactment": "0049-26",
+      "enactmentAsListed": "0049-26",
+      "file": "250967",
+      "effectiveDate": "2026-05-11",
+      "effectiveAsListed": "5/11/2026",
+      "document": "https://www.sf.gov/documents/54426/o0049-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 50,
+      "enactment": "0050-26",
+      "enactmentAsListed": "0050-26",
+      "file": "250979",
+      "effectiveDate": "2026-05-11",
+      "effectiveAsListed": "5/11/2026",
+      "document": "https://www.sf.gov/documents/54425/o0050-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 51,
+      "enactment": "0051-26",
+      "enactmentAsListed": "0051-26",
+      "file": "251254",
+      "effectiveDate": "2026-05-11",
+      "effectiveAsListed": "5/11/2026",
+      "document": "https://www.sf.gov/documents/54437/o0051-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 52,
+      "enactment": "0052-26",
+      "enactmentAsListed": "0052-26",
+      "file": "260176",
+      "effectiveDate": "2026-04-10",
+      "effectiveAsListed": "4/10/2026",
+      "document": "https://www.sf.gov/documents/54436/o0052-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 53,
+      "enactment": "0053-26",
+      "enactmentAsListed": "0053-26",
+      "file": "260108",
+      "effectiveDate": "2026-04-16",
+      "effectiveAsListed": "4/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0053-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 54,
+      "enactment": "0054-26",
+      "enactmentAsListed": "0054-26",
+      "file": "260109",
+      "effectiveDate": "2026-04-16",
+      "effectiveAsListed": "4/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0054-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 55,
+      "enactment": "0055-26",
+      "enactmentAsListed": "0055-26",
+      "file": "260110",
+      "effectiveDate": "2026-04-16",
+      "effectiveAsListed": "4/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0055-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 56,
+      "enactment": "0056-26",
+      "enactmentAsListed": "0056-26",
+      "file": "260112",
+      "effectiveDate": "2026-04-16",
+      "effectiveAsListed": "4/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0056-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 57,
+      "enactment": "0057-26",
+      "enactmentAsListed": "0057-26",
+      "file": "260114",
+      "effectiveDate": "2026-04-16",
+      "effectiveAsListed": "4/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0057-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 58,
+      "enactment": "0058-26",
+      "enactmentAsListed": "0058-26",
+      "file": "260115",
+      "effectiveDate": "2026-04-16",
+      "effectiveAsListed": "4/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0058-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 59,
+      "enactment": "0059-26",
+      "enactmentAsListed": "0059-26",
+      "file": "260177",
+      "effectiveDate": "2026-05-17",
+      "effectiveAsListed": "5/17/2026",
+      "document": "https://media.api.sf.gov/documents/o0059-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 60,
+      "enactment": "0060-26",
+      "enactmentAsListed": "0060-26",
+      "file": "260151",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0060-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 61,
+      "enactment": "0061-26",
+      "enactmentAsListed": "0061-26",
+      "file": "260152",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0061-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 62,
+      "enactment": "0062-26",
+      "enactmentAsListed": "0062-26",
+      "file": "260153",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0062-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 63,
+      "enactment": "0063-26",
+      "enactmentAsListed": "0063-26",
+      "file": "260154",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0063-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 64,
+      "enactment": "0064-26",
+      "enactmentAsListed": "0064-26",
+      "file": "260155",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0064-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 65,
+      "enactment": "0065-26",
+      "enactmentAsListed": "0065-26",
+      "file": "260156",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0065-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 66,
+      "enactment": "0066-26",
+      "enactmentAsListed": "0066-26",
+      "file": "260157",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0066-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 67,
+      "enactment": "0067-26",
+      "enactmentAsListed": "0067-26",
+      "file": "260158",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0067-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 68,
+      "enactment": "0068-26",
+      "enactmentAsListed": "0068-26",
+      "file": "260159",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0068-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 69,
+      "enactment": "0069-26",
+      "enactmentAsListed": "0069-26",
+      "file": "260160",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0069-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 70,
+      "enactment": "0070-26",
+      "enactmentAsListed": "0070-26",
+      "file": "260161",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0070-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 71,
+      "enactment": "0071-26",
+      "enactmentAsListed": "0071-26",
+      "file": "260162",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0071-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 72,
+      "enactment": "0072-26",
+      "enactmentAsListed": "0072-26",
+      "file": "260163",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0072-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 73,
+      "enactment": "0073-26",
+      "enactmentAsListed": "0073-26",
+      "file": "260164",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0073-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 74,
+      "enactment": "0074-26",
+      "enactmentAsListed": "0074-26",
+      "file": "260216",
+      "effectiveDate": "2026-05-31",
+      "effectiveAsListed": "5/31/2026",
+      "document": "https://media.api.sf.gov/documents/o0074-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 75,
+      "enactment": "0075-26",
+      "enactmentAsListed": "0075-26",
+      "file": "260038",
+      "effectiveDate": "2026-06-07",
+      "effectiveAsListed": "6/7/2026",
+      "document": "https://media.api.sf.gov/documents/o0075-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 76,
+      "enactment": "0076-26",
+      "enactmentAsListed": "0076-26",
+      "file": "260238",
+      "effectiveDate": "2026-06-07",
+      "effectiveAsListed": "6/7/2026",
+      "document": "https://media.api.sf.gov/documents/o0076-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 77,
+      "enactment": "0077-26",
+      "enactmentAsListed": "0077-26",
+      "file": "260083",
+      "effectiveDate": "2026-06-08",
+      "effectiveAsListed": "6/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0077-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 78,
+      "enactment": "0078-26",
+      "enactmentAsListed": "0078-26",
+      "file": "260179",
+      "effectiveDate": "2026-06-08",
+      "effectiveAsListed": "6/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0078-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 79,
+      "enactment": "0079-26",
+      "enactmentAsListed": "0079-26 - Supersedes Ordinance Nos. 0207-24, 0159-22, 0101-20, and 0026-19",
+      "file": "260240",
+      "effectiveDate": "2026-06-08",
+      "effectiveAsListed": "6/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0079-26.pdf",
+      "relatedDocuments": [
+        "https://sfbos.archive.sf.gov/sites/default/files/o0207-24.pdf",
+        "https://sfbos.archive.sf.gov/sites/default/files/o0159-22.pdf",
+        "https://sfbos.archive.sf.gov/sites/default/files/o0101-20.pdf",
+        "https://sfbos.archive.sf.gov/sites/default/files/o0026-19.pdf"
+      ]
+    },
+    {
+      "position": 80,
+      "enactment": "0080-26",
+      "enactmentAsListed": "0080-26",
+      "file": "260304",
+      "effectiveDate": "2026-06-08",
+      "effectiveAsListed": "6/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0080-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 81,
+      "enactment": "0081-26",
+      "enactmentAsListed": "0081-26",
+      "file": "260116",
+      "effectiveDate": "2026-05-08",
+      "effectiveAsListed": "5/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0081-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 82,
+      "enactment": "0082-26",
+      "enactmentAsListed": "0082-26",
+      "file": "260132",
+      "effectiveDate": "2026-06-08",
+      "effectiveAsListed": "6/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0082-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 83,
+      "enactment": "0083-26",
+      "enactmentAsListed": "0083-26",
+      "file": "260201",
+      "effectiveDate": "2026-05-08",
+      "effectiveAsListed": "5/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0083-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 84,
+      "enactment": "0084-26",
+      "enactmentAsListed": "0084-26",
+      "file": "260233",
+      "effectiveDate": "2026-05-08",
+      "effectiveAsListed": "5/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0084-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 85,
+      "enactment": "0085-26",
+      "enactmentAsListed": "0085-26",
+      "file": "260235",
+      "effectiveDate": "2026-05-11",
+      "effectiveAsListed": "5/11/2026",
+      "document": "https://media.api.sf.gov/documents/o0085-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 86,
+      "enactment": "0086-26",
+      "enactmentAsListed": "0086-26",
+      "file": "260236",
+      "effectiveDate": "2026-05-08",
+      "effectiveAsListed": "5/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0086-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 87,
+      "enactment": "0087-26",
+      "enactmentAsListed": "0087-26",
+      "file": "260299",
+      "effectiveDate": "2026-05-11",
+      "effectiveAsListed": "5/11/2026",
+      "document": "https://media.api.sf.gov/documents/o0087-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 88,
+      "enactment": "0088-26",
+      "enactmentAsListed": "0088-26",
+      "file": "260355",
+      "effectiveDate": "2026-05-11",
+      "effectiveAsListed": "5/11/2026",
+      "document": "https://media.api.sf.gov/documents/o0088-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 89,
+      "enactment": "0089-26",
+      "enactmentAsListed": "0089-26",
+      "file": "260356",
+      "effectiveDate": "2026-05-08",
+      "effectiveAsListed": "5/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0089-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 90,
+      "enactment": "0090-26",
+      "enactmentAsListed": "0090-26",
+      "file": "260357",
+      "effectiveDate": "2026-05-08",
+      "effectiveAsListed": "5/8/2026",
+      "document": "https://media.api.sf.gov/documents/o0090-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 91,
+      "enactment": "0091-26",
+      "enactmentAsListed": "0091-26",
+      "file": "260298",
+      "effectiveDate": "2026-05-15",
+      "effectiveAsListed": "5/15/2026",
+      "document": "https://media.api.sf.gov/documents/o0091-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 92,
+      "enactment": "0092-26",
+      "enactmentAsListed": "0092-26",
+      "file": "260295",
+      "effectiveDate": "2026-06-15",
+      "effectiveAsListed": "6/15/2026",
+      "document": "https://media.api.sf.gov/documents/o0092-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 93,
+      "enactment": "0093-26",
+      "enactmentAsListed": "0093-26",
+      "file": "260301",
+      "effectiveDate": "2026-06-15",
+      "effectiveAsListed": "6/15/2026",
+      "document": "https://media.api.sf.gov/documents/o0093-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 94,
+      "enactment": "0094-26",
+      "enactmentAsListed": "0094-26",
+      "file": "260302",
+      "effectiveDate": "2026-06-15",
+      "effectiveAsListed": "6/15/2026",
+      "document": "https://media.api.sf.gov/documents/o0094-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 95,
+      "enactment": "0095-26",
+      "enactmentAsListed": "0095-26",
+      "file": "260294",
+      "effectiveDate": "2026-06-20",
+      "effectiveAsListed": "6/20/2026",
+      "document": "https://media.api.sf.gov/documents/o0095-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 96,
+      "enactment": "0096-26",
+      "enactmentAsListed": "0096-26",
+      "file": "260296",
+      "effectiveDate": "2026-06-21",
+      "effectiveAsListed": "6/21/2026",
+      "document": "https://media.api.sf.gov/documents/o0096-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 97,
+      "enactment": "0097-26",
+      "enactmentAsListed": "0097-26",
+      "file": "260297",
+      "effectiveDate": "2026-05-21",
+      "effectiveAsListed": "5/21/2026",
+      "document": "https://media.api.sf.gov/documents/o0097-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 98,
+      "enactment": "0098-26",
+      "enactmentAsListed": "0098-26",
+      "file": "260360",
+      "effectiveDate": "2026-05-21",
+      "effectiveAsListed": "5/21/2026",
+      "document": "https://media.api.sf.gov/documents/o0098-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 99,
+      "enactment": "0099-26",
+      "enactmentAsListed": "0099-26",
+      "file": "260217",
+      "effectiveDate": "2026-06-29",
+      "effectiveAsListed": "6/29/2026",
+      "document": "https://media.api.sf.gov/documents/o0099-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 100,
+      "enactment": "0100-26",
+      "enactmentAsListed": "0100-26",
+      "file": "260300",
+      "effectiveDate": "2026-07-06",
+      "effectiveAsListed": "7/6/2026",
+      "document": "https://media.api.sf.gov/documents/o0100-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 101,
+      "enactment": "0101-26",
+      "enactmentAsListed": "0101-26",
+      "file": "260334",
+      "effectiveDate": "2026-07-12",
+      "effectiveAsListed": "7/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0101-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 102,
+      "enactment": "0102-26",
+      "enactmentAsListed": "0102-26",
+      "file": "260335",
+      "effectiveDate": "2026-06-11",
+      "effectiveAsListed": "6/11/2026",
+      "document": "https://media.api.sf.gov/documents/o0102-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 103,
+      "enactment": "0103-26",
+      "enactmentAsListed": "0103-26",
+      "file": "260336",
+      "effectiveDate": "2026-06-11",
+      "effectiveAsListed": "6/11/2026",
+      "document": "https://media.api.sf.gov/documents/o0103-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 104,
+      "enactment": "0104-26",
+      "enactmentAsListed": "0104-26",
+      "file": "260337",
+      "effectiveDate": "2026-06-11",
+      "effectiveAsListed": "6/11/2026",
+      "document": "https://media.api.sf.gov/documents/o0104-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 105,
+      "enactment": "0105-26",
+      "enactmentAsListed": "0105-26",
+      "file": "260388",
+      "effectiveDate": "2026-07-12",
+      "effectiveAsListed": "7/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0105-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 106,
+      "enactment": "0106-26",
+      "enactmentAsListed": "0106-26",
+      "file": "260398",
+      "effectiveDate": "2026-06-11",
+      "effectiveAsListed": "6/11/2026",
+      "document": "https://media.api.sf.gov/documents/o0106-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 107,
+      "enactment": "0107-26",
+      "enactmentAsListed": "0107-26",
+      "file": "260399",
+      "effectiveDate": "2026-07-12",
+      "effectiveAsListed": "7/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0107-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 108,
+      "enactment": "0108-26",
+      "enactmentAsListed": "0108-26",
+      "file": "260474",
+      "effectiveDate": "2026-06-11",
+      "effectiveAsListed": "6/11/2026",
+      "document": "https://media.api.sf.gov/documents/o0108-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 109,
+      "enactment": "0109-26",
+      "enactmentAsListed": "0109-26",
+      "file": "260475",
+      "effectiveDate": "2026-07-12",
+      "effectiveAsListed": "7/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0109-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 110,
+      "enactment": "0110-26",
+      "enactmentAsListed": "0110-26",
+      "file": "260476",
+      "effectiveDate": "2026-07-12",
+      "effectiveAsListed": "7/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0110-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 111,
+      "enactment": "0111-26",
+      "enactmentAsListed": "0111-26",
+      "file": "260477",
+      "effectiveDate": "2026-07-12",
+      "effectiveAsListed": "7/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0111-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 112,
+      "enactment": "0112-26",
+      "enactmentAsListed": "0112-26",
+      "file": "260478",
+      "effectiveDate": "2026-07-12",
+      "effectiveAsListed": "7/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0112-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 113,
+      "enactment": "0113-26",
+      "enactmentAsListed": "0113-26",
+      "file": "260362",
+      "effectiveDate": "2026-07-27",
+      "effectiveAsListed": "7/27/2026",
+      "document": "https://media.api.sf.gov/documents/o0113-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 114,
+      "enactment": "0114-26",
+      "enactmentAsListed": "0114-26",
+      "file": "260419",
+      "effectiveDate": "2026-07-27",
+      "effectiveAsListed": "7/27/2026",
+      "document": "https://media.api.sf.gov/documents/o0114-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 115,
+      "enactment": "0115-26",
+      "enactmentAsListed": "0115-26",
+      "file": "260450",
+      "effectiveDate": "2026-07-27",
+      "effectiveAsListed": "7/27/2026",
+      "document": "https://media.api.sf.gov/documents/o0115-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 116,
+      "enactment": "0116-26",
+      "enactmentAsListed": "0116-26",
+      "file": "260506",
+      "effectiveDate": "2026-07-27",
+      "effectiveAsListed": "7/27/2026",
+      "document": "https://media.api.sf.gov/documents/o0116-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 117,
+      "enactment": "0117-26",
+      "enactmentAsListed": "0117-26",
+      "file": "260530",
+      "effectiveDate": "2026-06-26",
+      "effectiveAsListed": "6/26/2026",
+      "document": "https://media.api.sf.gov/documents/o0117-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 118,
+      "enactment": "0118-26",
+      "enactmentAsListed": "0118-26",
+      "file": "260531",
+      "effectiveDate": "2026-06-26",
+      "effectiveAsListed": "6/26/2026",
+      "document": "https://media.api.sf.gov/documents/o0118-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 119,
+      "enactment": "0119-26",
+      "enactmentAsListed": "0119-26",
+      "file": "260532",
+      "effectiveDate": "2026-06-26",
+      "effectiveAsListed": "6/26/2026",
+      "document": "https://media.api.sf.gov/documents/o0119-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 120,
+      "enactment": "0120-26",
+      "enactmentAsListed": "0120-26",
+      "file": "260533",
+      "effectiveDate": "2026-06-26",
+      "effectiveAsListed": "6/26/2026",
+      "document": "https://media.api.sf.gov/documents/o0120-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 121,
+      "enactment": "0121-26",
+      "enactmentAsListed": "0121-26",
+      "file": "260449",
+      "effectiveDate": "2026-07-27",
+      "effectiveAsListed": "7/27/2026",
+      "document": "https://media.api.sf.gov/documents/o0121-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 122,
+      "enactment": "0122-26",
+      "enactmentAsListed": "0122-26",
+      "file": "260359",
+      "effectiveDate": "2026-07-27",
+      "effectiveAsListed": "7/27/2026",
+      "document": "https://media.api.sf.gov/documents/o0122-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 123,
+      "enactment": "0123-26",
+      "enactmentAsListed": "0123-26",
+      "file": "260594",
+      "effectiveDate": "2026-06-26",
+      "effectiveAsListed": "6/26/2026",
+      "document": "https://media.api.sf.gov/documents/o0123-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 124,
+      "enactment": "0124-26",
+      "enactmentAsListed": "0124-26",
+      "file": "260595",
+      "effectiveDate": "2026-06-26",
+      "effectiveAsListed": "6/26/2026",
+      "document": "https://media.api.sf.gov/documents/o0124-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 125,
+      "enactment": "0125-26",
+      "enactmentAsListed": "0125-26",
+      "file": "250720",
+      "effectiveDate": "2026-08-02",
+      "effectiveAsListed": "8/2/2026",
+      "document": "https://media.api.sf.gov/documents/o0125-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 126,
+      "enactment": "0126-26",
+      "enactmentAsListed": "0126-26",
+      "file": "260483",
+      "effectiveDate": "2026-07-10",
+      "effectiveAsListed": "7/10/2026",
+      "document": "https://media.api.sf.gov/documents/o0126-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 127,
+      "enactment": "0127-26",
+      "enactmentAsListed": "0127-26",
+      "file": "260484",
+      "effectiveDate": "2026-07-10",
+      "effectiveAsListed": "7/10/2026",
+      "document": "https://media.api.sf.gov/documents/o0127-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 128,
+      "enactment": "0128-26",
+      "enactmentAsListed": "0128-26",
+      "file": "260540",
+      "effectiveDate": "2026-08-10",
+      "effectiveAsListed": "8/10/2026",
+      "document": "https://media.api.sf.gov/documents/o0128-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 129,
+      "enactment": "0129-26",
+      "enactmentAsListed": "0129-26",
+      "file": "260566",
+      "effectiveDate": "2026-07-10",
+      "effectiveAsListed": "7/10/2026",
+      "document": "https://media.api.sf.gov/documents/o0129-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 130,
+      "enactment": "0130-26",
+      "enactmentAsListed": "0130-26",
+      "file": "260180",
+      "effectiveDate": "2026-08-23",
+      "effectiveAsListed": "8/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0130-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 131,
+      "enactment": "0131-26",
+      "enactmentAsListed": "0131-26",
+      "file": "260281",
+      "effectiveDate": "2026-08-23",
+      "effectiveAsListed": "8/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0131-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 132,
+      "enactment": "0132-26",
+      "enactmentAsListed": "0132-26",
+      "file": "260541",
+      "effectiveDate": "2026-08-23",
+      "effectiveAsListed": "8/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0132-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 133,
+      "enactment": "0133-26",
+      "enactmentAsListed": "0133-26",
+      "file": "260686",
+      "effectiveDate": "2026-08-23",
+      "effectiveAsListed": "8/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0133-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 134,
+      "enactment": "0134-26",
+      "enactmentAsListed": "0134-26",
+      "file": "260118",
+      "effectiveDate": "2026-08-23",
+      "effectiveAsListed": "8/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0134-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 135,
+      "enactment": "0135-26",
+      "enactmentAsListed": "0135-26",
+      "file": "260303",
+      "effectiveDate": "2026-08-23",
+      "effectiveAsListed": "8/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0135-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 136,
+      "enactment": "0136-26",
+      "enactmentAsListed": "0136-26",
+      "file": "260538",
+      "effectiveDate": "2026-08-23",
+      "effectiveAsListed": "8/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0136-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 137,
+      "enactment": "0137-26",
+      "enactmentAsListed": "0137-26",
+      "file": "250630",
+      "effectiveDate": "2026-08-23",
+      "effectiveAsListed": "8/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0137-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 138,
+      "enactment": "0138-26",
+      "enactmentAsListed": "0138-26",
+      "file": "260732",
+      "effectiveDate": "2026-08-23",
+      "effectiveAsListed": "8/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0138-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 139,
+      "enactment": "0139-26",
+      "enactmentAsListed": "0139-26",
+      "file": "251003",
+      "effectiveDate": "2026-08-29",
+      "effectiveAsListed": "8/29/2026",
+      "document": "https://media.api.sf.gov/documents/o0139-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 140,
+      "enactment": "0140-26",
+      "enactmentAsListed": "0140-26",
+      "file": "260596",
+      "effectiveDate": "2026-07-30",
+      "effectiveAsListed": "7/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0140-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 141,
+      "enactment": "0141-26",
+      "enactmentAsListed": "0141-26",
+      "file": "260597",
+      "effectiveDate": "2026-07-30",
+      "effectiveAsListed": "7/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0141-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 142,
+      "enactment": "0142-26",
+      "enactmentAsListed": "0142-26",
+      "file": "260567",
+      "effectiveDate": "2026-07-30",
+      "effectiveAsListed": "7/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0142-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 143,
+      "enactment": "0143-26",
+      "enactmentAsListed": "0143-26",
+      "file": "260591",
+      "effectiveDate": "2026-07-30",
+      "effectiveAsListed": "7/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0143-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 144,
+      "enactment": "0144-26",
+      "enactmentAsListed": "0144-26",
+      "file": "260669",
+      "effectiveDate": "2026-07-30",
+      "effectiveAsListed": "7/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0144-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 145,
+      "enactment": "0145-26",
+      "enactmentAsListed": "0145-26",
+      "file": "260670",
+      "effectiveDate": "2026-07-30",
+      "effectiveAsListed": "7/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0145-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 146,
+      "enactment": "0146-26",
+      "enactmentAsListed": "0146-26",
+      "file": "260671",
+      "effectiveDate": "2026-07-30",
+      "effectiveAsListed": "7/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0146-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 147,
+      "enactment": "0147-26",
+      "enactmentAsListed": "0147-26",
+      "file": "260699",
+      "effectiveDate": "2026-07-30",
+      "effectiveAsListed": "7/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0147-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 148,
+      "enactment": "0148-26",
+      "enactmentAsListed": "0148-26",
+      "file": "260282",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0148-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 149,
+      "enactment": "0149-26",
+      "enactmentAsListed": "0149-26",
+      "file": "260683",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0149-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 150,
+      "enactment": "0150-26",
+      "enactmentAsListed": "0150-26",
+      "file": "260684",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0150-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 151,
+      "enactment": "0151-26",
+      "enactmentAsListed": "0151-26",
+      "file": "260685",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0151-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 152,
+      "enactment": "0152-26",
+      "enactmentAsListed": "0152-26",
+      "file": "260698",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0152-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 153,
+      "enactment": "0153-26",
+      "enactmentAsListed": "0153-26",
+      "file": "260544",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0153-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 154,
+      "enactment": "0154-26",
+      "enactmentAsListed": "0154-26",
+      "file": "260545",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0154-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 155,
+      "enactment": "0155-26",
+      "enactmentAsListed": "0155-26",
+      "file": "260598",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0155-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 156,
+      "enactment": "0156-26",
+      "enactmentAsListed": "0156-26",
+      "file": "260599",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0156-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 157,
+      "enactment": "0157-26",
+      "enactmentAsListed": "0157-26",
+      "file": "260600",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0157-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 158,
+      "enactment": "0158-26",
+      "enactmentAsListed": "0158-26",
+      "file": "260655",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0158-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 159,
+      "enactment": "0159-26",
+      "enactmentAsListed": "0159-26",
+      "file": "260601",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0159-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 160,
+      "enactment": "0160-26",
+      "enactmentAsListed": "0160-26",
+      "file": "260602",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0160-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 161,
+      "enactment": "0161-26",
+      "enactmentAsListed": "0161-26",
+      "file": "260543",
+      "effectiveDate": "2026-08-30",
+      "effectiveAsListed": "8/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0161-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 162,
+      "enactment": "0162-26",
+      "enactmentAsListed": "0162-26",
+      "file": "260451",
+      "effectiveDate": "2026-09-07",
+      "effectiveAsListed": "9/7/2026",
+      "document": "https://media.api.sf.gov/documents/o0162-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 163,
+      "enactment": "0163-26",
+      "enactmentAsListed": "0163-26",
+      "file": "260570",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0163-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 164,
+      "enactment": "0164-26",
+      "enactmentAsListed": "0164-26",
+      "file": "260571",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0164-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 165,
+      "enactment": "0165-26",
+      "enactmentAsListed": "0165-26",
+      "file": "260572",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0165-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 166,
+      "enactment": "0166-26",
+      "enactmentAsListed": "0166-26",
+      "file": "260573",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0166-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 167,
+      "enactment": "0167-26",
+      "enactmentAsListed": "0167-26",
+      "file": "260574",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0167-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 168,
+      "enactment": "0168-26",
+      "enactmentAsListed": "0168-26",
+      "file": "260575",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0168-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 169,
+      "enactment": "0169-26",
+      "enactmentAsListed": "0169-26",
+      "file": "260576",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0169-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 170,
+      "enactment": "0170-26",
+      "enactmentAsListed": "0170-26",
+      "file": "260577",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0170-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 171,
+      "enactment": "0171-26",
+      "enactmentAsListed": "0171-26",
+      "file": "260578",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0171-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 172,
+      "enactment": "0172-26",
+      "enactmentAsListed": "0172-26",
+      "file": "260579",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0172-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 173,
+      "enactment": "0173-26",
+      "enactmentAsListed": "0173-26",
+      "file": "260580",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0173-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 174,
+      "enactment": "0174-26",
+      "enactmentAsListed": "0174-26",
+      "file": "260581",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0174-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 175,
+      "enactment": "0175-26",
+      "enactmentAsListed": "0175-26",
+      "file": "260582",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0175-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 176,
+      "enactment": "0176-26",
+      "enactmentAsListed": "0176-26",
+      "file": "260583",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0176-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 177,
+      "enactment": "0177-26",
+      "enactmentAsListed": "0177-26",
+      "file": "260584",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0177-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 178,
+      "enactment": "0178-26",
+      "enactmentAsListed": "0178-26",
+      "file": "260587",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0178-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 179,
+      "enactment": "0179-26",
+      "enactmentAsListed": "0179-26",
+      "file": "260588",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0179-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 180,
+      "enactment": "0180-26",
+      "enactmentAsListed": "0180-26",
+      "file": "260589",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0180-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 181,
+      "enactment": "0181-26",
+      "enactmentAsListed": "0181-26",
+      "file": "260590",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0181-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 182,
+      "enactment": "0182-26",
+      "enactmentAsListed": "0182-26",
+      "file": "260681",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0182-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 183,
+      "enactment": "0183-26",
+      "enactmentAsListed": "0183-26",
+      "file": "260682",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0183-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 184,
+      "enactment": "0184-26",
+      "enactmentAsListed": "0184-26",
+      "file": "260710",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0184-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 185,
+      "enactment": "0185-26",
+      "enactmentAsListed": "0185-26",
+      "file": "260754",
+      "effectiveDate": "2026-10-12",
+      "effectiveAsListed": "10/12/2026",
+      "document": "https://media.api.sf.gov/documents/o0185-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 186,
+      "enactment": "0186-26",
+      "enactmentAsListed": "0186-26",
+      "file": "251211",
+      "effectiveDate": "2026-10-19",
+      "effectiveAsListed": "10/19/2026",
+      "document": "https://media.api.sf.gov/documents/o0186-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 187,
+      "enactment": "0187-26",
+      "enactmentAsListed": "0187-26",
+      "file": "260658",
+      "effectiveDate": "2026-10-26",
+      "effectiveAsListed": "10/26/2026",
+      "document": "https://media.api.sf.gov/documents/o0187-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 188,
+      "enactment": "0188-26",
+      "enactmentAsListed": "0188-26",
+      "file": "260659",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0188-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 189,
+      "enactment": "0189-26",
+      "enactmentAsListed": "0189-26",
+      "file": "260779",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0189-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 190,
+      "enactment": "0190-26",
+      "enactmentAsListed": "0190-26",
+      "file": "260781",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0190-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 191,
+      "enactment": "0191-26",
+      "enactmentAsListed": "0191-26",
+      "file": "260782",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0191-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 192,
+      "enactment": "0192-26",
+      "enactmentAsListed": "0192-26",
+      "file": "260783",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0192-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 193,
+      "enactment": "0193-26",
+      "enactmentAsListed": "0193-26",
+      "file": "260784",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0193-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 194,
+      "enactment": "0194-26",
+      "enactmentAsListed": "0194-26",
+      "file": "260785",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0194-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 195,
+      "enactment": "0195-26",
+      "enactmentAsListed": "0195-26",
+      "file": "260808",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0195-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 196,
+      "enactment": "0196-26",
+      "enactmentAsListed": "0196-26",
+      "file": "260814",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0196-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 197,
+      "enactment": "0197-26",
+      "enactmentAsListed": "0197-26",
+      "file": "260867",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0197-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 198,
+      "enactment": "0198-26",
+      "enactmentAsListed": "0198-26",
+      "file": "260868",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0198-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 199,
+      "enactment": "0199-26",
+      "enactmentAsListed": "0199-26",
+      "file": "260870",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0199-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 200,
+      "enactment": "0200-26",
+      "enactmentAsListed": "0200-26",
+      "file": "260871",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0200-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 201,
+      "enactment": "0201-26",
+      "enactmentAsListed": "0201-26",
+      "file": "260872",
+      "effectiveDate": "2026-09-25",
+      "effectiveAsListed": "9/25/2026",
+      "document": "https://media.api.sf.gov/documents/o0201-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 202,
+      "enactment": "0202-26",
+      "enactmentAsListed": "0202-26",
+      "file": "260084",
+      "effectiveDate": "2026-11-02",
+      "effectiveAsListed": "11/2/2026",
+      "document": "https://media.api.sf.gov/documents/o0202-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 203,
+      "enactment": "0203-26",
+      "enactmentAsListed": "0203-26",
+      "file": "260679",
+      "effectiveDate": "2026-11-02",
+      "effectiveAsListed": "11/2/2026",
+      "document": "https://media.api.sf.gov/documents/o0203-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 204,
+      "enactment": "0204-26",
+      "enactmentAsListed": "0204-26",
+      "file": "260771",
+      "effectiveDate": "2026-11-02",
+      "effectiveAsListed": "11/2/2026",
+      "document": "https://media.api.sf.gov/documents/o0204-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 205,
+      "enactment": "0205-26",
+      "enactmentAsListed": "0205-26",
+      "file": "260772",
+      "effectiveDate": "2026-11-02",
+      "effectiveAsListed": "11/2/2026",
+      "document": "https://media.api.sf.gov/documents/o0205-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 206,
+      "enactment": "0206-26",
+      "enactmentAsListed": "0206-26",
+      "file": "260873",
+      "effectiveDate": "2026-11-02",
+      "effectiveAsListed": "11/2/2026",
+      "document": "https://media.api.sf.gov/documents/o0206-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 207,
+      "enactment": "0207-26",
+      "enactmentAsListed": "0207-26",
+      "file": "260875",
+      "effectiveDate": "2026-11-02",
+      "effectiveAsListed": "11/2/2026",
+      "document": "https://media.api.sf.gov/documents/o0207-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 208,
+      "enactment": "0208-26",
+      "enactmentAsListed": "0208-26",
+      "file": "260724",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0208-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 209,
+      "enactment": "0209-26",
+      "enactmentAsListed": "0209-26",
+      "file": "260770",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0209-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 210,
+      "enactment": "0210-26",
+      "enactmentAsListed": "0210-26",
+      "file": "260869",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0210-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 211,
+      "enactment": "0211-26",
+      "enactmentAsListed": "0211-26",
+      "file": "260557",
+      "effectiveDate": "2026-11-16",
+      "effectiveAsListed": "11/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0211-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 212,
+      "enactment": "0212-26",
+      "enactmentAsListed": "0212-26",
+      "file": "260930",
+      "effectiveDate": "2026-10-16",
+      "effectiveAsListed": "10/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0212-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 213,
+      "enactment": "0213-26",
+      "enactmentAsListed": "0213-26",
+      "file": "260874",
+      "effectiveDate": "2026-11-16",
+      "effectiveAsListed": "11/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0213-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 214,
+      "enactment": "0214-26",
+      "enactmentAsListed": "0214-26",
+      "file": "260569",
+      "effectiveDate": "2026-11-16",
+      "effectiveAsListed": "11/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0214-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 215,
+      "enactment": "0215-26",
+      "enactmentAsListed": "0215-26",
+      "file": "261021",
+      "effectiveDate": "2026-10-16",
+      "effectiveAsListed": "10/16/2026",
+      "document": "https://media.api.sf.gov/documents/o0215-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 216,
+      "enactment": "0216-26",
+      "enactmentAsListed": "0216-26",
+      "file": "260539",
+      "effectiveDate": "2026-11-23",
+      "effectiveAsListed": "11/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0216-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 217,
+      "enactment": "0217-26",
+      "enactmentAsListed": "0217-26",
+      "file": "260809",
+      "effectiveDate": "2026-11-23",
+      "effectiveAsListed": "11/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0217-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 218,
+      "enactment": "0218-26",
+      "enactmentAsListed": "0218-26",
+      "file": "260837",
+      "effectiveDate": "2026-11-23",
+      "effectiveAsListed": "11/23/2026",
+      "document": "https://media.api.sf.gov/documents/o0218-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 219,
+      "enactment": "0219-26",
+      "enactmentAsListed": "0219-26",
+      "file": "260680",
+      "effectiveDate": "2026-11-29",
+      "effectiveAsListed": "11/29/2026",
+      "document": "https://media.api.sf.gov/documents/o0219-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 220,
+      "enactment": "0220-26",
+      "enactmentAsListed": "0220-26",
+      "file": "260962",
+      "effectiveDate": "2026-11-29",
+      "effectiveAsListed": "11/29/2026",
+      "document": "https://media.api.sf.gov/documents/o0220-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 221,
+      "enactment": "0221-26",
+      "enactmentAsListed": "0221-26",
+      "file": "260415",
+      "effectiveDate": "2026-11-30",
+      "effectiveAsListed": "11/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0221-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 222,
+      "enactment": "0222-26",
+      "enactmentAsListed": "0222-26",
+      "file": "260272",
+      "effectiveDate": "2026-11-30",
+      "effectiveAsListed": "11/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0222-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 223,
+      "enactment": "0223-26",
+      "enactmentAsListed": "0223-26",
+      "file": "260414",
+      "effectiveDate": "2026-11-30",
+      "effectiveAsListed": "11/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0223-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 224,
+      "enactment": "0224-26",
+      "enactmentAsListed": "0224-26",
+      "file": "260709",
+      "effectiveDate": "2026-11-30",
+      "effectiveAsListed": "11/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0224-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 225,
+      "enactment": "0225-26",
+      "enactmentAsListed": "0225-26",
+      "file": "260792",
+      "effectiveDate": "2026-11-30",
+      "effectiveAsListed": "11/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0225-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 226,
+      "enactment": "0226-26",
+      "enactmentAsListed": "0226-26",
+      "file": "260959",
+      "effectiveDate": "2026-10-30",
+      "effectiveAsListed": "10/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0226-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 227,
+      "enactment": "0227-26",
+      "enactmentAsListed": "0227-26",
+      "file": "261014",
+      "effectiveDate": "2026-11-30",
+      "effectiveAsListed": "11/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0227-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 228,
+      "enactment": "0228-26",
+      "enactmentAsListed": "0228-26",
+      "file": "261080",
+      "effectiveDate": "2026-10-30",
+      "effectiveAsListed": "10/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0228-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 229,
+      "enactment": "0229-26",
+      "enactmentAsListed": "0229-26",
+      "file": "261081",
+      "effectiveDate": "2026-10-30",
+      "effectiveAsListed": "10/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0229-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 230,
+      "enactment": "0230-26",
+      "enactmentAsListed": "0230-26",
+      "file": "261082",
+      "effectiveDate": "2026-10-30",
+      "effectiveAsListed": "10/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0230-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 231,
+      "enactment": "0231-26",
+      "enactmentAsListed": "0231-26",
+      "file": "261083",
+      "effectiveDate": "2026-10-30",
+      "effectiveAsListed": "10/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0231-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 232,
+      "enactment": "0232-26",
+      "enactmentAsListed": "0232-26",
+      "file": "261084",
+      "effectiveDate": "2026-10-30",
+      "effectiveAsListed": "10/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0232-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 233,
+      "enactment": "0233-26",
+      "enactmentAsListed": "0233-26",
+      "file": "261085",
+      "effectiveDate": "2026-10-30",
+      "effectiveAsListed": "10/30/2026",
+      "document": "https://media.api.sf.gov/documents/o0233-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 234,
+      "enactment": "0234-26",
+      "enactmentAsListed": "0234-26",
+      "file": "260623",
+      "effectiveDate": "2026-12-05",
+      "effectiveAsListed": "12/5/2026",
+      "document": "https://media.api.sf.gov/documents/o0234-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 235,
+      "enactment": "0235-26",
+      "enactmentAsListed": "0235-26",
+      "file": "260926",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0235-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 236,
+      "enactment": "0236-26",
+      "enactmentAsListed": "0236-26",
+      "file": "260927",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0236-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 237,
+      "enactment": "0237-26",
+      "enactmentAsListed": "0237-26",
+      "file": "260928",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0237-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 238,
+      "enactment": "0238-26",
+      "enactmentAsListed": "0238-26",
+      "file": "260929",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0238-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 239,
+      "enactment": "0239-26",
+      "enactmentAsListed": "0239-26",
+      "file": "260993",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0239-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 240,
+      "enactment": "0240-26",
+      "enactmentAsListed": "0240-26",
+      "file": "260994",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0240-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 241,
+      "enactment": "0241-26",
+      "enactmentAsListed": "0241-26",
+      "file": "260995",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0241-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 242,
+      "enactment": "0242-26",
+      "enactmentAsListed": "0242-26",
+      "file": "261038",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0242-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 243,
+      "enactment": "0243-26",
+      "enactmentAsListed": "0243-26",
+      "file": "261039",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0243-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 244,
+      "enactment": "0244-26",
+      "enactmentAsListed": "0244-26",
+      "file": "261040",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0244-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 245,
+      "enactment": "0245-26",
+      "enactmentAsListed": "0245-26",
+      "file": "261042",
+      "effectiveDate": "2026-11-13",
+      "effectiveAsListed": "11/13/2026",
+      "document": "https://media.api.sf.gov/documents/o0245-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 246,
+      "enactment": "0246-26",
+      "enactmentAsListed": "0246-26",
+      "file": "260838",
+      "effectiveDate": "2026-12-14",
+      "effectiveAsListed": "12/14/2026",
+      "document": "https://media.api.sf.gov/documents/o0246-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 247,
+      "enactment": "0247-26",
+      "enactmentAsListed": "0247-26",
+      "file": "260791",
+      "effectiveDate": "2026-12-20",
+      "effectiveAsListed": "12/20/2026",
+      "document": "https://media.api.sf.gov/documents/o0247-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 248,
+      "enactment": "0248-26",
+      "enactmentAsListed": "0248-26",
+      "file": "260991",
+      "effectiveDate": "2026-12-20",
+      "effectiveAsListed": "12/20/2026",
+      "document": "https://media.api.sf.gov/documents/o0248-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 249,
+      "enactment": "0249-26",
+      "enactmentAsListed": "0249-26",
+      "file": "261012",
+      "effectiveDate": "2026-11-19",
+      "effectiveAsListed": "11/19/2026",
+      "document": "https://media.api.sf.gov/documents/o0249-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 250,
+      "enactment": "0250-26",
+      "enactmentAsListed": "0250-26",
+      "file": "261015",
+      "effectiveDate": "2026-12-20",
+      "effectiveAsListed": "12/20/2026",
+      "document": "https://media.api.sf.gov/documents/o0250-26.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 251,
+      "enactment": "0251-26",
+      "enactmentAsListed": "0251-26",
+      "file": "261055",
+      "effectiveDate": "2026-11-19",
+      "effectiveAsListed": "11/19/2026",
+      "document": "https://media.api.sf.gov/documents/o0251-26.pdf",
+      "relatedDocuments": []
+    }
+  ]
+}

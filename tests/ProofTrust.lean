@@ -1,0 +1,27 @@
+import SanFranciscoLaw
+
+open SanFranciscoLaw
+#print axioms countsOfFrozenSnapshot
+#print axioms navigationKeysAreStrict
+#print axioms boardOrdinanceNumbersAreStrict
+#print axioms selectedContainersExist
+#print axioms selectedCitationTargetsExist
+#print axioms missingTargetDoesNotResolve
+#print axioms overviewHousingPairPointsToDifferentFile
+#print axioms amendmentTableHousingPairMatchesBoard
+#print axioms generalOverviewPairMatchesBoard
+#print axioms capturedHeadingStatusIsNotFabricated
+#print axioms agendaMeetsPreciselyWhenBothTimely
+#print axioms agendaOneLateFails
+#print axioms ordinaryBagMeetsPreciselyAtThreshold
+#print axioms ordinaryBag24Fails
+#print axioms catWithoutCarrierThreshold
+#print axioms catLeashOneInchTooLongFails
+#print axioms agendaExactly72Meets
+#print axioms agendaOnlyWebsiteFails
+#print axioms specialMeetingNotJudged
+#print axioms ordinaryBag25Meets
+#print axioms assistanceNotJudged
+#print axioms catSixFootLeashMeets
+#print axioms catCarrierOnlyMeets
+#print axioms catNoRestraintFails

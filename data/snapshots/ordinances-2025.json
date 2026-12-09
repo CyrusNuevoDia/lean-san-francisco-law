@@ -1,0 +1,2642 @@
+{
+  "source": {
+    "kind": "board-of-supervisors-enacted-ordinances-index",
+    "url": "https://sfbos.archive.sf.gov/ordinances-2025",
+    "year": 2025,
+    "observedAt": "2026-12-09",
+    "htmlSha256": "4ff1fa3c8471d95269dbd8143b7941f211a8adc9a7429b8064cbd4b37697dd41",
+    "capture": "visible metadata and ordinance PDF hrefs; not ordinance text"
+  },
+  "entries": [
+    {
+      "position": 1,
+      "enactment": "0001-25",
+      "enactmentAsListed": "0001-25",
+      "file": "240872",
+      "effectiveDate": "2025-03-03",
+      "effectiveAsListed": "3/3/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0001-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 2,
+      "enactment": "0002-25",
+      "enactmentAsListed": "0002-25",
+      "file": "240903",
+      "effectiveDate": "2025-03-10",
+      "effectiveAsListed": "3/10/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0002-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 3,
+      "enactment": "0003-25",
+      "enactmentAsListed": "0003-25",
+      "file": "240925",
+      "effectiveDate": "2025-03-10",
+      "effectiveAsListed": "3/10/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0003-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 4,
+      "enactment": "0004-25",
+      "enactmentAsListed": "0004-25",
+      "file": "241068",
+      "effectiveDate": "2025-03-10",
+      "effectiveAsListed": "3/10/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0004-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 5,
+      "enactment": "0005-25",
+      "enactmentAsListed": "0005-25",
+      "file": "241072",
+      "effectiveDate": "2025-03-10",
+      "effectiveAsListed": "3/10/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0005-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 6,
+      "enactment": "0006-25",
+      "enactmentAsListed": "0006-25",
+      "file": "241088",
+      "effectiveDate": "2025-03-10",
+      "effectiveAsListed": "3/10/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0006-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 7,
+      "enactment": "0007-25",
+      "enactmentAsListed": "0007-25",
+      "file": "241165",
+      "effectiveDate": "2025-02-07",
+      "effectiveAsListed": "2/7/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0007-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 8,
+      "enactment": "0008-25",
+      "enactmentAsListed": "0008-25",
+      "file": "241170",
+      "effectiveDate": "2025-02-07",
+      "effectiveAsListed": "2/7/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0008-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 9,
+      "enactment": "0009-25",
+      "enactmentAsListed": "0009-25",
+      "file": "241197",
+      "effectiveDate": "2025-03-10",
+      "effectiveAsListed": "3/10/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0009-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 10,
+      "enactment": "0010-25",
+      "enactmentAsListed": "0010-25",
+      "file": "250040",
+      "effectiveDate": null,
+      "effectiveAsListed": "2/12/2025 (Section 4); 3/14/2025 (All Sections)",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0010-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 11,
+      "enactment": "0011-25",
+      "enactmentAsListed": "0011-25",
+      "file": "241164",
+      "effectiveDate": "2025-02-14",
+      "effectiveAsListed": "2/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0011-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 12,
+      "enactment": "0012-25",
+      "enactmentAsListed": "0012-25",
+      "file": "240929",
+      "effectiveDate": "2025-03-17",
+      "effectiveAsListed": "3/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0012-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 13,
+      "enactment": "0013-25",
+      "enactmentAsListed": "0013-25",
+      "file": "241118",
+      "effectiveDate": "2025-02-14",
+      "effectiveAsListed": "2/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0013-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 14,
+      "enactment": "0014-25",
+      "enactmentAsListed": "0014-25",
+      "file": "241120",
+      "effectiveDate": "2025-02-14",
+      "effectiveAsListed": "2/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0014-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 15,
+      "enactment": "0015-25",
+      "enactmentAsListed": "0015-25",
+      "file": "241172",
+      "effectiveDate": "2025-03-17",
+      "effectiveAsListed": "3/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0015-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 16,
+      "enactment": "0016-25",
+      "enactmentAsListed": "0016-25",
+      "file": "241207",
+      "effectiveDate": "2025-03-17",
+      "effectiveAsListed": "3/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0016-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 17,
+      "enactment": "0017-25",
+      "enactmentAsListed": "0017-25",
+      "file": "250041",
+      "effectiveDate": "2025-02-28",
+      "effectiveAsListed": "2/28/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0017-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 18,
+      "enactment": "0018-25",
+      "enactmentAsListed": "0018-25",
+      "file": "241181",
+      "effectiveDate": "2025-03-31",
+      "effectiveAsListed": "3/31/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0018-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 19,
+      "enactment": "0019-25",
+      "enactmentAsListed": "0019-25",
+      "file": "240873",
+      "effectiveDate": "2025-04-04",
+      "effectiveAsListed": "4/4/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0019-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 20,
+      "enactment": "0020-25",
+      "enactmentAsListed": "0020-25",
+      "file": "240927",
+      "effectiveDate": "2025-04-07",
+      "effectiveAsListed": "4/7/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0020-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 21,
+      "enactment": "0021-25",
+      "enactmentAsListed": "0021-25",
+      "file": "240932",
+      "effectiveDate": "2025-04-07",
+      "effectiveAsListed": "4/7/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0021-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 22,
+      "enactment": "0022-25",
+      "enactmentAsListed": "0022-25",
+      "file": "240982",
+      "effectiveDate": "2025-04-07",
+      "effectiveAsListed": "4/7/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0022-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 23,
+      "enactment": "0023-25",
+      "enactmentAsListed": "0023-25",
+      "file": "241121",
+      "effectiveDate": "2025-04-07",
+      "effectiveAsListed": "4/7/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0023-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 24,
+      "enactment": "0024-25",
+      "enactmentAsListed": "0024-25",
+      "file": "241070",
+      "effectiveDate": "2025-04-14",
+      "effectiveAsListed": "4/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0024-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 25,
+      "enactment": "0025-25",
+      "enactmentAsListed": "0025-25",
+      "file": "250004",
+      "effectiveDate": "2025-03-14",
+      "effectiveAsListed": "3/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0025-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 26,
+      "enactment": "0026-25",
+      "enactmentAsListed": "0026-25",
+      "file": "250005",
+      "effectiveDate": "2025-03-14",
+      "effectiveAsListed": "3/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0026-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 27,
+      "enactment": "0027-25",
+      "enactmentAsListed": "0027-25",
+      "file": "250006",
+      "effectiveDate": "2025-03-14",
+      "effectiveAsListed": "3/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0027-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 28,
+      "enactment": "0028-25",
+      "enactmentAsListed": "0028-25",
+      "file": "250007",
+      "effectiveDate": "2025-03-14",
+      "effectiveAsListed": "3/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0028-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 29,
+      "enactment": "0029-25",
+      "enactmentAsListed": "0029-25",
+      "file": "250008",
+      "effectiveDate": "2025-03-14",
+      "effectiveAsListed": "3/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0029-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 30,
+      "enactment": "0030-25",
+      "enactmentAsListed": "0030-25",
+      "file": "250009",
+      "effectiveDate": "2025-03-14",
+      "effectiveAsListed": "3/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0030-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 31,
+      "enactment": "0031-25",
+      "enactmentAsListed": "0031-25",
+      "file": "250067",
+      "effectiveDate": "2025-03-14",
+      "effectiveAsListed": "3/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0031-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 32,
+      "enactment": "0032-25",
+      "enactmentAsListed": "0032-25",
+      "file": "250096",
+      "effectiveDate": "2025-03-14",
+      "effectiveAsListed": "3/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0032-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 33,
+      "enactment": "0033-25",
+      "enactmentAsListed": "0033-25",
+      "file": "240904",
+      "effectiveDate": "2025-04-14",
+      "effectiveAsListed": "4/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0033-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 34,
+      "enactment": "0034-25",
+      "enactmentAsListed": "0034-25",
+      "file": "241151",
+      "effectiveDate": "2025-04-14",
+      "effectiveAsListed": "4/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0034-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 35,
+      "enactment": "0035-25",
+      "enactmentAsListed": "0035-25",
+      "file": "250002",
+      "effectiveDate": "2025-04-14",
+      "effectiveAsListed": "4/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0035-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 36,
+      "enactment": "0036-25",
+      "enactmentAsListed": "0036-25",
+      "file": "241150",
+      "effectiveDate": "2025-04-21",
+      "effectiveAsListed": "4/21/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0036-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 37,
+      "enactment": "0037-25",
+      "enactmentAsListed": "0037-25",
+      "file": "240787",
+      "effectiveDate": "2025-05-04",
+      "effectiveAsListed": "5/4/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0037-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 38,
+      "enactment": "0038-25",
+      "enactmentAsListed": "0038-25",
+      "file": "241021",
+      "effectiveDate": "2025-05-04",
+      "effectiveAsListed": "5/4/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0038-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 39,
+      "enactment": "0039-25",
+      "enactmentAsListed": "0039-25",
+      "file": "241067",
+      "effectiveDate": "2025-05-04",
+      "effectiveAsListed": "5/4/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0039-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 40,
+      "enactment": "0040-25",
+      "enactmentAsListed": "0040-25",
+      "file": "241173",
+      "effectiveDate": "2025-05-04",
+      "effectiveAsListed": "5/4/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0040-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 41,
+      "enactment": "0041-25",
+      "enactmentAsListed": "0041-25",
+      "file": "250001",
+      "effectiveDate": "2025-05-04",
+      "effectiveAsListed": "5/4/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0041-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 42,
+      "enactment": "0042-25",
+      "enactmentAsListed": "0042-25",
+      "file": "250003",
+      "effectiveDate": "2025-05-04",
+      "effectiveAsListed": "5/4/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0042-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 43,
+      "enactment": "0043-25",
+      "enactmentAsListed": "0043-25",
+      "file": "250068",
+      "effectiveDate": "2025-04-03",
+      "effectiveAsListed": "4/3/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0043-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 44,
+      "enactment": "0044-25",
+      "enactmentAsListed": "0044-25",
+      "file": "250069",
+      "effectiveDate": "2025-05-04",
+      "effectiveAsListed": "5/4/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0044-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 45,
+      "enactment": "0045-25",
+      "enactmentAsListed": "0045-25",
+      "file": "250097",
+      "effectiveDate": "2025-04-03",
+      "effectiveAsListed": "4/3/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0045-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 46,
+      "enactment": "0046-25",
+      "enactmentAsListed": "0046-25",
+      "file": "250098",
+      "effectiveDate": "2025-05-04",
+      "effectiveAsListed": "5/4/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0046-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 47,
+      "enactment": "0047-25",
+      "enactmentAsListed": "0047-25",
+      "file": "250125",
+      "effectiveDate": "2025-05-18",
+      "effectiveAsListed": "5/18/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0047-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 48,
+      "enactment": "0048-25",
+      "enactmentAsListed": "0048-25",
+      "file": "250109",
+      "effectiveDate": "2025-04-25",
+      "effectiveAsListed": "4/25/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0048-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 49,
+      "enactment": "0049-25",
+      "enactmentAsListed": "0049-25",
+      "file": "250117",
+      "effectiveDate": "2025-04-25",
+      "effectiveAsListed": "4/25/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0049-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 50,
+      "enactment": "0050-25",
+      "enactmentAsListed": "0050-25",
+      "file": "250126",
+      "effectiveDate": "2025-05-26",
+      "effectiveAsListed": "5/26/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0050-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 51,
+      "enactment": "0051-25",
+      "enactmentAsListed": "0051-25",
+      "file": "250158",
+      "effectiveDate": "2025-04-25",
+      "effectiveAsListed": "4/25/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0051-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 52,
+      "enactment": "0052-25",
+      "enactmentAsListed": "0052-25",
+      "file": "250159",
+      "effectiveDate": "2025-04-25",
+      "effectiveAsListed": "4/25/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0052-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 53,
+      "enactment": "0053-25",
+      "enactmentAsListed": "0053-25",
+      "file": "250179",
+      "effectiveDate": "2025-04-25",
+      "effectiveAsListed": "4/25/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0053-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 54,
+      "enactment": "0054-25",
+      "enactmentAsListed": "0054-25",
+      "file": "250180",
+      "effectiveDate": "2025-04-25",
+      "effectiveAsListed": "4/25/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0054-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 55,
+      "enactment": "0055-25",
+      "enactmentAsListed": "0055-25",
+      "file": "241196",
+      "effectiveDate": "2025-06-02",
+      "effectiveAsListed": "6/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0055-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 56,
+      "enactment": "0056-25",
+      "enactmentAsListed": "0056-25",
+      "file": "241209",
+      "effectiveDate": "2025-06-02",
+      "effectiveAsListed": "6/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0056-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 57,
+      "enactment": "0057-25",
+      "enactmentAsListed": "0057-25",
+      "file": "250186",
+      "effectiveDate": "2025-06-02",
+      "effectiveAsListed": "6/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0057-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 58,
+      "enactment": "0058-25",
+      "enactmentAsListed": "0058-25",
+      "file": "250187",
+      "effectiveDate": "2025-06-02",
+      "effectiveAsListed": "6/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0058-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 59,
+      "enactment": "0059-25",
+      "enactmentAsListed": "0059-25",
+      "file": "250188",
+      "effectiveDate": "2025-06-02",
+      "effectiveAsListed": "6/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0059-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 60,
+      "enactment": "0060-25",
+      "enactmentAsListed": "0060-25",
+      "file": "250189",
+      "effectiveDate": "2025-06-02",
+      "effectiveAsListed": "6/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0060-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 61,
+      "enactment": "0061-25",
+      "enactmentAsListed": "0061-25",
+      "file": "250100",
+      "effectiveDate": "2025-06-02",
+      "effectiveAsListed": "6/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0061-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 62,
+      "enactment": "0062-25",
+      "enactmentAsListed": "0062-25",
+      "file": "250101",
+      "effectiveDate": "2025-06-01",
+      "effectiveAsListed": "6/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0062-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 63,
+      "enactment": "0063-25",
+      "enactmentAsListed": "0063-25",
+      "file": "250209",
+      "effectiveDate": "2025-06-02",
+      "effectiveAsListed": "6/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0063-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 64,
+      "enactment": "0064-25",
+      "enactmentAsListed": "0064-25",
+      "file": "241210",
+      "effectiveDate": "2025-06-09",
+      "effectiveAsListed": "6/9/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0064-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 65,
+      "enactment": "0065-25",
+      "enactmentAsListed": "0065-25",
+      "file": "250258",
+      "effectiveDate": "2025-05-09",
+      "effectiveAsListed": "5/9/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0065-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 66,
+      "enactment": "0066-25",
+      "enactmentAsListed": "0066-25",
+      "file": "250207",
+      "effectiveDate": "2025-05-09",
+      "effectiveAsListed": "5/9/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0066-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 67,
+      "enactment": "0067-25",
+      "enactmentAsListed": "0067-25",
+      "file": "250245",
+      "effectiveDate": "2025-05-09",
+      "effectiveAsListed": "5/9/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0067-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 68,
+      "enactment": "0068-25",
+      "enactmentAsListed": "0068-25",
+      "file": "250246",
+      "effectiveDate": "2025-05-09",
+      "effectiveAsListed": "5/9/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0068-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 69,
+      "enactment": "0069-25",
+      "enactmentAsListed": "0069-25",
+      "file": "241208",
+      "effectiveDate": "2025-06-09",
+      "effectiveAsListed": "6/9/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0069-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 70,
+      "enactment": "0070-25",
+      "enactmentAsListed": "0070-25",
+      "file": "250211",
+      "effectiveDate": "2025-06-09",
+      "effectiveAsListed": "6/9/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0070-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 71,
+      "enactment": "0071-25",
+      "enactmentAsListed": "0071-25",
+      "file": "250348",
+      "effectiveDate": "2025-06-16",
+      "effectiveAsListed": "6/16/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0071-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 72,
+      "enactment": "0072-25",
+      "enactmentAsListed": "0072-25",
+      "file": "241149",
+      "effectiveDate": "2025-06-16",
+      "effectiveAsListed": "6/16/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0072-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 73,
+      "enactment": "0073-25",
+      "enactmentAsListed": "0073-25",
+      "file": "241198",
+      "effectiveDate": "2025-06-16",
+      "effectiveAsListed": "6/16/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0073-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 74,
+      "enactment": "0074-25",
+      "enactmentAsListed": "0074-25",
+      "file": "250185",
+      "effectiveDate": "2025-05-16",
+      "effectiveAsListed": "5/16/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0074-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 75,
+      "enactment": "0075-25",
+      "enactmentAsListed": "0075-25",
+      "file": "250425",
+      "effectiveDate": "2025-06-16",
+      "effectiveAsListed": "6/16/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0075-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 76,
+      "enactment": "0076-25",
+      "enactmentAsListed": "0076-25",
+      "file": "250190",
+      "effectiveDate": "2025-06-23",
+      "effectiveAsListed": "6/23/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0076-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 77,
+      "enactment": "0077-25",
+      "enactmentAsListed": "0077-25",
+      "file": "250349",
+      "effectiveDate": "2025-06-06",
+      "effectiveAsListed": "6/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0077-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 78,
+      "enactment": "0078-25",
+      "enactmentAsListed": "0078-25",
+      "file": "250350",
+      "effectiveDate": "2025-06-06",
+      "effectiveAsListed": "6/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0078-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 79,
+      "enactment": "0079-25",
+      "enactmentAsListed": "0079-25",
+      "file": "250389",
+      "effectiveDate": "2025-07-07",
+      "effectiveAsListed": "7/7/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0079-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 80,
+      "enactment": "0080-25",
+      "enactmentAsListed": "0080-25",
+      "file": "250315",
+      "effectiveDate": "2025-06-06",
+      "effectiveAsListed": "6/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0080-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 81,
+      "enactment": "0081-25",
+      "enactmentAsListed": "0081-25",
+      "file": "250319",
+      "effectiveDate": "2025-06-06",
+      "effectiveAsListed": "6/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0081-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 82,
+      "enactment": "0082-25",
+      "enactmentAsListed": "0082-25",
+      "file": "250424",
+      "effectiveDate": "2025-07-13",
+      "effectiveAsListed": "7/13/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0082-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 83,
+      "enactment": "0083-25",
+      "enactmentAsListed": "0083-25",
+      "file": "250316",
+      "effectiveDate": "2025-06-13",
+      "effectiveAsListed": "6/13/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0083-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 84,
+      "enactment": "0084-25",
+      "enactmentAsListed": "0084-25",
+      "file": "250317",
+      "effectiveDate": "2025-06-13",
+      "effectiveAsListed": "6/13/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0084-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 85,
+      "enactment": "0085-25",
+      "enactmentAsListed": "0085-25",
+      "file": "250318",
+      "effectiveDate": "2025-06-13",
+      "effectiveAsListed": "6/13/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0085-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 86,
+      "enactment": "0086-25",
+      "enactmentAsListed": "0086-25",
+      "file": "250386",
+      "effectiveDate": "2025-06-13",
+      "effectiveAsListed": "6/13/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0086-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 87,
+      "enactment": "0087-25",
+      "enactmentAsListed": "0087-25",
+      "file": "250387",
+      "effectiveDate": "2025-06-13",
+      "effectiveAsListed": "6/13/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0087-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 88,
+      "enactment": "0088-25",
+      "enactmentAsListed": "0088-25",
+      "file": "250439",
+      "effectiveDate": "2025-07-14",
+      "effectiveAsListed": "7/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0088-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 89,
+      "enactment": "0089-25",
+      "enactmentAsListed": "0089-25",
+      "file": "250449",
+      "effectiveDate": "2025-07-14",
+      "effectiveAsListed": "7/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0089-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 90,
+      "enactment": "0090-25",
+      "enactmentAsListed": "0090-25",
+      "file": "250454",
+      "effectiveDate": "2025-07-14",
+      "effectiveAsListed": "7/14/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0090-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 91,
+      "enactment": "0091-25",
+      "enactmentAsListed": "0091-25",
+      "file": "250486",
+      "effectiveDate": "2025-06-13",
+      "effectiveAsListed": "6/13/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0091-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 92,
+      "enactment": "0092-25",
+      "enactmentAsListed": "0092-25",
+      "file": "250099",
+      "effectiveDate": "2025-07-21",
+      "effectiveAsListed": "07/21/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0092-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 93,
+      "enactment": "0093-25",
+      "enactmentAsListed": "0093-25",
+      "file": "250455",
+      "effectiveDate": "2025-07-21",
+      "effectiveAsListed": "07/21/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0093-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 94,
+      "enactment": "0094-25",
+      "enactmentAsListed": "0094-25",
+      "file": "250533",
+      "effectiveDate": null,
+      "effectiveAsListed": "06/20/2025;",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0094-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 95,
+      "enactment": "0095-25",
+      "enactmentAsListed": "0095-25",
+      "file": "250536",
+      "effectiveDate": "2025-06-20",
+      "effectiveAsListed": "06/20/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0095-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 96,
+      "enactment": "0096-25",
+      "enactmentAsListed": "0096-25",
+      "file": "250489",
+      "effectiveDate": "2025-07-28",
+      "effectiveAsListed": "7/28/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0096-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 97,
+      "enactment": "0097-25",
+      "enactmentAsListed": "0097-25",
+      "file": "250140",
+      "effectiveDate": "2025-07-28",
+      "effectiveAsListed": "7/28/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0097-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 98,
+      "enactment": "0098-25",
+      "enactmentAsListed": "0098-25",
+      "file": "250257",
+      "effectiveDate": "2025-07-28",
+      "effectiveAsListed": "7/28/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0098-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 99,
+      "enactment": "0099-25",
+      "enactmentAsListed": "0099-25",
+      "file": "250377",
+      "effectiveDate": "2025-07-28",
+      "effectiveAsListed": "7/28/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0099-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 100,
+      "enactment": "0100-25",
+      "enactmentAsListed": "0100-25",
+      "file": "250421",
+      "effectiveDate": "2025-07-28",
+      "effectiveAsListed": "7/28/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0100-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 101,
+      "enactment": "0101-25",
+      "enactmentAsListed": "0101-25",
+      "file": "250456",
+      "effectiveDate": "2025-07-28",
+      "effectiveAsListed": "7/28/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0101-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 102,
+      "enactment": "0102-25",
+      "enactmentAsListed": "0102-25",
+      "file": "250488",
+      "effectiveDate": "2025-07-28",
+      "effectiveAsListed": "7/28/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0102-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 103,
+      "enactment": "0103-25",
+      "enactmentAsListed": "0103-25",
+      "file": "250587",
+      "effectiveDate": "2025-06-27",
+      "effectiveAsListed": "6/27/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0103-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 104,
+      "enactment": "0104-25",
+      "enactmentAsListed": "0104-25",
+      "file": "250588",
+      "effectiveDate": "2025-06-27",
+      "effectiveAsListed": "6/27/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0104-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 105,
+      "enactment": "0105-25",
+      "enactmentAsListed": "0105-25",
+      "file": "250445",
+      "effectiveDate": "2025-07-02",
+      "effectiveAsListed": "7/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0105-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 106,
+      "enactment": "0106-25",
+      "enactmentAsListed": "0106-25",
+      "file": "250446",
+      "effectiveDate": "2025-07-02",
+      "effectiveAsListed": "7/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0106-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 107,
+      "enactment": "0107-25",
+      "enactmentAsListed": "0107-25",
+      "file": "250447",
+      "effectiveDate": "2025-07-02",
+      "effectiveAsListed": "7/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0107-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 108,
+      "enactment": "0108-25",
+      "enactmentAsListed": "0108-25",
+      "file": "250448",
+      "effectiveDate": "2025-07-02",
+      "effectiveAsListed": "7/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0108-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 109,
+      "enactment": "0109-25",
+      "enactmentAsListed": "0109-25",
+      "file": "250482",
+      "effectiveDate": "2025-07-02",
+      "effectiveAsListed": "7/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0109-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 110,
+      "enactment": "0110-25",
+      "enactmentAsListed": "0110-25",
+      "file": "250507",
+      "effectiveDate": "2025-07-02",
+      "effectiveAsListed": "7/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0110-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 111,
+      "enactment": "0111-25",
+      "enactmentAsListed": "0111-25",
+      "file": "250388",
+      "effectiveDate": "2025-08-02",
+      "effectiveAsListed": "8/2/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0111-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 112,
+      "enactment": "0112-25",
+      "enactmentAsListed": "0112-25",
+      "file": "250259",
+      "effectiveDate": "2025-07-01",
+      "effectiveAsListed": "7/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0112-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 113,
+      "enactment": "0113-25",
+      "enactmentAsListed": "0113-25",
+      "file": "241069",
+      "effectiveDate": "2025-08-11",
+      "effectiveAsListed": "8/11/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0113-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 114,
+      "enactment": "0114-25",
+      "enactmentAsListed": "0114-25",
+      "file": "250538",
+      "effectiveDate": "2025-08-17",
+      "effectiveAsListed": "8/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0114-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 115,
+      "enactment": "0115-25",
+      "enactmentAsListed": "0115-25",
+      "file": "250539",
+      "effectiveDate": "2025-08-17",
+      "effectiveAsListed": "8/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0115-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 116,
+      "enactment": "0116-25",
+      "enactmentAsListed": "0116-25",
+      "file": "250540",
+      "effectiveDate": "2025-08-17",
+      "effectiveAsListed": "8/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0116-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 117,
+      "enactment": "0117-25",
+      "enactmentAsListed": "0117-25",
+      "file": "250541",
+      "effectiveDate": "2025-08-17",
+      "effectiveAsListed": "8/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0117-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 118,
+      "enactment": "0118-25",
+      "enactmentAsListed": "0118-25",
+      "file": "250537",
+      "effectiveDate": "2025-08-17",
+      "effectiveAsListed": "8/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0118-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 119,
+      "enactment": "0119-25",
+      "enactmentAsListed": "0119-25",
+      "file": "250589",
+      "effectiveDate": "2025-07-24",
+      "effectiveAsListed": "7/24/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0119-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 120,
+      "enactment": "0120-25",
+      "enactmentAsListed": "0120-25",
+      "file": "250590",
+      "effectiveDate": "2025-07-24",
+      "effectiveAsListed": "7/24/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0120-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 121,
+      "enactment": "0121-25",
+      "enactmentAsListed": "0121-25",
+      "file": "250517",
+      "effectiveDate": "2025-08-23",
+      "effectiveAsListed": "8/23/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0121-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 122,
+      "enactment": "0122-25",
+      "enactmentAsListed": "0122-25",
+      "file": "250655",
+      "effectiveDate": "2025-08-29",
+      "effectiveAsListed": "8/29/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0122-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 123,
+      "enactment": "0123-25",
+      "enactmentAsListed": "0123-25",
+      "file": "250508",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0123-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 124,
+      "enactment": "0124-25",
+      "enactmentAsListed": "0124-25",
+      "file": "250542",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0124-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 125,
+      "enactment": "0125-25",
+      "enactmentAsListed": "0125-25",
+      "file": "250591",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0125-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 126,
+      "enactment": "0126-25",
+      "enactmentAsListed": "0126-25",
+      "file": "250592",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0126-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 127,
+      "enactment": "0127-25",
+      "enactmentAsListed": "0127-25",
+      "file": "250593",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0127-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 128,
+      "enactment": "0128-25",
+      "enactmentAsListed": "0128-25",
+      "file": "250594",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0128-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 129,
+      "enactment": "0129-25",
+      "enactmentAsListed": "0129-25",
+      "file": "250595",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0129-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 130,
+      "enactment": "0130-25",
+      "enactmentAsListed": "0130-25",
+      "file": "250596",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0130-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 131,
+      "enactment": "0131-25",
+      "enactmentAsListed": "0131-25",
+      "file": "250597",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0131-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 132,
+      "enactment": "0132-25",
+      "enactmentAsListed": "0132-25",
+      "file": "250598",
+      "effectiveDate": "2025-08-01",
+      "effectiveAsListed": "8/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0132-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 133,
+      "enactment": "0133-25",
+      "enactmentAsListed": "0133-25",
+      "file": "250599",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0133-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 134,
+      "enactment": "0134-25",
+      "enactmentAsListed": "0134-25",
+      "file": "250600",
+      "effectiveDate": "2025-08-01",
+      "effectiveAsListed": "8/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0134-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 135,
+      "enactment": "0135-25",
+      "enactmentAsListed": "0135-25",
+      "file": "250601",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0135-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 136,
+      "enactment": "0136-25",
+      "enactmentAsListed": "0136-25",
+      "file": "250602",
+      "effectiveDate": "2025-08-01",
+      "effectiveAsListed": "8/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0136-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 137,
+      "enactment": "0137-25",
+      "enactmentAsListed": "0137-25",
+      "file": "250603",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0137-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 138,
+      "enactment": "0138-25",
+      "enactmentAsListed": "0138-25",
+      "file": "250604",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0138-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 139,
+      "enactment": "0139-25",
+      "enactmentAsListed": "0139-25",
+      "file": "250605",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0139-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 140,
+      "enactment": "0140-25",
+      "enactmentAsListed": "0140-25",
+      "file": "250606",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0140-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 141,
+      "enactment": "0141-25",
+      "enactmentAsListed": "0141-25",
+      "file": "250607",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0141-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 142,
+      "enactment": "0142-25",
+      "enactmentAsListed": "0142-25",
+      "file": "250608",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0142-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 143,
+      "enactment": "0143-25",
+      "enactmentAsListed": "0143-25",
+      "file": "250609",
+      "effectiveDate": "2025-09-01",
+      "effectiveAsListed": "9/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0143-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 144,
+      "enactment": "0144-25",
+      "enactmentAsListed": "0144-25",
+      "file": "250678",
+      "effectiveDate": "2025-08-01",
+      "effectiveAsListed": "8/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0144-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 145,
+      "enactment": "0145-25",
+      "enactmentAsListed": "0145-25",
+      "file": "250679",
+      "effectiveDate": "2025-08-01",
+      "effectiveAsListed": "8/1/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0145-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 146,
+      "enactment": "0146-25",
+      "enactmentAsListed": "0146-25",
+      "file": "250284",
+      "effectiveDate": "2025-09-05",
+      "effectiveAsListed": "9/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0146-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 147,
+      "enactment": "0147-25",
+      "enactmentAsListed": "0147-25",
+      "file": "250509",
+      "effectiveDate": "2025-09-05",
+      "effectiveAsListed": "9/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0147-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 148,
+      "enactment": "0148-25",
+      "enactmentAsListed": "0148-25",
+      "file": "250566",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0148-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 149,
+      "enactment": "0149-25",
+      "enactmentAsListed": "0149-25",
+      "file": "250567",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0149-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 150,
+      "enactment": "0150-25",
+      "enactmentAsListed": "0150-25",
+      "file": "250568",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0150-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 151,
+      "enactment": "0151-25",
+      "enactmentAsListed": "0151-25",
+      "file": "250569",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0151-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 152,
+      "enactment": "0152-25",
+      "enactmentAsListed": "0152-25",
+      "file": "250570",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0152-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 153,
+      "enactment": "0153-25",
+      "enactmentAsListed": "0153-25",
+      "file": "250571",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0153-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 154,
+      "enactment": "0154-25",
+      "enactmentAsListed": "0154-25",
+      "file": "250572",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0154-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 155,
+      "enactment": "0155-25",
+      "enactmentAsListed": "0155-25",
+      "file": "250573",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0155-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 156,
+      "enactment": "0156-25",
+      "enactmentAsListed": "0156-25",
+      "file": "250574",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0156-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 157,
+      "enactment": "0157-25",
+      "enactmentAsListed": "0157-25",
+      "file": "250575",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0157-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 158,
+      "enactment": "0158-25",
+      "enactmentAsListed": "0158-25",
+      "file": "250632",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0158-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 159,
+      "enactment": "0159-25",
+      "enactmentAsListed": "0159-25",
+      "file": "250656",
+      "effectiveDate": "2025-09-05",
+      "effectiveAsListed": "9/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0159-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 160,
+      "enactment": "0160-25",
+      "enactmentAsListed": "0160-25",
+      "file": "250670",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0160-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 161,
+      "enactment": "0161-25",
+      "enactmentAsListed": "0161-25",
+      "file": "250681",
+      "effectiveDate": "2025-09-05",
+      "effectiveAsListed": "9/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0161-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 162,
+      "enactment": "0162-25",
+      "enactmentAsListed": "0162-25",
+      "file": "250693",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0162-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 163,
+      "enactment": "0163-25",
+      "enactmentAsListed": "0163-25",
+      "file": "250694",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0163-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 164,
+      "enactment": "0164-25",
+      "enactmentAsListed": "0164-25",
+      "file": "250695",
+      "effectiveDate": "2025-08-05",
+      "effectiveAsListed": "8/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0164-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 165,
+      "enactment": "0165-25",
+      "enactmentAsListed": "0165-25",
+      "file": "250699",
+      "effectiveDate": "2025-09-05",
+      "effectiveAsListed": "9/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0165-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 166,
+      "enactment": "0166-25",
+      "enactmentAsListed": "0166-25",
+      "file": "250704",
+      "effectiveDate": "2025-09-05",
+      "effectiveAsListed": "9/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0166-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 167,
+      "enactment": "0167-25",
+      "enactmentAsListed": "0167-25",
+      "file": "250715",
+      "effectiveDate": "2025-09-05",
+      "effectiveAsListed": "9/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0167-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 168,
+      "enactment": "0168-25",
+      "enactmentAsListed": "0168-25",
+      "file": "250717",
+      "effectiveDate": "2025-09-05",
+      "effectiveAsListed": "9/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0168-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 169,
+      "enactment": "0169-25",
+      "enactmentAsListed": "0169-25",
+      "file": "240796",
+      "effectiveDate": "2025-10-06",
+      "effectiveAsListed": "10/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0169-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 170,
+      "enactment": "0170-25",
+      "enactmentAsListed": "0170-25",
+      "file": "240803",
+      "effectiveDate": "2025-10-06",
+      "effectiveAsListed": "10/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0170-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 171,
+      "enactment": "0171-25",
+      "enactmentAsListed": "0171-25",
+      "file": "250191",
+      "effectiveDate": "2025-10-06",
+      "effectiveAsListed": "10/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0171-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 172,
+      "enactment": "0172-25",
+      "enactmentAsListed": "0172-25",
+      "file": "250487",
+      "effectiveDate": "2025-10-06",
+      "effectiveAsListed": "10/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0172-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 173,
+      "enactment": "0173-25",
+      "enactmentAsListed": "0173-25",
+      "file": "250634",
+      "effectiveDate": "2025-10-06",
+      "effectiveAsListed": "10/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0173-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 174,
+      "enactment": "0174-25",
+      "enactmentAsListed": "0174-25",
+      "file": "250702",
+      "effectiveDate": "2025-10-10",
+      "effectiveAsListed": "10/10/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0174-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 175,
+      "enactment": "0175-25",
+      "enactmentAsListed": "0175-25",
+      "file": "250753",
+      "effectiveDate": "2025-10-13",
+      "effectiveAsListed": "10/13/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0175-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 176,
+      "enactment": "0176-25",
+      "enactmentAsListed": "0176-25",
+      "file": "250710",
+      "effectiveDate": "2025-09-18",
+      "effectiveAsListed": "9/18/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0176-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 177,
+      "enactment": "0177-25",
+      "enactmentAsListed": "0177-25",
+      "file": "250711",
+      "effectiveDate": "2025-09-18",
+      "effectiveAsListed": "9/18/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0177-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 178,
+      "enactment": "0178-25",
+      "enactmentAsListed": "0178-25",
+      "file": "250765",
+      "effectiveDate": "2025-09-18",
+      "effectiveAsListed": "9/18/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0178-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 179,
+      "enactment": "0179-25",
+      "enactmentAsListed": "0179-25",
+      "file": "250766",
+      "effectiveDate": "2025-09-18",
+      "effectiveAsListed": "9/18/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0179-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 180,
+      "enactment": "0180-25",
+      "enactmentAsListed": "0180-25",
+      "file": "250767",
+      "effectiveDate": "2025-09-18",
+      "effectiveAsListed": "9/18/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0180-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 181,
+      "enactment": "0181-25",
+      "enactmentAsListed": "0181-25",
+      "file": "250768",
+      "effectiveDate": "2025-09-18",
+      "effectiveAsListed": "9/18/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0181-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 182,
+      "enactment": "0182-25",
+      "enactmentAsListed": "0182-25",
+      "file": "250769",
+      "effectiveDate": "2025-09-18",
+      "effectiveAsListed": "9/18/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0182-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 183,
+      "enactment": "0183-25",
+      "enactmentAsListed": "0183-25",
+      "file": "250778",
+      "effectiveDate": "2025-09-18",
+      "effectiveAsListed": "9/18/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0183-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 184,
+      "enactment": "0184-25",
+      "enactmentAsListed": "0184-25",
+      "file": "250780",
+      "effectiveDate": "2025-09-18",
+      "effectiveAsListed": "9/18/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0184-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 185,
+      "enactment": "0185-25",
+      "enactmentAsListed": "0185-25",
+      "file": "250806",
+      "effectiveDate": "2025-10-31",
+      "effectiveAsListed": "10/31/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0185-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 186,
+      "enactment": "0186-25",
+      "enactmentAsListed": "0186-25",
+      "file": "250805",
+      "effectiveDate": "2025-10-31",
+      "effectiveAsListed": "10/31/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0186-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 187,
+      "enactment": "0187-25",
+      "enactmentAsListed": "0187-25",
+      "file": "250576",
+      "effectiveDate": "2025-11-06",
+      "effectiveAsListed": "11/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0187-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 188,
+      "enactment": "0188-25",
+      "enactmentAsListed": "0188-25",
+      "file": "250680",
+      "effectiveDate": "2025-11-06",
+      "effectiveAsListed": "11/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0188-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 189,
+      "enactment": "0189-25",
+      "enactmentAsListed": "0189-25",
+      "file": "250752",
+      "effectiveDate": "2025-10-06",
+      "effectiveAsListed": "10/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0189-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 190,
+      "enactment": "0190-25",
+      "enactmentAsListed": "0190-25",
+      "file": "250779",
+      "effectiveDate": "2025-11-06",
+      "effectiveAsListed": "11/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0190-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 191,
+      "enactment": "0191-25",
+      "enactmentAsListed": "0191-25",
+      "file": "250813",
+      "effectiveDate": "2025-11-06",
+      "effectiveAsListed": "11/6/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0191-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 192,
+      "enactment": "0192-25",
+      "enactmentAsListed": "0192-25",
+      "file": "250192",
+      "effectiveDate": "2025-11-16",
+      "effectiveAsListed": "11/16/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0192-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 193,
+      "enactment": "0193-25",
+      "enactmentAsListed": "0193-25",
+      "file": "250866",
+      "effectiveDate": "2025-11-16",
+      "effectiveAsListed": "11/16/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0193-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 194,
+      "enactment": "0194-25",
+      "enactmentAsListed": "0194-25",
+      "file": "250919",
+      "effectiveDate": "2025-11-16",
+      "effectiveAsListed": "11/16/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0194-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 195,
+      "enactment": "0195-25",
+      "enactmentAsListed": "0195-25",
+      "file": "250817",
+      "effectiveDate": "2025-11-16",
+      "effectiveAsListed": "11/16/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0195-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 196,
+      "enactment": "0196-25",
+      "enactmentAsListed": "0196-25",
+      "file": "250657",
+      "effectiveDate": "2025-11-24",
+      "effectiveAsListed": "11/24/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0196-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 197,
+      "enactment": "0197-25",
+      "enactmentAsListed": "0197-25",
+      "file": "250697",
+      "effectiveDate": "2025-11-27",
+      "effectiveAsListed": "11/27/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0197-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 198,
+      "enactment": "0198-25",
+      "enactmentAsListed": "0198-25",
+      "file": "250698",
+      "effectiveDate": "2025-11-27",
+      "effectiveAsListed": "11/27/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0198-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 199,
+      "enactment": "0199-25",
+      "enactmentAsListed": "0199-25",
+      "file": "250764",
+      "effectiveDate": "2025-11-27",
+      "effectiveAsListed": "11/27/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0199-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 200,
+      "enactment": "0200-25",
+      "enactmentAsListed": "0200-25",
+      "file": "250781",
+      "effectiveDate": "2025-11-24",
+      "effectiveAsListed": "11/24/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0200-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 201,
+      "enactment": "0201-25",
+      "enactmentAsListed": "0201-25",
+      "file": "250802",
+      "effectiveDate": "2025-11-27",
+      "effectiveAsListed": "11/27/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0201-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 202,
+      "enactment": "0202-25",
+      "enactmentAsListed": "0202-25",
+      "file": "250803",
+      "effectiveDate": "2025-11-27",
+      "effectiveAsListed": "11/27/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0202-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 203,
+      "enactment": "0203-25",
+      "enactmentAsListed": "0203-25",
+      "file": "250804",
+      "effectiveDate": "2025-11-27",
+      "effectiveAsListed": "11/27/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0203-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 204,
+      "enactment": "0204-25",
+      "enactmentAsListed": "0204-25",
+      "file": "250810",
+      "effectiveDate": "2025-11-24",
+      "effectiveAsListed": "11/24/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0204-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 205,
+      "enactment": "0205-25",
+      "enactmentAsListed": "0205-25",
+      "file": "250863",
+      "effectiveDate": "2025-10-31",
+      "effectiveAsListed": "10/31/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0205-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 206,
+      "enactment": "0206-25",
+      "enactmentAsListed": "0206-25",
+      "file": "250864",
+      "effectiveDate": "2025-10-31",
+      "effectiveAsListed": "10/31/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0206-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 207,
+      "enactment": "0207-25",
+      "enactmentAsListed": "0207-25",
+      "file": "250865",
+      "effectiveDate": "2025-10-31",
+      "effectiveAsListed": "10/31/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0207-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 208,
+      "enactment": "0208-25",
+      "enactmentAsListed": "0208-25",
+      "file": "250890",
+      "effectiveDate": "2025-12-01",
+      "effectiveAsListed": "12/01/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0208-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 209,
+      "enactment": "0209-25",
+      "enactmentAsListed": "0209-25",
+      "file": "250891",
+      "effectiveDate": "2025-12-01",
+      "effectiveAsListed": "12/01/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0209-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 210,
+      "enactment": "0210-25",
+      "enactmentAsListed": "0210-25",
+      "file": "250916",
+      "effectiveDate": "2025-10-31",
+      "effectiveAsListed": "10/31/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0210-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 211,
+      "enactment": "0211-25",
+      "enactmentAsListed": "0211-25",
+      "file": "250917",
+      "effectiveDate": "2025-10-31",
+      "effectiveAsListed": "10/31/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0211-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 212,
+      "enactment": "0212-25",
+      "enactmentAsListed": "0212-25",
+      "file": "250918",
+      "effectiveDate": "2025-10-31",
+      "effectiveAsListed": "10/31/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0212-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 213,
+      "enactment": "0213-25",
+      "enactmentAsListed": "0213-25",
+      "file": "250212",
+      "effectiveDate": "2025-12-05",
+      "effectiveAsListed": "12/05/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0213-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 214,
+      "enactment": "0214-25",
+      "enactmentAsListed": "0214-25",
+      "file": "250716",
+      "effectiveDate": "2025-12-05",
+      "effectiveAsListed": "12/05/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0214-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 215,
+      "enactment": "0215-25",
+      "enactmentAsListed": "0215-25",
+      "file": "250946",
+      "effectiveDate": "2025-11-07",
+      "effectiveAsListed": "11/7/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0215-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 216,
+      "enactment": "0216-25",
+      "enactmentAsListed": "0216-25",
+      "file": "251079",
+      "effectiveDate": "2025-11-10",
+      "effectiveAsListed": "11/10/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0216-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 217,
+      "enactment": "0217-25",
+      "enactmentAsListed": "0217-25",
+      "file": "250682",
+      "effectiveDate": "2025-12-15",
+      "effectiveAsListed": "12/15/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0217-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 218,
+      "enactment": "0218-25",
+      "enactmentAsListed": "0218-25",
+      "file": "250809",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0218-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 219,
+      "enactment": "0219-25",
+      "enactmentAsListed": "0219-25",
+      "file": "250812",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0219-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 220,
+      "enactment": "0220-25",
+      "enactmentAsListed": "0220-25",
+      "file": "250888",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0220-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 221,
+      "enactment": "0221-25",
+      "enactmentAsListed": "0221-25",
+      "file": "250889",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0221-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 222,
+      "enactment": "0222-25",
+      "enactmentAsListed": "0222-25",
+      "file": "250892",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0222-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 223,
+      "enactment": "0223-25",
+      "enactmentAsListed": "0223-25",
+      "file": "250893",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0223-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 224,
+      "enactment": "0224-25",
+      "enactmentAsListed": "0224-25",
+      "file": "250894",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0224-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 225,
+      "enactment": "0225-25",
+      "enactmentAsListed": "0225-25",
+      "file": "250925",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0225-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 226,
+      "enactment": "0226-25",
+      "enactmentAsListed": "0226-25",
+      "file": "250955",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0226-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 227,
+      "enactment": "0227-25",
+      "enactmentAsListed": "0227-25",
+      "file": "250956",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0227-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 228,
+      "enactment": "0228-25",
+      "enactmentAsListed": "0228-25",
+      "file": "250957",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0228-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 229,
+      "enactment": "0229-25",
+      "enactmentAsListed": "0229-25",
+      "file": "250958",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0229-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 230,
+      "enactment": "0230-25",
+      "enactmentAsListed": "0230-25",
+      "file": "250959",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0230-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 231,
+      "enactment": "0231-25",
+      "enactmentAsListed": "0231-25",
+      "file": "250960",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0231-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 232,
+      "enactment": "0232-25",
+      "enactmentAsListed": "0232-25",
+      "file": "250975",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0232-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 233,
+      "enactment": "0233-25",
+      "enactmentAsListed": "0233-25",
+      "file": "250981",
+      "effectiveDate": "2025-12-22",
+      "effectiveAsListed": "12/22/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0233-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 234,
+      "enactment": "0234-25",
+      "enactmentAsListed": "0234-25",
+      "file": "250210",
+      "effectiveDate": "2025-12-29",
+      "effectiveAsListed": "12/29/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0234-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 235,
+      "enactment": "0235-25",
+      "enactmentAsListed": "0235-25",
+      "file": "251080",
+      "effectiveDate": "2025-12-04",
+      "effectiveAsListed": "12/4/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0235-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 236,
+      "enactment": "0236-25",
+      "enactmentAsListed": "0236-25",
+      "file": "250782",
+      "effectiveDate": "2026-01-05",
+      "effectiveAsListed": "1/5/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0236-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 237,
+      "enactment": "0237-25",
+      "enactmentAsListed": "0237-25",
+      "file": "250961",
+      "effectiveDate": "2025-12-05",
+      "effectiveAsListed": "12/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0237-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 238,
+      "enactment": "0238-25",
+      "enactmentAsListed": "0238-25",
+      "file": "250962",
+      "effectiveDate": "2025-12-05",
+      "effectiveAsListed": "12/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0238-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 239,
+      "enactment": "0239-25",
+      "enactmentAsListed": "0239-25",
+      "file": "250963",
+      "effectiveDate": "2025-12-05",
+      "effectiveAsListed": "12/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0239-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 240,
+      "enactment": "0240-25",
+      "enactmentAsListed": "0240-25",
+      "file": "250964",
+      "effectiveDate": "2025-12-05",
+      "effectiveAsListed": "12/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0240-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 241,
+      "enactment": "0241-25",
+      "enactmentAsListed": "0241-25",
+      "file": "250965",
+      "effectiveDate": "2025-12-05",
+      "effectiveAsListed": "12/5/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0241-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 242,
+      "enactment": "0242-25",
+      "enactmentAsListed": "0242-25",
+      "file": "251051",
+      "effectiveDate": "2026-01-10",
+      "effectiveAsListed": "1/10/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0242-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 243,
+      "enactment": "0243-25",
+      "enactmentAsListed": "0243-25",
+      "file": "250966",
+      "effectiveDate": "2026-01-12",
+      "effectiveAsListed": "1/12/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0243-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 244,
+      "enactment": "0244-25",
+      "enactmentAsListed": "0244-25",
+      "file": "250700",
+      "effectiveDate": "2026-01-12",
+      "effectiveAsListed": "1/12/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0244-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 245,
+      "enactment": "0245-25",
+      "enactmentAsListed": "0245-25",
+      "file": "250701",
+      "effectiveDate": "2026-01-12",
+      "effectiveAsListed": "1/12/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0245-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 246,
+      "enactment": "0246-25",
+      "enactmentAsListed": "0246-25",
+      "file": "251082",
+      "effectiveDate": "2026-01-12",
+      "effectiveAsListed": "1/12/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0246-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 247,
+      "enactment": "0247-25",
+      "enactmentAsListed": "0247-25",
+      "file": "250427",
+      "effectiveDate": "2026-01-12",
+      "effectiveAsListed": "1/12/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0247-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 248,
+      "enactment": "0248-25",
+      "enactmentAsListed": "0248-25",
+      "file": "250426",
+      "effectiveDate": "2026-01-12",
+      "effectiveAsListed": "1/12/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0248-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 249,
+      "enactment": "0249-25",
+      "enactmentAsListed": "0249-25",
+      "file": "251042",
+      "effectiveDate": "2025-12-17",
+      "effectiveAsListed": "12/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0249-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 250,
+      "enactment": "0250-25",
+      "enactmentAsListed": "0250-25",
+      "file": "251043",
+      "effectiveDate": "2025-12-17",
+      "effectiveAsListed": "12/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0250-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 251,
+      "enactment": "0251-25",
+      "enactmentAsListed": "0251-25",
+      "file": "251044",
+      "effectiveDate": "2025-12-17",
+      "effectiveAsListed": "12/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0251-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 252,
+      "enactment": "0252-25",
+      "enactmentAsListed": "0252-25",
+      "file": "251046",
+      "effectiveDate": "2025-12-17",
+      "effectiveAsListed": "12/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0252-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 253,
+      "enactment": "0253-25",
+      "enactmentAsListed": "0253-25",
+      "file": "240637",
+      "effectiveDate": "2026-01-17",
+      "effectiveAsListed": "1/17/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0253-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 254,
+      "enactment": "0254-25",
+      "enactmentAsListed": "0254-25",
+      "file": "250983",
+      "effectiveDate": "2026-01-17",
+      "effectiveAsListed": "1/17/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0254-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 255,
+      "enactment": "0255-25",
+      "enactmentAsListed": "0255-25",
+      "file": "250982",
+      "effectiveDate": "2026-01-17",
+      "effectiveAsListed": "1/17/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0255-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 256,
+      "enactment": "0256-25",
+      "enactmentAsListed": "0256-25",
+      "file": "250978",
+      "effectiveDate": "2025-12-17",
+      "effectiveAsListed": "12/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0256-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 257,
+      "enactment": "0257-25",
+      "enactmentAsListed": "0257-25",
+      "file": "251045",
+      "effectiveDate": "2025-12-17",
+      "effectiveAsListed": "12/17/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0257-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 258,
+      "enactment": "0258-25",
+      "enactmentAsListed": "0258-25",
+      "file": "240701",
+      "effectiveDate": "2026-01-23",
+      "effectiveAsListed": "1/23/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0258-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 259,
+      "enactment": "0259-25",
+      "enactmentAsListed": "0259-25",
+      "file": "250811",
+      "effectiveDate": "2026-01-23",
+      "effectiveAsListed": "1/23/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0259-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 260,
+      "enactment": "0260-25",
+      "enactmentAsListed": "0260-25",
+      "file": "250815",
+      "effectiveDate": "2026-01-23",
+      "effectiveAsListed": "1/23/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0260-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 261,
+      "enactment": "0261-25",
+      "enactmentAsListed": "0261-25",
+      "file": "250929",
+      "effectiveDate": "2026-01-23",
+      "effectiveAsListed": "1/23/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0261-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 262,
+      "enactment": "0262-25",
+      "enactmentAsListed": "0262-25",
+      "file": "251078",
+      "effectiveDate": "2026-01-23",
+      "effectiveAsListed": "1/23/2026",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0262-25.pdf",
+      "relatedDocuments": []
+    },
+    {
+      "position": 263,
+      "enactment": "0263-25",
+      "enactmentAsListed": "0263-25",
+      "file": "251114",
+      "effectiveDate": "2025-12-23",
+      "effectiveAsListed": "12/23/2025",
+      "document": "https://sfbos.archive.sf.gov/sites/default/files/o0263-25.pdf",
+      "relatedDocuments": []
+    }
+  ]
+}
