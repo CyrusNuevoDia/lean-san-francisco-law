@@ -11,7 +11,7 @@ The catalogue is no longer the end of the audit. There are three separate layers
 | Layer | Verified capture | Boundary |
 | --- | --- | --- |
 | Current codifier editions | 19 root collections and 7 BIC subcodes; 30 scoped title-page observations | Index and edition notices, not every 2026 provision |
-| City-published historical provisions | All 18 Open Law TXT exports; 13,645 heading candidates across 21 historical code groups; 22,144 classified reference candidates | Pinned 2014 export; not current law |
+| City-published historical provisions | All 18 Open Law TXT exports; 13,645 typed heading candidates across 21 groups; 22,144 classified reference candidates, including 3,439 one-target results with kernel-checked target witnesses | Pinned 2014 export; not current law |
 | Current signed evidence | All 251 linked 2026 Board PDFs; independent first-page identity readback and 291 narrow body amendment candidates | Legislative evidence, not a reconstruction of the consolidated code |
 
 Of the historical reference candidates, 3,439 have a unique in-snapshot

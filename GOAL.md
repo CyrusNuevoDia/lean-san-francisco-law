@@ -44,3 +44,10 @@ published input coverage and corpus-scale retrieval (v2), and only claims a
 current full corpus after an authorized complete current edition and separate
 amendment/uncodified sources can be reconciled. The raw documents, independent
 TOC structure, signed file/enactment pairs and Lean check are the outside judges.
+
+**Stretch completed:** all 13,645 historical heading candidates are in
+typed Lean data. Per-shard certificates check group scope and physical
+source-line bounds/order, reconcile all one-target witnesses (without
+conflating base sections and subsections), and retain every candidate
+witness for qualified ambiguous references. Offline regeneration and
+proof-trust checks are part of the ordinary verifier.

@@ -7,11 +7,13 @@ python3 tools/editions.py
 python3 tools/provisions.py check
 python3 tools/signed.py check
 python3 tools/coverage_cases.py check
+python3 tools/historical_lean.py check
 python3 -m unittest discover -s tests
 lake build
 trust=$(lake env lean tests/ProofTrust.lean)
-printf '%s\n' "$trust"
-printf '%s\n' "$trust" | python3 tools/check_proof_trust.py
+historical_trust=$(lake env lean tests/HistoricalTrust.lean)
+printf '%s\n' "$trust" "$historical_trust"
+printf '%s\n' "$trust" "$historical_trust" | python3 tools/check_proof_trust.py
 audit=$(.lake/build/bin/sf-law audit)
 printf '%s\n' "$audit"
 printf '%s\n' "$audit" | grep -F 'Structural keys and selected citation targets: PASS.' >/dev/null

@@ -105,14 +105,22 @@ Offline (no PDF tools needed for verification):
     python3 tools/provisions.py lookup sf_admin 67.7
     python3 tools/provisions.py where-used sf_charter 16.108
     python3 tools/provisions.py check
+    python3 tools/historical_lean.py check
     python3 tools/signed.py check
     lake exe sf-law coverage
 
 Detailed output is in the historical manifest and separate JSONL files,
-and in the signed evidence table. The Python validators check all of those
-rows. Lean checks only the **typed selected certificates** and the preexisting
-rule models; it does not execute or certify extraction of all 18 source texts
-or interpret 251 ordinances.
+and in the signed evidence table. The Python validators check all those rows. The 68 generated Lean shards
+also contain **all 13,645 heading candidates**, with checked group scope,
+nonempty identifiers, strictly increasing in-range source lines, nonoverlap
+across shards and aggregate counts. They link all 3,439 independently
+classified one-target candidates and every witness for 71 ambiguous
+references to actual typed target headings: Lean checks their group,
+printed-ID versus base-section relation and positive printed locators.
+It does not prove parser completeness, recover the missing subsections or
+interpret 251 ordinances. The Python validator separately recomputes
+match uniqueness and unresolved classifications against the full data.
+The build also checks the selected temporal certificates and rule models.
 
 Independent replay from exact source bytes (re-downloads may have changed):
 
@@ -127,4 +135,5 @@ Independent replay from exact source bytes (re-downloads may have changed):
 Replay of PDFs uses Poppler (pdftotext, pdftoppm) and Tesseract English OCR.
 Tools and city files can change; inspect differences, never silently replace
 the pinned bytes with a new edition. The checked-in compiled facts are
-regenerable with `python3 tools/coverage_cases.py generate` and verified offline.
+regenerable with `python3 tools/coverage_cases.py generate` and
+`python3 tools/historical_lean.py generate`, and verified offline.
