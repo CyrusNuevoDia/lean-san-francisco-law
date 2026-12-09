@@ -4,35 +4,46 @@ import SanFranciscoLaw.CurrentExportModel
 namespace SanFranciscoLaw
 
 def currentExportSummaries : List CurrentExportSummary := [
+  ⟨"sf_building", 390, 387, 0, 0, 0, 5⟩,
   ⟨"sf_business", 729, 713, 102, 0, 14, 0⟩,
   ⟨"sf_campaign", 281, 258, 35, 0, 13, 0⟩,
   ⟨"sf_charter", 414, 410, 4, 0, 0, 0⟩,
   ⟨"sf_elections", 103, 87, 7, 0, 16, 0⟩,
   ⟨"sf_environment", 303, 287, 10, 0, 16, 0⟩,
+  ⟨"sf_fire", 67, 66, 0, 0, 0, 0⟩,
   ⟨"sf_health", 1201, 1177, 130, 0, 15, 3⟩,
   ⟨"sf_laboremployment", 336, 335, 0, 0, 1, 0⟩,
   ⟨"sf_park", 180, 164, 7, 0, 15, 0⟩,
   ⟨"sf_police", 1678, 1647, 200, 0, 16, 2⟩,
   ⟨"sf_port", 93, 88, 13, 0, 0, 0⟩,
   ⟨"sf_publicworks", 1034, 1018, 23, 0, 16, 0⟩,
-  ⟨"sf_subdivision", 324, 308, 0, 0, 16, 0⟩
+  ⟨"sf_subdivision", 324, 308, 0, 0, 16, 0⟩,
+  ⟨"sf_transportation", 205, 173, 10, 0, 14, 0⟩
 ]
 
 def currentExportWitnesses : List CurrentExportWitness := [
+  ⟨"sf_building", 91624, some "101A", "unmarked"⟩,
   ⟨"sf_campaign", 111, some "1.110", "unmarked"⟩,
   ⟨"sf_charter", 1193, some "13.103", "unmarked"⟩,
   ⟨"sf_elections", 202, some "515", "unmarked"⟩,
   ⟨"sf_elections", 288, some "586", "deleted_as_marked"⟩,
   ⟨"sf_environment", 2807, some "1703.5", "unmarked"⟩,
+  ⟨"sf_fire", 47809, some "101", "unmarked"⟩,
   ⟨"sf_laboremployment", 6704, some "101.1", "unmarked"⟩,
   ⟨"sf_park", 270, some "5.03", "unmarked"⟩,
   ⟨"sf_police", 5873, some "2313", "unmarked"⟩,
   ⟨"sf_port", 177, some "5.1", "unmarked"⟩,
   ⟨"sf_publicworks", 2120, some "250.017", "unmarked"⟩,
-  ⟨"sf_subdivision", 510, some "1356", "unmarked"⟩
+  ⟨"sf_subdivision", 510, some "1356", "unmarked"⟩,
+  ⟨"sf_transportation", 54540, some "1124", "unmarked"⟩
 ]
 
 def currentExportDisputes : List CurrentExportDispute := [
+  ⟨"sf_building", 87693, "5.101", ["G5.106"]⟩,
+  ⟨"sf_building", 87697, "5.103", ["G5.106"]⟩,
+  ⟨"sf_building", 87721, "5.104", ["G5.106"]⟩,
+  ⟨"sf_building", 87727, "5.105", ["G5.106"]⟩,
+  ⟨"sf_building", 87768, "5.201", ["G5.106"]⟩,
   ⟨"sf_health", 3009, "1009.6", ["1009.71"]⟩,
   ⟨"sf_health", 3167, "1009.55", ["1009.35"]⟩,
   ⟨"sf_health", 57639, "1009.71", ["1009.70"]⟩,
@@ -44,7 +55,7 @@ theorem currentExportCountsBounded :
     currentExportSummaries.all currentExportSummaryOk = true := by decide
 
 theorem currentExportHeadingTotal :
-    currentRows currentExportSummaries = 6676 := by decide
+    currentRows currentExportSummaries = 7338 := by decide
 
 theorem currentExportElections515HasItsDocumentAnchor :
     currentHasWitness currentExportWitnesses "sf_elections" 202 (some "515") "unmarked" = true := by decide
@@ -56,7 +67,7 @@ theorem currentExportDeletedElections586DoesNotBecomeUnmarked :
     currentHasWitness currentExportWitnesses "sf_elections" 288 (some "586") "unmarked" = false := by decide
 
 theorem currentExportDisputedIdentifiersCount :
-    currentExportDisputes.length = 5 := by decide
+    currentExportDisputes.length = 10 := by decide
 
 theorem currentPolice104717And107417RetainBothReadings :
     currentHasDispute currentExportDisputes "sf_police" 4427 "1047.17" "1074.17" = true := by decide
@@ -90,5 +101,14 @@ theorem currentExportPublicWorksCharterDefinitionAnchor :
 
 theorem currentExportPolicePortVehiclesAnchor :
     currentHasWitness currentExportWitnesses "sf_police" 5873 (some "2313") "unmarked" = true := by decide
+
+theorem currentExportBuildingTitleAnchor :
+    currentHasWitness currentExportWitnesses "sf_building" 91624 (some "101A") "unmarked" = true := by decide
+
+theorem currentExportFireTitleAnchor :
+    currentHasWitness currentExportWitnesses "sf_fire" 47809 (some "101") "unmarked" = true := by decide
+
+theorem currentExportTransportationFeeAnchor :
+    currentHasWitness currentExportWitnesses "sf_transportation" 54540 (some "1124") "unmarked" = true := by decide
 
 end SanFranciscoLaw

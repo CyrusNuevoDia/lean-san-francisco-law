@@ -24,6 +24,9 @@ OTHER_WITNESSES = {
     "currentExportSubdivisionFinalMapAnchor": ("sf_subdivision", 510, "1356", "unmarked"),
     "currentExportPublicWorksCharterDefinitionAnchor": ("sf_publicworks", 2120, "250.017", "unmarked"),
     "currentExportPolicePortVehiclesAnchor": ("sf_police", 5873, "2313", "unmarked"),
+    "currentExportBuildingTitleAnchor": ("sf_building", 91624, "101A", "unmarked"),
+    "currentExportFireTitleAnchor": ("sf_fire", 47809, "101", "unmarked"),
+    "currentExportTransportationFeeAnchor": ("sf_transportation", 54540, "1124", "unmarked"),
 }
 
 

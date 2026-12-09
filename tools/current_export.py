@@ -22,11 +22,19 @@ NAV = ROOT / "data/snapshots/code-index.json"
 OUTPUT = ROOT / "data/coverage/current-export.json"
 AUXILIARY = {"sf_ordtable", "sf_zoningmaps"}
 SECTION_CLASSES = {"section", "level-section"}
+BIC_PREFIXES = {
+    "bic:building":"B", "bic:electrical":"E", "bic:existing-building":"EX", "bic:green-building":"G",
+    "bic:housing":"H", "bic:mechanical":"M", "bic:plumbing":"P",
+}
+BIC_ROOTS = {
+    "rid-" + x["sourceUrl"].rsplit("/",1)[-1]:x["scope"]
+    for x in json.loads((ROOT/"data/edition-notices.json").read_text())["pages"] if x["scope"] in BIC_PREFIXES
+}
 RECEIPT_FIELDS = {"collection", "input", "selection", "expectedSectionMarkers"}
 COLLECTION = re.compile(r"sf_[a-z]+")
 RID = re.compile(r"rid-(0-0-0-[0-9]+)")
 PRINTED = r"(?:[A-Z]{1,5}[- ]?)?\d[A-Z0-9]*(?:[.-][A-Z0-9]+)*(?:\([A-Z0-9]+\))*"
-PRINTED_NUMBER = re.compile(r"^(?:SEC\.?|SECTION|§)\s*(" + PRINTED + r")(?=$|[\s.:;—–])", re.I)
+PRINTED_NUMBER = re.compile(r"^(?:(?:SECTION|SEC)\s+|SEC\.\s*|§\s*)(" + PRINTED + r")(?=$|[\s.:;—–])", re.I)
 SHA = re.compile(r"[0-9a-f]{64}")
 MAX_BYTES = 150_000_000
 
@@ -49,6 +57,7 @@ class ExportHTML(HTMLParser):
         self.styles: set[str] = set()
         self.markers: list[str] = []
         self.markerLocations: list[tuple[int, int]] = []
+        self.bicRoots: list[tuple[tuple[int,int],str]] = []
         self.sections: list[dict] = []
         self.closed_html = self.closed_body = self.doc_started = False
         self.active: dict | None = None
@@ -86,6 +95,9 @@ class ExportHTML(HTMLParser):
             elif re.fullmatch(r"20\d{2}\s+Ordinances", title, re.I):
                 self.active["isOrdinanceList"] = True
         if tag == "div":
+            if "level-code" in classes and attr.get("id") in BIC_ROOTS:
+                line, col = self.getpos()
+                self.bicRoots.append(((line,col+1),BIC_ROOTS[attr["id"]]))
             if self.active is not None:
                 self.depth += 1
             if {"toc-destination", "rbox"} <= classes and SECTION_CLASSES & classes:
@@ -223,10 +235,34 @@ class BundleRoots(HTMLParser):
             self.body = False
 
 
+def namespace_alias(scope: str, printed: str, name: str) -> bool:
+    prefix = BIC_PREFIXES.get(scope)
+    return bool(prefix and (name == prefix + printed or
+        scope == "bic:plumbing" and printed.endswith(".0") and name == prefix + printed[:-2]))
+
+
+def building_scopes(parser: ExportHTML, rows: list[dict]) -> None:
+    roots = sorted(parser.bicRoots)
+    if (len(roots) != len(BIC_PREFIXES) or {key for _,key in roots} != set(BIC_PREFIXES)):
+        raise ValueError("Building Inspection export lacks all seven verified subcode roots")
+    locations = [loc for loc,_ in roots]
+    for row in rows:
+        i = bisect_right(locations, (row["htmlLine"],row["htmlColumn"])) - 1
+        if i < 0:
+            raise ValueError("Building Inspection section precedes its source subcode root")
+        scope = roots[i][1]
+        row["buildingCodeScope"] = scope
+        if (row["identifierEvidence"] == "heading_and_anchor_disagree" and
+                all(namespace_alias(scope,row["printedSection"],other) for other in row["candidateAnchorIdentifiers"])):
+            row["identifierEvidence"] = "namespaced_building_anchor"
+
+
 def partition(raw: bytes, parser: ExportHTML, keys: set[str]) -> dict:
     if len(keys) == 1:
         key = next(iter(keys))
         paired_markers(parser.markers, parser.sections)
+        if key == "sf_building":
+            building_scopes(parser,parser.sections)
         return {key: (parser.markers, parser.sections)}
     roots = BundleRoots(keys)
     roots.feed(raw.decode("utf-8-sig"))
@@ -246,8 +282,10 @@ def partition(raw: bytes, parser: ExportHTML, keys: set[str]) -> dict:
         parts[scope(loc)][0].append(anchor)
     for row in parser.sections:
         parts[scope((row["htmlLine"], row["htmlColumn"]))][1].append(row)
-    for markers, rows in parts.values():
+    for key, (markers, rows) in parts.items():
         paired_markers(markers, rows)
+        if key == "sf_building":
+            building_scopes(parser,rows)
     return parts
 
 
@@ -353,17 +391,25 @@ def validate(data: dict) -> None:
             location = (r["htmlLine"], r["htmlColumn"])
             fields = {"anchor", "position", "htmlLine", "htmlColumn", "printedSection", "url", "status",
                       "identifierEvidence"}
-            if r["identifierEvidence"] == "heading_and_anchor_disagree":
+            if key == "sf_building":
+                fields.add("buildingCodeScope")
+                if r.get("buildingCodeScope") not in BIC_PREFIXES:
+                    raise ValueError("missing or unrecognized Building Inspection subcode scope")
+            if r["identifierEvidence"] in {"heading_and_anchor_disagree","namespaced_building_anchor"}:
                 fields.add("candidateAnchorIdentifiers")
                 alternatives = r.get("candidateAnchorIdentifiers",[])
                 if (not alternatives or alternatives != sorted(set(alternatives)) or r["printedSection"] in alternatives
                         or not all(re.fullmatch(PRINTED,x) for x in alternatives)):
                     raise ValueError("disputed heading must retain its other structural identifier")
+                if (r["identifierEvidence"] == "namespaced_building_anchor" and
+                    (key != "sf_building" or not all(namespace_alias(r["buildingCodeScope"],r["printedSection"],x)
+                                                   for x in alternatives))):
+                    raise ValueError("Building Inspection namespace does not match the source subcode")
             if (set(r) != fields or r["position"] != i or min(location) < 1 or
                     location <= last_location or r["url"] != pointer(key, r["anchor"]) or
                     r["status"] not in {"deleted_as_marked", "reserved_as_marked", "ordinance_list", "unmarked"} or
                     r["identifierEvidence"] not in {"printed_heading", "numbered_heading_anchor",
-                                                     "heading_and_anchor_disagree", "none"} or
+                                                     "heading_and_anchor_disagree", "namespaced_building_anchor", "none"} or
                     (r["printedSection"] is None) != (r["identifierEvidence"] == "none") or
                     r["printedSection"] is not None and not re.fullmatch(PRINTED, r["printedSection"])):
                 raise ValueError("invalid, reordered, or misattributed publisher section evidence")
@@ -420,6 +466,10 @@ def main() -> None:
                 or a.identifier.upper() in r.get("candidateAnchorIdentifiers",[])]
         for x in hits:
             message = f"{a.collection}:{x['printedSection'] or x['anchor']} — {x['url']}"
+            if x.get("buildingCodeScope"):
+                message += " [" + x["buildingCodeScope"] + "]"
+            if x["identifierEvidence"] == "namespaced_building_anchor":
+                message += " (publisher subcode alias " + ", ".join(x["candidateAnchorIdentifiers"]) + ")"
             if x["identifierEvidence"] == "heading_and_anchor_disagree":
                 message += " (export anchor also labels " + ", ".join(x["candidateAnchorIdentifiers"]) + "; not reconciled)"
             print(message)

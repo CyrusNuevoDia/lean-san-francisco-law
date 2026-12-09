@@ -45,6 +45,9 @@ python3 tools/current_export.py lookup sf_subdivision 1356 | grep -F '/sf_subdiv
 python3 tools/current_export.py lookup sf_publicworks 250.017 | grep -F '/sf_publicworks/0-0-0-2120' >/dev/null
 python3 tools/current_export.py lookup sf_police 2313 | grep -F '/sf_police/0-0-0-5873' >/dev/null
 python3 tools/current_export.py lookup sf_police 1074.17 | grep -F 'export anchor also labels 1074.17; not reconciled' >/dev/null
+python3 tools/current_export.py lookup sf_building B101A | grep -F 'publisher subcode alias B101A' >/dev/null
+python3 tools/current_export.py lookup sf_fire 101 | grep -F '/sf_fire/0-0-0-47809' >/dev/null
+python3 tools/current_export.py lookup sf_transportation 1124 | grep -F '/sf_transportation/0-0-0-54540' >/dev/null
 if python3 tools/current_export.py lookup sf_elections 999999; then exit 1; else test "$?" -eq 2; fi
 python3 tools/recent.py lookup sf_planning 206.10 | grep -F '#page=11' >/dev/null
 python3 tools/recent.py lookup sf_business 8 | grep -F '#page=463' >/dev/null

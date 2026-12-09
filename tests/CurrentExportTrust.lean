@@ -19,3 +19,6 @@ import SanFranciscoLaw.CurrentExportFacts
 #print axioms SanFranciscoLaw.currentExportSubdivisionFinalMapAnchor
 #print axioms SanFranciscoLaw.currentExportPublicWorksCharterDefinitionAnchor
 #print axioms SanFranciscoLaw.currentExportPolicePortVehiclesAnchor
+#print axioms SanFranciscoLaw.currentExportBuildingTitleAnchor
+#print axioms SanFranciscoLaw.currentExportFireTitleAnchor
+#print axioms SanFranciscoLaw.currentExportTransportationFeeAnchor
